@@ -1,11 +1,11 @@
 {
-  "updated_at_bj": "2026-12-07 05:50:50",
+  "updated_at_bj": "2026-12-07 05:54:42",
   "summary": {
     "done_cells": 2,
     "tb21_done_cells": 1,
     "tb21_running_cells": 10,
     "apex_done_cells": 1,
-    "total_search_rollouts": 10144
+    "total_search_rollouts": 10159
   },
   "h0": {
     "tb21": {
@@ -63,7 +63,7 @@
       "h0_train": 0.8491,
       "best_train": 0.9029,
       "test_avg3": null,
-      "rollouts": 924,
+      "rollouts": 927,
       "selected_or_incumbent": "Best: iteration_005"
     },
     {
@@ -217,7 +217,7 @@
       "h0_train": 0.8577,
       "best_train": 0.8577,
       "test_avg3": null,
-      "rollouts": 547,
+      "rollouts": 557,
       "selected_or_incumbent": "Best: 5701304d"
     },
     {
@@ -273,7 +273,7 @@
       "h0_train": null,
       "best_train": null,
       "test_avg3": null,
-      "rollouts": 60,
+      "rollouts": 62,
       "selected_or_incumbent": "晋升: 0 个变体"
     },
     {
@@ -581,7 +581,7 @@
       "h0_train": 0.8491,
       "best_train": 0.9029,
       "test_avg3": null,
-      "rollouts": 924,
+      "rollouts": 927,
       "selected_or_incumbent": "Best: iteration_005",
       "method_label": "AHE",
       "seed_label": "seed_0"
@@ -757,7 +757,7 @@
       "h0_train": 0.8577,
       "best_train": 0.8577,
       "test_avg3": null,
-      "rollouts": 547,
+      "rollouts": 557,
       "selected_or_incumbent": "Best: 5701304d",
       "method_label": "DarwinX",
       "seed_label": "seed_2"
@@ -821,7 +821,7 @@
       "h0_train": null,
       "best_train": null,
       "test_avg3": null,
-      "rollouts": 60,
+      "rollouts": 62,
       "selected_or_incumbent": "晋升: 0 个变体",
       "method_label": "ModularRSI",
       "seed_label": "seed_0"
