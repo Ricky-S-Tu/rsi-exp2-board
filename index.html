@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RSI Experiment 2 · 实时实验进度看板</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --border: #e2e8f0;
+      --text: #0f172a;
+      --muted: #64748b;
+      --green-bg: #ecfdf5; --green-bd: #6ee7b7; --green-tx: #065f46;
+      --blue-bg: #eff6ff;  --blue-bd: #93c5fd;  --blue-tx: #1e40af;
+      --amber-bg: #fffbeb; --amber-bd: #fcd34d; --amber-tx: #92400e;
+      --gray-bg: #f1f5f9;  --gray-bd: #cbd5e1;  --gray-tx: #475569;
+      --pos: #059669;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; padding: 28px 20px 60px;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", "PingFang SC", sans-serif;
+      background: var(--bg); color: var(--text); line-height: 1.5;
+    }
+    .container { max-width: 1320px; margin: 0 auto; }
+    header {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end;
+      gap: 16px; margin-bottom: 24px; padding-bottom: 18px; border-bottom: 1px solid var(--border);
+    }
+    h1 { margin: 0; font-size: 24px; font-weight: 700; letter-spacing: -0.02em; }
+    .subtitle { margin-top: 4px; color: var(--muted); font-size: 14px; }
+    .meta-pill {
+      font-size: 13px; color: var(--muted); background: var(--card);
+      border: 1px solid var(--border); padding: 6px 12px; border-radius: 999px;
+    }
+    .kpi-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 14px; margin-bottom: 26px;
+    }
+    .kpi {
+      background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 16px 18px;
+    }
+    .kpi-label { font-size: 12px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; }
+    .kpi-val { font-size: 26px; font-weight: 700; margin-top: 4px; font-variant-numeric: tabular-nums; }
+    .kpi-sub { font-size: 12.5px; color: var(--muted); margin-top: 4px; }
+
+    .section-title {
+      font-size: 17px; font-weight: 700; margin: 28px 0 12px;
+      display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px;
+    }
+    .legend { display: flex; gap: 12px; flex-wrap: wrap; font-size: 12.5px; font-weight: 500; }
+    .badge {
+      display: inline-flex; align-items: center; gap: 5px; padding: 2px 9px;
+      border-radius: 999px; font-size: 12px; font-weight: 600; border: 1px solid transparent;
+    }
+    .b-done    { background: var(--green-bg); border-color: var(--green-bd); color: var(--green-tx); }
+    .b-running { background: var(--blue-bg);  border-color: var(--blue-bd);  color: var(--blue-tx); }
+    .b-fixing  { background: var(--amber-bg); border-color: var(--amber-bd); color: var(--amber-tx); }
+    .b-pending { background: var(--gray-bg);  border-color: var(--gray-bd);  color: var(--gray-tx); }
+
+    .bench-box {
+      background: var(--card); border: 1px solid var(--border); border-radius: 14px;
+      padding: 18px 20px; margin-bottom: 20px;
+    }
+    .bench-head {
+      display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap;
+      gap: 10px; margin-bottom: 14px; padding-bottom: 10px; border-bottom: 1px solid var(--border);
+    }
+    .bench-title { font-size: 16px; font-weight: 700; }
+    .h0-banner {
+      font-size: 13px; background: var(--green-bg); border: 1px solid var(--green-bd);
+      color: var(--green-tx); padding: 4px 12px; border-radius: 8px; font-weight: 600;
+    }
+    .matrix-grid {
+      display: grid; grid-template-columns: 140px repeat(3, 1fr); gap: 10px; align-items: stretch;
+    }
+    @media (max-width: 820px) {
+      .matrix-grid { grid-template-columns: 1fr; }
+      .m-col-hdr { display: none; }
+    }
+    .m-col-hdr {
+      font-size: 12px; font-weight: 700; color: var(--muted); text-align: center; padding-bottom: 4px;
+    }
+    .m-row-lbl {
+      display: flex; flex-direction: column; justify-content: center;
+      font-weight: 700; font-size: 14px; padding: 8px 6px;
+    }
+    .m-row-sub { font-size: 11.5px; color: var(--muted); font-weight: 500; }
+    .cell-card {
+      border-radius: 10px; padding: 11px 13px; border: 1.5px solid var(--border);
+      display: flex; flex-direction: column; justify-content: space-between; gap: 6px;
+      font-variant-numeric: tabular-nums;
+    }
+    .cell-done    { background: var(--green-bg); border-color: var(--green-bd); }
+    .cell-running { background: var(--blue-bg);  border-color: var(--blue-bd); }
+    .cell-fixing  { background: var(--amber-bg); border-color: var(--amber-bd); }
+    .cell-pending { background: var(--gray-bg);  border-color: var(--gray-bd); opacity: 0.85; }
+    .c-top { display: flex; justify-content: space-between; align-items: center; font-size: 12px; font-weight: 600; }
+    .c-score { font-size: 18px; font-weight: 700; }
+    .c-delta { font-size: 12px; font-weight: 700; color: var(--pos); margin-left: 4px; }
+    .c-delta.neg { color: #dc2626; }
+    .c-bar-wrap { height: 6px; background: rgba(15,23,42,0.08); border-radius: 999px; overflow: hidden; }
+    .c-bar { height: 100%; background: #2563eb; border-radius: 999px; }
+    .cell-done .c-bar { background: #059669; }
+    .c-foot { display: flex; justify-content: space-between; font-size: 11.5px; color: var(--muted); }
+
+    .filters { display: flex; gap: 8px; flex-wrap: wrap; }
+    .f-btn {
+      border: 1px solid var(--border); background: var(--card); color: var(--text);
+      padding: 6px 12px; border-radius: 8px; font-size: 13px; font-weight: 600; cursor: pointer;
+    }
+    .f-btn.active { background: #0f172a; color: #fff; border-color: #0f172a; }
+
+    .table-wrap {
+      background: var(--card); border: 1px solid var(--border); border-radius: 14px;
+      overflow-x: auto; box-shadow: 0 1px 2px rgba(0,0,0,0.03);
+    }
+    table { width: 100%; border-collapse: collapse; font-size: 13.5px; font-variant-numeric: tabular-nums; }
+    th, td { padding: 11px 14px; text-align: left; border-bottom: 1px solid var(--border); white-space: nowrap; }
+    th { background: #f8fafc; font-size: 12px; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: 0.03em; }
+    tr:last-child td { border-bottom: none; }
+    tr:hover td { background: #f8fafc; }
+    .num { text-align: right; }
+    .strong { font-weight: 700; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <h1>RSI Baselines Experiment 2 · 实时进度看板</h1>
+        <div class="subtitle">6 个 Harness 进化方法 × 2 大 Benchmark × 3 Seeds + 共同基线 H₀（共 38 个正式单元格 · 统一 GPT-6.1 Sol high + MiniAgent H₀）</div>
+      </div>
+      <div class="meta-pill" id="updated-at">正在加载最新数据…</div>
+    </header>
+
+    <div class="kpi-grid" id="kpis"></div>
+
+    <div class="section-title">
+      <span>彩色状态矩阵（一眼看清哪些跑完、哪些在跑、还剩哪些）</span>
+      <div class="legend">
+        <span class="badge b-done">● 已出正式 Test avg@3</span>
+        <span class="badge b-running">● 进化搜索进行中</span>
+        <span class="badge b-fixing">● 队列等待 / 待重跑</span>
+        <span class="badge b-pending">● 下一阶段待启动</span>
+      </div>
+    </div>
+
+    <div id="matrices"></div>
+
+    <div class="section-title">
+      <span>全量 38 格实验明细大表</span>
+      <div class="filters" id="filters">
+        <button class="f-btn active" data-filter="all">全部 (38)</button>
+        <button class="f-btn" data-filter="tb21">Terminal-Bench 2.1 (19)</button>
+        <button class="f-btn" data-filter="apex113">APEX-Agents 1.1.3 (19)</button>
+        <button class="f-btn" data-filter="done">已跑完</button>
+        <button class="f-btn" data-filter="todo">未跑完 (在跑 + 待跑)</button>
+      </div>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Benchmark</th>
+            <th>方法</th>
+            <th>Seed</th>
+            <th>当前状态</th>
+            <th>当前阶段 / 原论文完整预算</th>
+            <th class="num">H₀ 训练分</th>
+            <th class="num">进化最高训练分</th>
+            <th class="num">正式 Test avg@3</th>
+            <th class="num">已完成搜索 Rollouts</th>
+            <th>当前最优 / 擂主节点</th>
+          </tr>
+        </thead>
+        <tbody id="tbody"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <script>
+    let GLOBAL_DATA = null;
+    let CURRENT_FILTER = 'all';
+
+    function pct(v) {
+      return (v === null || v === undefined) ? '—' : (v * 100).toFixed(2) + '%';
+    }
+    function statusBadge(st) {
+      if (st === 'done') return '<span class="badge b-done">已完成终考</span>';
+      if (st === 'running') return '<span class="badge b-running">搜索进行中</span>';
+      if (st === 'queued' || st === 'fixing') return '<span class="badge b-fixing">' + (st === 'fixing' ? '修复待重跑' : '排队接力中') + '</span>';
+      return '<span class="badge b-pending">待启动 (TB 后开启)</span>';
+    }
+    function cellClass(st) {
+      if (st === 'done') return 'cell-card cell-done';
+      if (st === 'running') return 'cell-card cell-running';
+      if (st === 'queued' || st === 'fixing') return 'cell-card cell-fixing';
+      return 'cell-card cell-pending';
+    }
+
+    function render(data) {
+      GLOBAL_DATA = data;
+      document.getElementById('updated-at').textContent =
+        `最后更新：${data.updated_at_bj}（北京时间） · 每分钟自动刷新`;
+
+      const s = data.summary;
+      document.getElementById('kpis').innerHTML = `
+        <div class="kpi">
+          <div class="kpi-label">正式单元格总完成度</div>
+          <div class="kpi-val">${s.done_cells} / 38</div>
+          <div class="kpi-sub">含 2 个 H₀ Test avg@3 基线已定稿</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label">第一阶段 · Terminal-Bench 2.1</div>
+          <div class="kpi-val">${s.tb21_running_cells} 格在跑 · ${s.tb21_done_cells}/19 完结</div>
+          <div class="kpi-sub">当前全员算力集中先跑完 TB 2.1</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label">已完成干净搜索 Rollouts</div>
+          <div class="kpi-val">${s.total_search_rollouts.toLocaleString()}</div>
+          <div class="kpi-sub">TB 2.1 首轮预计近期陆续出终考分</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label">第二阶段 · APEX-Agents 1.1.3</div>
+          <div class="kpi-val">${s.apex_done_cells} / 19 完结</div>
+          <div class="kpi-sub">H₀ = 69.54% 已定稿 · 18 格待 TB 后启动</div>
+        </div>
+      `;
+
+      const benches = [
+        { key: 'tb21', title: '阶段一：Terminal-Bench 2.1（53 训练题 / 36 测试题 · 当前全力推进中）', h0: data.h0.tb21 },
+        { key: 'apex113', title: '阶段二：APEX-Agents 1.1.3（153 训练题 / 87 测试题 · 待 TB 2.1 收官后开启）', h0: data.h0.apex113 }
+      ];
+
+      let mHtml = '';
+      for (const b of benches) {
+        mHtml += `<div class="bench-box">
+          <div class="bench-head">
+            <div class="bench-title">${b.title}</div>
+            <div class="h0-banner">共同基线 H₀ 正式 Test avg@3：${pct(b.h0.test_avg3)}（${b.h0.rollouts} rollouts 已完结）</div>
+          </div>
+          <div class="matrix-grid">
+            <div class="m-col-hdr"></div>
+            <div class="m-col-hdr">Seed 0</div>
+            <div class="m-col-hdr">Seed 1</div>
+            <div class="m-col-hdr">Seed 2</div>`;
+
+        for (const m of data.methods_order) {
+          const mInfo = data.method_meta[m];
+          mHtml += `<div class="m-row-lbl">${mInfo.label}<span class="m-row-sub">${mInfo.budget_short}</span></div>`;
+          for (const seed of [0, 1, 2]) {
+            const c = data.cells.find(x => x.benchmark === b.key && x.method === m && x.seed === seed);
+            let scoreLine = '—';
+            if (c.test_avg3 !== null) {
+              scoreLine = `Test: ${pct(c.test_avg3)}`;
+            } else if (c.best_train !== null) {
+              const dlt = (c.h0_train !== null) ? (c.best_train - c.h0_train) : null;
+              const dStr = (dlt !== null) ? `<span class="c-delta ${dlt < 0 ? 'neg' : ''}">${dlt >= 0 ? '+' : ''}${(dlt*100).toFixed(2)}%</span>` : '';
+              scoreLine = `Train: ${pct(c.best_train)}${dStr}`;
+            }
+            const pctBar = Math.min(100, Math.max(0, c.progress_pct || 0));
+            mHtml += `<div class="${cellClass(c.status)}">
+              <div class="c-top">
+                <span>Seed ${seed} · ${c.stage_text}</span>
+                <span>${pctBar}%</span>
+              </div>
+              <div class="c-score">${scoreLine}</div>
+              <div class="c-bar-wrap"><div class="c-bar" style="width:${pctBar}%"></div></div>
+              <div class="c-foot">
+                <span>${c.rollouts.toLocaleString()} rollouts</span>
+                <span>${c.selected_or_incumbent || ''}</span>
+              </div>
+            </div>`;
+          }
+        }
+        mHtml += `</div></div>`;
+      }
+      document.getElementById('matrices').innerHTML = mHtml;
+      renderTable();
+    }
+
+    function renderTable() {
+      if (!GLOBAL_DATA) return;
+      const rows = GLOBAL_DATA.all_rows.filter(r => {
+        if (CURRENT_FILTER === 'tb21') return r.benchmark === 'tb21';
+        if (CURRENT_FILTER === 'apex113') return r.benchmark === 'apex113';
+        if (CURRENT_FILTER === 'done') return r.status === 'done';
+        if (CURRENT_FILTER === 'todo') return r.status !== 'done';
+        return true;
+      });
+      document.getElementById('tbody').innerHTML = rows.map(r => {
+        const dlt = (r.best_train !== null && r.h0_train !== null) ? (r.best_train - r.h0_train) : null;
+        const dStr = (dlt !== null) ? ` <span class="c-delta ${dlt < 0 ? 'neg' : ''}">(${dlt >= 0 ? '+' : ''}${(dlt*100).toFixed(2)}%)</span>` : '';
+        return `<tr>
+          <td class="strong">${r.benchmark === 'tb21' ? 'Terminal-Bench 2.1' : 'APEX-Agents 1.1.3'}</td>
+          <td class="strong">${r.method_label}</td>
+          <td>${r.seed_label}</td>
+          <td>${statusBadge(r.status)}</td>
+          <td>${r.stage_detail}</td>
+          <td class="num">${pct(r.h0_train)}</td>
+          <td class="num strong">${pct(r.best_train)}${dStr}</td>
+          <td class="num strong" style="color:${r.test_avg3 !== null ? '#059669' : '#64748b'}">${pct(r.test_avg3)}</td>
+          <td class="num">${r.rollouts.toLocaleString()}</td>
+          <td>${r.selected_or_incumbent || '—'}</td>
+        </tr>`;
+      }).join('');
+    }
+
+    document.getElementById('filters').addEventListener('click', e => {
+      const btn = e.target.closest('.f-btn');
+      if (!btn) return;
+      document.querySelectorAll('.f-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      CURRENT_FILTER = btn.dataset.filter;
+      renderTable();
+    });
+
+    async function load() {
+      try {
+        const res = await fetch('./status.json?t=' + Date.now());
+        const data = await res.json();
+        render(data);
+      } catch (err) {
+        console.error(err);
+      }
+    }
+    load();
+    setInterval(load, 60000);
+  </script>
+</body>
+</html>
