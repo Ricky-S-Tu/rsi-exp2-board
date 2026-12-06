@@ -1,11 +1,11 @@
 {
-  "updated_at_bj": "2026-12-07 02:58:15",
+  "updated_at_bj": "2026-12-07 03:03:22",
   "summary": {
     "done_cells": 2,
     "tb21_done_cells": 1,
     "tb21_running_cells": 11,
     "apex_done_cells": 1,
-    "total_search_rollouts": 9436
+    "total_search_rollouts": 9444
   },
   "h0": {
     "tb21": {
@@ -147,7 +147,7 @@
       "h0_train": 0.8396,
       "best_train": 0.902,
       "test_avg3": null,
-      "rollouts": 1053,
+      "rollouts": 1056,
       "selected_or_incumbent": "擂主: r2A"
     },
     {
@@ -161,7 +161,7 @@
       "h0_train": 0.8725,
       "best_train": 0.8824,
       "test_avg3": null,
-      "rollouts": 837,
+      "rollouts": 839,
       "selected_or_incumbent": "擂主: r2A"
     },
     {
@@ -203,7 +203,7 @@
       "h0_train": 0.866,
       "best_train": 0.866,
       "test_avg3": null,
-      "rollouts": 715,
+      "rollouts": 718,
       "selected_or_incumbent": "Best: 43542f83"
     },
     {
@@ -267,14 +267,14 @@
       "benchmark": "tb21",
       "seed": 0,
       "status": "running",
-      "stage_text": "排队待启动",
-      "stage_detail": "容器隔离修复已完成 · 16 epochs",
+      "stage_text": "阶段 1/6 (agent_loop)",
+      "stage_detail": "阶段 1/6 (agent_loop) (5×3 + 1 = 16 epochs)",
       "progress_pct": 0,
       "h0_train": null,
       "best_train": null,
       "test_avg3": null,
       "rollouts": 0,
-      "selected_or_incumbent": ""
+      "selected_or_incumbent": "晋升: 0 个变体"
     },
     {
       "method": "modular_rsi",
@@ -677,7 +677,7 @@
       "h0_train": 0.8396,
       "best_train": 0.902,
       "test_avg3": null,
-      "rollouts": 1053,
+      "rollouts": 1056,
       "selected_or_incumbent": "擂主: r2A",
       "method_label": "RRSI",
       "seed_label": "seed_0"
@@ -693,7 +693,7 @@
       "h0_train": 0.8725,
       "best_train": 0.8824,
       "test_avg3": null,
-      "rollouts": 837,
+      "rollouts": 839,
       "selected_or_incumbent": "擂主: r2A",
       "method_label": "RRSI",
       "seed_label": "seed_1"
@@ -741,7 +741,7 @@
       "h0_train": 0.866,
       "best_train": 0.866,
       "test_avg3": null,
-      "rollouts": 715,
+      "rollouts": 718,
       "selected_or_incumbent": "Best: 43542f83",
       "method_label": "DarwinX",
       "seed_label": "seed_1"
@@ -815,14 +815,14 @@
       "benchmark": "tb21",
       "seed": 0,
       "status": "running",
-      "stage_text": "排队待启动",
-      "stage_detail": "容器隔离修复已完成 · 16 epochs",
+      "stage_text": "阶段 1/6 (agent_loop)",
+      "stage_detail": "阶段 1/6 (agent_loop) (5×3 + 1 = 16 epochs)",
       "progress_pct": 0,
       "h0_train": null,
       "best_train": null,
       "test_avg3": null,
       "rollouts": 0,
-      "selected_or_incumbent": "",
+      "selected_or_incumbent": "晋升: 0 个变体",
       "method_label": "ModularRSI",
       "seed_label": "seed_0"
     },
