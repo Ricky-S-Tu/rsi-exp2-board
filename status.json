@@ -1,12 +1,12 @@
 {
-  "updated_at_bj": "2026-12-08 05:22:21",
+  "updated_at_bj": "2026-12-08 05:25:07",
   "summary": {
     "done_cells": 4,
     "tb21_done_cells": 3,
     "tb21_running_cells": 16,
     "apex_done_cells": 1,
     "apex_running_cells": 4,
-    "total_search_rollouts": 13233
+    "total_search_rollouts": 13253
   },
   "h0": {
     "tb21": {
@@ -120,7 +120,7 @@
       "h0_train": 0.8868,
       "best_train": 0.8868,
       "test_avg3": null,
-      "rollouts": 429,
+      "rollouts": 430,
       "selected_or_incumbent": "Best: c000000"
     },
     {
@@ -176,7 +176,7 @@
       "h0_train": 0.875,
       "best_train": 0.875,
       "test_avg3": null,
-      "rollouts": 711,
+      "rollouts": 712,
       "selected_or_incumbent": "擂主: base"
     },
     {
@@ -190,7 +190,7 @@
       "h0_train": null,
       "best_train": null,
       "test_avg3": null,
-      "rollouts": 1285,
+      "rollouts": 1287,
       "selected_or_incumbent": ""
     },
     {
@@ -218,7 +218,7 @@
       "h0_train": null,
       "best_train": null,
       "test_avg3": null,
-      "rollouts": 833,
+      "rollouts": 834,
       "selected_or_incumbent": ""
     },
     {
@@ -228,11 +228,11 @@
       "status": "running",
       "stage_text": "第 8/40 代",
       "stage_detail": "第 8/40 代 (40 代 × 2 子代 = 80)",
-      "progress_pct": 22,
+      "progress_pct": 23,
       "h0_train": 0.8627,
       "best_train": 0.9216,
       "test_avg3": null,
-      "rollouts": 826,
+      "rollouts": 828,
       "selected_or_incumbent": "Best: gen005_c1"
     },
     {
@@ -246,7 +246,7 @@
       "h0_train": 0.8846,
       "best_train": 0.8846,
       "test_avg3": null,
-      "rollouts": 219,
+      "rollouts": 221,
       "selected_or_incumbent": "Best: initial"
     },
     {
@@ -288,7 +288,7 @@
       "h0_train": null,
       "best_train": null,
       "test_avg3": null,
-      "rollouts": 20,
+      "rollouts": 21,
       "selected_or_incumbent": "晋升: 0 个变体"
     },
     {
@@ -302,7 +302,7 @@
       "h0_train": null,
       "best_train": null,
       "test_avg3": null,
-      "rollouts": 58,
+      "rollouts": 59,
       "selected_or_incumbent": "晋升: 0 个变体"
     },
     {
@@ -312,11 +312,11 @@
       "status": "running",
       "stage_text": "第 1/10 轮",
       "stage_detail": "第 1/10 轮 (原版 10 轮 × k=2)",
-      "progress_pct": 1,
+      "progress_pct": 2,
       "h0_train": null,
       "best_train": null,
       "test_avg3": null,
-      "rollouts": 61,
+      "rollouts": 62,
       "selected_or_incumbent": ""
     },
     {
@@ -358,7 +358,7 @@
       "h0_train": null,
       "best_train": null,
       "test_avg3": null,
-      "rollouts": 55,
+      "rollouts": 57,
       "selected_or_incumbent": ""
     },
     {
@@ -400,7 +400,7 @@
       "h0_train": null,
       "best_train": null,
       "test_avg3": null,
-      "rollouts": 12,
+      "rollouts": 15,
       "selected_or_incumbent": ""
     },
     {
@@ -484,7 +484,7 @@
       "h0_train": null,
       "best_train": null,
       "test_avg3": null,
-      "rollouts": 10,
+      "rollouts": 13,
       "selected_or_incumbent": ""
     },
     {
@@ -646,7 +646,7 @@
       "h0_train": 0.8868,
       "best_train": 0.8868,
       "test_avg3": null,
-      "rollouts": 429,
+      "rollouts": 430,
       "selected_or_incumbent": "Best: c000000",
       "method_label": "PluginRSI",
       "seed_label": "seed_1"
@@ -710,7 +710,7 @@
       "h0_train": 0.875,
       "best_train": 0.875,
       "test_avg3": null,
-      "rollouts": 711,
+      "rollouts": 712,
       "selected_or_incumbent": "擂主: base",
       "method_label": "RRSI",
       "seed_label": "seed_2"
@@ -726,7 +726,7 @@
       "h0_train": null,
       "best_train": null,
       "test_avg3": null,
-      "rollouts": 1285,
+      "rollouts": 1287,
       "selected_or_incumbent": "",
       "method_label": "DarwinX",
       "seed_label": "seed_0"
@@ -758,7 +758,7 @@
       "h0_train": null,
       "best_train": null,
       "test_avg3": null,
-      "rollouts": 833,
+      "rollouts": 834,
       "selected_or_incumbent": "",
       "method_label": "DarwinX",
       "seed_label": "seed_2"
@@ -770,11 +770,11 @@
       "status": "running",
       "stage_text": "第 8/40 代",
       "stage_detail": "第 8/40 代 (40 代 × 2 子代 = 80)",
-      "progress_pct": 22,
+      "progress_pct": 23,
       "h0_train": 0.8627,
       "best_train": 0.9216,
       "test_avg3": null,
-      "rollouts": 826,
+      "rollouts": 828,
       "selected_or_incumbent": "Best: gen005_c1",
       "method_label": "DGM",
       "seed_label": "seed_0"
@@ -790,7 +790,7 @@
       "h0_train": 0.8846,
       "best_train": 0.8846,
       "test_avg3": null,
-      "rollouts": 219,
+      "rollouts": 221,
       "selected_or_incumbent": "Best: initial",
       "method_label": "DGM",
       "seed_label": "seed_1"
@@ -838,7 +838,7 @@
       "h0_train": null,
       "best_train": null,
       "test_avg3": null,
-      "rollouts": 20,
+      "rollouts": 21,
       "selected_or_incumbent": "晋升: 0 个变体",
       "method_label": "ModularRSI",
       "seed_label": "seed_1"
@@ -854,7 +854,7 @@
       "h0_train": null,
       "best_train": null,
       "test_avg3": null,
-      "rollouts": 58,
+      "rollouts": 59,
       "selected_or_incumbent": "晋升: 0 个变体",
       "method_label": "ModularRSI",
       "seed_label": "seed_2"
@@ -878,11 +878,11 @@
       "status": "running",
       "stage_text": "第 1/10 轮",
       "stage_detail": "第 1/10 轮 (原版 10 轮 × k=2)",
-      "progress_pct": 1,
+      "progress_pct": 2,
       "h0_train": null,
       "best_train": null,
       "test_avg3": null,
-      "rollouts": 61,
+      "rollouts": 62,
       "selected_or_incumbent": "",
       "method_label": "AHE",
       "seed_label": "seed_0"
@@ -930,7 +930,7 @@
       "h0_train": null,
       "best_train": null,
       "test_avg3": null,
-      "rollouts": 55,
+      "rollouts": 57,
       "selected_or_incumbent": "",
       "method_label": "PluginRSI",
       "seed_label": "seed_0"
@@ -978,7 +978,7 @@
       "h0_train": null,
       "best_train": null,
       "test_avg3": null,
-      "rollouts": 12,
+      "rollouts": 15,
       "selected_or_incumbent": "",
       "method_label": "RRSI",
       "seed_label": "seed_0"
@@ -1074,7 +1074,7 @@
       "h0_train": null,
       "best_train": null,
       "test_avg3": null,
-      "rollouts": 10,
+      "rollouts": 13,
       "selected_or_incumbent": "",
       "method_label": "DGM",
       "seed_label": "seed_0"
