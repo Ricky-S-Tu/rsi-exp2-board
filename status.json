@@ -1,12 +1,12 @@
 {
-  "updated_at_bj": "2026-12-08 03:49:51",
+  "updated_at_bj": "2026-12-08 03:51:36",
   "summary": {
     "done_cells": 3,
     "tb21_done_cells": 2,
     "tb21_running_cells": 15,
     "apex_done_cells": 1,
-    "apex_running_cells": 4,
-    "total_search_rollouts": 13054
+    "apex_running_cells": 2,
+    "total_search_rollouts": 13057
   },
   "h0": {
     "tb21": {
@@ -92,7 +92,7 @@
       "h0_train": 0.875,
       "best_train": 0.9048,
       "test_avg3": null,
-      "rollouts": 497,
+      "rollouts": 498,
       "selected_or_incumbent": "Best: iteration_003"
     },
     {
@@ -218,7 +218,7 @@
       "h0_train": null,
       "best_train": null,
       "test_avg3": null,
-      "rollouts": 811,
+      "rollouts": 812,
       "selected_or_incumbent": ""
     },
     {
@@ -260,7 +260,7 @@
       "h0_train": 0.8077,
       "best_train": 0.8269,
       "test_avg3": null,
-      "rollouts": 191,
+      "rollouts": 192,
       "selected_or_incumbent": "Best: gen000_c1"
     },
     {
@@ -435,9 +435,9 @@
       "method": "darwinx",
       "benchmark": "apex113",
       "seed": 0,
-      "status": "running",
-      "stage_text": "待启动",
-      "stage_detail": "待启动 (15 节点 + avg@5 终审)",
+      "status": "queued",
+      "stage_text": "队列等待中",
+      "stage_detail": "第二阶段并行队列等待中",
       "progress_pct": 0,
       "h0_train": null,
       "best_train": null,
@@ -519,15 +519,15 @@
       "method": "modular_rsi",
       "benchmark": "apex113",
       "seed": 0,
-      "status": "running",
-      "stage_text": "阶段 1/6 (agent_loop)",
-      "stage_detail": "阶段 1/6 (agent_loop) (5×3 + 1 = 16 epochs)",
+      "status": "queued",
+      "stage_text": "队列等待中",
+      "stage_detail": "第二阶段并行队列等待中",
       "progress_pct": 0,
       "h0_train": null,
       "best_train": null,
       "test_avg3": null,
       "rollouts": 0,
-      "selected_or_incumbent": "晋升: 0 个变体"
+      "selected_or_incumbent": ""
     },
     {
       "method": "modular_rsi",
@@ -614,7 +614,7 @@
       "h0_train": 0.875,
       "best_train": 0.9048,
       "test_avg3": null,
-      "rollouts": 497,
+      "rollouts": 498,
       "selected_or_incumbent": "Best: iteration_003",
       "method_label": "AHE",
       "seed_label": "seed_2"
@@ -758,7 +758,7 @@
       "h0_train": null,
       "best_train": null,
       "test_avg3": null,
-      "rollouts": 811,
+      "rollouts": 812,
       "selected_or_incumbent": "",
       "method_label": "DarwinX",
       "seed_label": "seed_2"
@@ -806,7 +806,7 @@
       "h0_train": 0.8077,
       "best_train": 0.8269,
       "test_avg3": null,
-      "rollouts": 191,
+      "rollouts": 192,
       "selected_or_incumbent": "Best: gen000_c1",
       "method_label": "DGM",
       "seed_label": "seed_2"
@@ -1019,9 +1019,9 @@
       "method": "darwinx",
       "benchmark": "apex113",
       "seed": 0,
-      "status": "running",
-      "stage_text": "待启动",
-      "stage_detail": "待启动 (15 节点 + avg@5 终审)",
+      "status": "queued",
+      "stage_text": "队列等待中",
+      "stage_detail": "第二阶段并行队列等待中",
       "progress_pct": 0,
       "h0_train": null,
       "best_train": null,
@@ -1115,15 +1115,15 @@
       "method": "modular_rsi",
       "benchmark": "apex113",
       "seed": 0,
-      "status": "running",
-      "stage_text": "阶段 1/6 (agent_loop)",
-      "stage_detail": "阶段 1/6 (agent_loop) (5×3 + 1 = 16 epochs)",
+      "status": "queued",
+      "stage_text": "队列等待中",
+      "stage_detail": "第二阶段并行队列等待中",
       "progress_pct": 0,
       "h0_train": null,
       "best_train": null,
       "test_avg3": null,
       "rollouts": 0,
-      "selected_or_incumbent": "晋升: 0 个变体",
+      "selected_or_incumbent": "",
       "method_label": "ModularRSI",
       "seed_label": "seed_0"
     },
