@@ -1,11 +1,11 @@
 {
-  "updated_at_bj": "2026-12-07 12:10:22",
+  "updated_at_bj": "2026-12-07 12:25:39",
   "summary": {
     "done_cells": 2,
     "tb21_done_cells": 1,
     "tb21_running_cells": 12,
     "apex_done_cells": 1,
-    "total_search_rollouts": 10796
+    "total_search_rollouts": 10840
   },
   "h0": {
     "tb21": {
@@ -63,7 +63,7 @@
       "h0_train": 0.8491,
       "best_train": 0.9029,
       "test_avg3": null,
-      "rollouts": 979,
+      "rollouts": 982,
       "selected_or_incumbent": "Best: iteration_005"
     },
     {
@@ -77,7 +77,7 @@
       "h0_train": 0.8922,
       "best_train": 0.9118,
       "test_avg3": null,
-      "rollouts": 891,
+      "rollouts": 896,
       "selected_or_incumbent": "Best: iteration_004"
     },
     {
@@ -91,7 +91,7 @@
       "h0_train": 0.875,
       "best_train": 0.875,
       "test_avg3": null,
-      "rollouts": 234,
+      "rollouts": 235,
       "selected_or_incumbent": "Best: iteration_001"
     },
     {
@@ -105,7 +105,7 @@
       "h0_train": 0.8182,
       "best_train": 0.9057,
       "test_avg3": null,
-      "rollouts": 1610,
+      "rollouts": 1613,
       "selected_or_incumbent": "Best: c000027"
     },
     {
@@ -147,7 +147,7 @@
       "h0_train": 0.8396,
       "best_train": 0.902,
       "test_avg3": null,
-      "rollouts": 1149,
+      "rollouts": 1150,
       "selected_or_incumbent": "擂主: r2A"
     },
     {
@@ -161,7 +161,7 @@
       "h0_train": 0.8725,
       "best_train": 0.9216,
       "test_avg3": null,
-      "rollouts": 916,
+      "rollouts": 921,
       "selected_or_incumbent": "擂主: r3A"
     },
     {
@@ -175,7 +175,7 @@
       "h0_train": 0.875,
       "best_train": 0.875,
       "test_avg3": null,
-      "rollouts": 393,
+      "rollouts": 398,
       "selected_or_incumbent": "擂主: base"
     },
     {
@@ -189,7 +189,7 @@
       "h0_train": 0.8491,
       "best_train": 0.8769,
       "test_avg3": null,
-      "rollouts": 936,
+      "rollouts": 938,
       "selected_or_incumbent": "Best: 7d022052"
     },
     {
@@ -203,7 +203,7 @@
       "h0_train": 0.866,
       "best_train": 0.866,
       "test_avg3": null,
-      "rollouts": 886,
+      "rollouts": 890,
       "selected_or_incumbent": "Best: 43542f83"
     },
     {
@@ -217,7 +217,7 @@
       "h0_train": 0.8577,
       "best_train": 0.8577,
       "test_avg3": null,
-      "rollouts": 526,
+      "rollouts": 538,
       "selected_or_incumbent": "Best: 5701304d"
     },
     {
@@ -231,7 +231,7 @@
       "h0_train": 0.8627,
       "best_train": 0.8824,
       "test_avg3": null,
-      "rollouts": 618,
+      "rollouts": 620,
       "selected_or_incumbent": "Best: gen005_c0"
     },
     {
@@ -273,7 +273,7 @@
       "h0_train": null,
       "best_train": null,
       "test_avg3": null,
-      "rollouts": 91,
+      "rollouts": 92,
       "selected_or_incumbent": "晋升: 1 个变体"
     },
     {
@@ -581,7 +581,7 @@
       "h0_train": 0.8491,
       "best_train": 0.9029,
       "test_avg3": null,
-      "rollouts": 979,
+      "rollouts": 982,
       "selected_or_incumbent": "Best: iteration_005",
       "method_label": "AHE",
       "seed_label": "seed_0"
@@ -597,7 +597,7 @@
       "h0_train": 0.8922,
       "best_train": 0.9118,
       "test_avg3": null,
-      "rollouts": 891,
+      "rollouts": 896,
       "selected_or_incumbent": "Best: iteration_004",
       "method_label": "AHE",
       "seed_label": "seed_1"
@@ -613,7 +613,7 @@
       "h0_train": 0.875,
       "best_train": 0.875,
       "test_avg3": null,
-      "rollouts": 234,
+      "rollouts": 235,
       "selected_or_incumbent": "Best: iteration_001",
       "method_label": "AHE",
       "seed_label": "seed_2"
@@ -629,7 +629,7 @@
       "h0_train": 0.8182,
       "best_train": 0.9057,
       "test_avg3": null,
-      "rollouts": 1610,
+      "rollouts": 1613,
       "selected_or_incumbent": "Best: c000027",
       "method_label": "PluginRSI",
       "seed_label": "seed_0"
@@ -677,7 +677,7 @@
       "h0_train": 0.8396,
       "best_train": 0.902,
       "test_avg3": null,
-      "rollouts": 1149,
+      "rollouts": 1150,
       "selected_or_incumbent": "擂主: r2A",
       "method_label": "RRSI",
       "seed_label": "seed_0"
@@ -693,7 +693,7 @@
       "h0_train": 0.8725,
       "best_train": 0.9216,
       "test_avg3": null,
-      "rollouts": 916,
+      "rollouts": 921,
       "selected_or_incumbent": "擂主: r3A",
       "method_label": "RRSI",
       "seed_label": "seed_1"
@@ -709,7 +709,7 @@
       "h0_train": 0.875,
       "best_train": 0.875,
       "test_avg3": null,
-      "rollouts": 393,
+      "rollouts": 398,
       "selected_or_incumbent": "擂主: base",
       "method_label": "RRSI",
       "seed_label": "seed_2"
@@ -725,7 +725,7 @@
       "h0_train": 0.8491,
       "best_train": 0.8769,
       "test_avg3": null,
-      "rollouts": 936,
+      "rollouts": 938,
       "selected_or_incumbent": "Best: 7d022052",
       "method_label": "DarwinX",
       "seed_label": "seed_0"
@@ -741,7 +741,7 @@
       "h0_train": 0.866,
       "best_train": 0.866,
       "test_avg3": null,
-      "rollouts": 886,
+      "rollouts": 890,
       "selected_or_incumbent": "Best: 43542f83",
       "method_label": "DarwinX",
       "seed_label": "seed_1"
@@ -757,7 +757,7 @@
       "h0_train": 0.8577,
       "best_train": 0.8577,
       "test_avg3": null,
-      "rollouts": 526,
+      "rollouts": 538,
       "selected_or_incumbent": "Best: 5701304d",
       "method_label": "DarwinX",
       "seed_label": "seed_2"
@@ -773,7 +773,7 @@
       "h0_train": 0.8627,
       "best_train": 0.8824,
       "test_avg3": null,
-      "rollouts": 618,
+      "rollouts": 620,
       "selected_or_incumbent": "Best: gen005_c0",
       "method_label": "DGM",
       "seed_label": "seed_0"
@@ -821,7 +821,7 @@
       "h0_train": null,
       "best_train": null,
       "test_avg3": null,
-      "rollouts": 91,
+      "rollouts": 92,
       "selected_or_incumbent": "晋升: 1 个变体",
       "method_label": "ModularRSI",
       "seed_label": "seed_0"
