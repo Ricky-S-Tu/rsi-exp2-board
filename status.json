@@ -1,12 +1,12 @@
 {
-  "updated_at_bj": "2026-12-08 04:06:44",
+  "updated_at_bj": "2026-12-08 04:21:52",
   "summary": {
     "done_cells": 3,
     "tb21_done_cells": 2,
     "tb21_running_cells": 16,
     "apex_done_cells": 1,
     "apex_running_cells": 2,
-    "total_search_rollouts": 13372
+    "total_search_rollouts": 13465
   },
   "h0": {
     "tb21": {
@@ -88,11 +88,11 @@
       "status": "running",
       "stage_text": "第 5/10 轮",
       "stage_detail": "第 5/10 轮 (原版 10 轮 × k=2)",
-      "progress_pct": 47,
+      "progress_pct": 48,
       "h0_train": 0.875,
       "best_train": 0.9048,
       "test_avg3": null,
-      "rollouts": 505,
+      "rollouts": 513,
       "selected_or_incumbent": "Best: iteration_003"
     },
     {
@@ -106,7 +106,7 @@
       "h0_train": 0.8182,
       "best_train": 0.9057,
       "test_avg3": null,
-      "rollouts": 1489,
+      "rollouts": 1494,
       "selected_or_incumbent": "Best: c000027"
     },
     {
@@ -120,7 +120,7 @@
       "h0_train": 0.8868,
       "best_train": 0.8868,
       "test_avg3": null,
-      "rollouts": 416,
+      "rollouts": 419,
       "selected_or_incumbent": "Best: c000000"
     },
     {
@@ -130,11 +130,11 @@
       "status": "running",
       "stage_text": "第 3/15 轮",
       "stage_detail": "第 3/15 轮 (H₀ + 15 轮重组)",
-      "progress_pct": 15,
+      "progress_pct": 16,
       "h0_train": 0.8627,
       "best_train": 0.8627,
       "test_avg3": null,
-      "rollouts": 254,
+      "rollouts": 260,
       "selected_or_incumbent": "Best: c000000"
     },
     {
@@ -148,7 +148,7 @@
       "h0_train": 0.8396,
       "best_train": 0.902,
       "test_avg3": null,
-      "rollouts": 1367,
+      "rollouts": 1369,
       "selected_or_incumbent": "擂主: r5A"
     },
     {
@@ -162,7 +162,7 @@
       "h0_train": 0.8725,
       "best_train": 0.9216,
       "test_avg3": null,
-      "rollouts": 1129,
+      "rollouts": 1130,
       "selected_or_incumbent": "擂主: r3A"
     },
     {
@@ -190,7 +190,7 @@
       "h0_train": null,
       "best_train": null,
       "test_avg3": null,
-      "rollouts": 1258,
+      "rollouts": 1267,
       "selected_or_incumbent": ""
     },
     {
@@ -204,7 +204,7 @@
       "h0_train": null,
       "best_train": null,
       "test_avg3": null,
-      "rollouts": 1224,
+      "rollouts": 1231,
       "selected_or_incumbent": ""
     },
     {
@@ -218,7 +218,7 @@
       "h0_train": null,
       "best_train": null,
       "test_avg3": null,
-      "rollouts": 817,
+      "rollouts": 826,
       "selected_or_incumbent": ""
     },
     {
@@ -258,10 +258,10 @@
       "stage_detail": "第 2/40 代 (40 代 × 2 子代 = 80)",
       "progress_pct": 5,
       "h0_train": 0.8077,
-      "best_train": 0.8269,
+      "best_train": 0.8511,
       "test_avg3": null,
-      "rollouts": 195,
-      "selected_or_incumbent": "Best: gen000_c1"
+      "rollouts": 203,
+      "selected_or_incumbent": "Best: gen001_c0"
     },
     {
       "method": "modular_rsi",
@@ -274,7 +274,7 @@
       "h0_train": null,
       "best_train": null,
       "test_avg3": null,
-      "rollouts": 347,
+      "rollouts": 351,
       "selected_or_incumbent": "晋升: 2 个变体"
     },
     {
@@ -288,7 +288,7 @@
       "h0_train": null,
       "best_train": null,
       "test_avg3": null,
-      "rollouts": 1,
+      "rollouts": 5,
       "selected_or_incumbent": "晋升: 0 个变体"
     },
     {
@@ -298,11 +298,11 @@
       "status": "running",
       "stage_text": "阶段 1/6 (agent_loop)",
       "stage_detail": "阶段 1/6 (agent_loop) (5×3 + 1 = 16 epochs)",
-      "progress_pct": 0,
+      "progress_pct": 1,
       "h0_train": null,
       "best_train": null,
       "test_avg3": null,
-      "rollouts": 24,
+      "rollouts": 30,
       "selected_or_incumbent": "晋升: 0 个变体"
     },
     {
@@ -310,13 +310,13 @@
       "benchmark": "apex113",
       "seed": 0,
       "status": "running",
-      "stage_text": "待启动",
-      "stage_detail": "待启动 (原版 10 轮 × k=2)",
+      "stage_text": "第 1/10 轮",
+      "stage_detail": "第 1/10 轮 (原版 10 轮 × k=2)",
       "progress_pct": 0,
       "h0_train": null,
       "best_train": null,
       "test_avg3": null,
-      "rollouts": 0,
+      "rollouts": 11,
       "selected_or_incumbent": ""
     },
     {
@@ -352,13 +352,13 @@
       "benchmark": "apex113",
       "seed": 0,
       "status": "running",
-      "stage_text": "待启动",
-      "stage_detail": "待启动 (H₀ + 15 轮重组)",
+      "stage_text": "第 0/15 轮",
+      "stage_detail": "第 0/15 轮 (H₀ + 15 轮重组)",
       "progress_pct": 0,
       "h0_train": null,
       "best_train": null,
       "test_avg3": null,
-      "rollouts": 0,
+      "rollouts": 10,
       "selected_or_incumbent": ""
     },
     {
@@ -610,11 +610,11 @@
       "status": "running",
       "stage_text": "第 5/10 轮",
       "stage_detail": "第 5/10 轮 (原版 10 轮 × k=2)",
-      "progress_pct": 47,
+      "progress_pct": 48,
       "h0_train": 0.875,
       "best_train": 0.9048,
       "test_avg3": null,
-      "rollouts": 505,
+      "rollouts": 513,
       "selected_or_incumbent": "Best: iteration_003",
       "method_label": "AHE",
       "seed_label": "seed_2"
@@ -630,7 +630,7 @@
       "h0_train": 0.8182,
       "best_train": 0.9057,
       "test_avg3": null,
-      "rollouts": 1489,
+      "rollouts": 1494,
       "selected_or_incumbent": "Best: c000027",
       "method_label": "PluginRSI",
       "seed_label": "seed_0"
@@ -646,7 +646,7 @@
       "h0_train": 0.8868,
       "best_train": 0.8868,
       "test_avg3": null,
-      "rollouts": 416,
+      "rollouts": 419,
       "selected_or_incumbent": "Best: c000000",
       "method_label": "PluginRSI",
       "seed_label": "seed_1"
@@ -658,11 +658,11 @@
       "status": "running",
       "stage_text": "第 3/15 轮",
       "stage_detail": "第 3/15 轮 (H₀ + 15 轮重组)",
-      "progress_pct": 15,
+      "progress_pct": 16,
       "h0_train": 0.8627,
       "best_train": 0.8627,
       "test_avg3": null,
-      "rollouts": 254,
+      "rollouts": 260,
       "selected_or_incumbent": "Best: c000000",
       "method_label": "PluginRSI",
       "seed_label": "seed_2"
@@ -678,7 +678,7 @@
       "h0_train": 0.8396,
       "best_train": 0.902,
       "test_avg3": null,
-      "rollouts": 1367,
+      "rollouts": 1369,
       "selected_or_incumbent": "擂主: r5A",
       "method_label": "RRSI",
       "seed_label": "seed_0"
@@ -694,7 +694,7 @@
       "h0_train": 0.8725,
       "best_train": 0.9216,
       "test_avg3": null,
-      "rollouts": 1129,
+      "rollouts": 1130,
       "selected_or_incumbent": "擂主: r3A",
       "method_label": "RRSI",
       "seed_label": "seed_1"
@@ -726,7 +726,7 @@
       "h0_train": null,
       "best_train": null,
       "test_avg3": null,
-      "rollouts": 1258,
+      "rollouts": 1267,
       "selected_or_incumbent": "",
       "method_label": "DarwinX",
       "seed_label": "seed_0"
@@ -742,7 +742,7 @@
       "h0_train": null,
       "best_train": null,
       "test_avg3": null,
-      "rollouts": 1224,
+      "rollouts": 1231,
       "selected_or_incumbent": "",
       "method_label": "DarwinX",
       "seed_label": "seed_1"
@@ -758,7 +758,7 @@
       "h0_train": null,
       "best_train": null,
       "test_avg3": null,
-      "rollouts": 817,
+      "rollouts": 826,
       "selected_or_incumbent": "",
       "method_label": "DarwinX",
       "seed_label": "seed_2"
@@ -804,10 +804,10 @@
       "stage_detail": "第 2/40 代 (40 代 × 2 子代 = 80)",
       "progress_pct": 5,
       "h0_train": 0.8077,
-      "best_train": 0.8269,
+      "best_train": 0.8511,
       "test_avg3": null,
-      "rollouts": 195,
-      "selected_or_incumbent": "Best: gen000_c1",
+      "rollouts": 203,
+      "selected_or_incumbent": "Best: gen001_c0",
       "method_label": "DGM",
       "seed_label": "seed_2"
     },
@@ -822,7 +822,7 @@
       "h0_train": null,
       "best_train": null,
       "test_avg3": null,
-      "rollouts": 347,
+      "rollouts": 351,
       "selected_or_incumbent": "晋升: 2 个变体",
       "method_label": "ModularRSI",
       "seed_label": "seed_0"
@@ -838,7 +838,7 @@
       "h0_train": null,
       "best_train": null,
       "test_avg3": null,
-      "rollouts": 1,
+      "rollouts": 5,
       "selected_or_incumbent": "晋升: 0 个变体",
       "method_label": "ModularRSI",
       "seed_label": "seed_1"
@@ -850,11 +850,11 @@
       "status": "running",
       "stage_text": "阶段 1/6 (agent_loop)",
       "stage_detail": "阶段 1/6 (agent_loop) (5×3 + 1 = 16 epochs)",
-      "progress_pct": 0,
+      "progress_pct": 1,
       "h0_train": null,
       "best_train": null,
       "test_avg3": null,
-      "rollouts": 24,
+      "rollouts": 30,
       "selected_or_incumbent": "晋升: 0 个变体",
       "method_label": "ModularRSI",
       "seed_label": "seed_2"
@@ -876,13 +876,13 @@
       "benchmark": "apex113",
       "seed": 0,
       "status": "running",
-      "stage_text": "待启动",
-      "stage_detail": "待启动 (原版 10 轮 × k=2)",
+      "stage_text": "第 1/10 轮",
+      "stage_detail": "第 1/10 轮 (原版 10 轮 × k=2)",
       "progress_pct": 0,
       "h0_train": null,
       "best_train": null,
       "test_avg3": null,
-      "rollouts": 0,
+      "rollouts": 11,
       "selected_or_incumbent": "",
       "method_label": "AHE",
       "seed_label": "seed_0"
@@ -924,13 +924,13 @@
       "benchmark": "apex113",
       "seed": 0,
       "status": "running",
-      "stage_text": "待启动",
-      "stage_detail": "待启动 (H₀ + 15 轮重组)",
+      "stage_text": "第 0/15 轮",
+      "stage_detail": "第 0/15 轮 (H₀ + 15 轮重组)",
       "progress_pct": 0,
       "h0_train": null,
       "best_train": null,
       "test_avg3": null,
-      "rollouts": 0,
+      "rollouts": 10,
       "selected_or_incumbent": "",
       "method_label": "PluginRSI",
       "seed_label": "seed_0"
