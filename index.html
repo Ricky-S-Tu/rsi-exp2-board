@@ -226,13 +226,13 @@
         <div class="kpi">
           <div class="kpi-label">第二阶段 · APEX-Agents 1.1.3</div>
           <div class="kpi-val">${s.apex_done_cells} / 19 完结</div>
-          <div class="kpi-sub">H₀ = 69.54% 已定稿 · 18 格待 TB 后启动</div>
+          <div class="kpi-sub">H₀ = 69.54% 已定稿 · ${s.apex_running_cells || 0} 格在跑</div>
         </div>
       `;
 
       const benches = [
-        { key: 'tb21', title: '阶段一：Terminal-Bench 2.1（53 训练题 / 35 可测测试题 × 3 = 105 次跑满 · 当前全力推进中）', h0: data.h0.tb21 },
-        { key: 'apex113', title: '阶段二：APEX-Agents 1.1.3（153 训练题 / 87 测试题 · 待 TB 2.1 收官后开启）', h0: data.h0.apex113 }
+        { key: 'tb21', title: '阶段一：Terminal-Bench 2.1（53 训练题 / 35 可测测试题 × 3 = 105 次跑满 · 全员并行推进中）', h0: data.h0.tb21 },
+        { key: 'apex113', title: '阶段二：APEX-Agents 1.1.3（153 训练题 / 87 测试题 × 3 = 261 次跑满 · 已开启并行推进）', h0: data.h0.apex113 }
       ];
 
       let mHtml = '';
