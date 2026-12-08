@@ -240,7 +240,7 @@
         mHtml += `<div class="bench-box">
           <div class="bench-head">
             <div class="bench-title">${b.title}</div>
-            <div class="h0-banner">共同基线 H₀ 正式 Test avg@3：${pct(b.h0.test_avg3)}（${b.h0.rollouts} rollouts 已完结）</div>
+            <div class="h0-banner">共同基线 H₀ 正式 Test avg@3：${pct(b.h0.test_avg3)}${b.h0.banner_extra || `（${b.h0.rollouts} rollouts 已完结）`}</div>
           </div>
           <div class="matrix-grid">
             <div class="m-col-hdr"></div>
