@@ -1,19 +1,19 @@
 {
-  "updated_at_bj": "2026-12-08 20:08:27",
+  "updated_at_bj": "2026-12-08 20:09:04",
   "summary": {
     "done_cells": 4,
     "tb21_done_cells": 3,
     "tb21_running_cells": 16,
     "apex_done_cells": 1,
     "apex_running_cells": 4,
-    "total_search_rollouts": 19635
+    "total_search_rollouts": 19639
   },
   "h0": {
     "tb21": {
       "test_avg3": 0.87619,
       "test_std": null,
-      "rollouts": 0,
-      "banner_extra": "（3 seeds 独立评测中 0/315：s0(0/105), s1(0/105), s2(0/105)）"
+      "rollouts": 107,
+      "banner_extra": "（3 seeds 独立评测中 107/315：s0=87.62%, s1(0/105), s2(2/105)）"
     },
     "apex113": {
       "test_avg3": 0.695402,
@@ -152,7 +152,7 @@
       "h0_train": 0.8396,
       "best_train": 0.902,
       "test_avg3": null,
-      "rollouts": 1740,
+      "rollouts": 1741,
       "selected_or_incumbent": "擂主: r5A"
     },
     {
@@ -180,7 +180,7 @@
       "h0_train": 0.875,
       "best_train": 0.875,
       "test_avg3": null,
-      "rollouts": 960,
+      "rollouts": 961,
       "selected_or_incumbent": "擂主: base"
     },
     {
@@ -194,7 +194,7 @@
       "h0_train": 0.8491,
       "best_train": 0.8769,
       "test_avg3": null,
-      "rollouts": 1717,
+      "rollouts": 1718,
       "selected_or_incumbent": "Best: 7d022052"
     },
     {
@@ -404,7 +404,7 @@
       "h0_train": 0.6853,
       "best_train": 0.6853,
       "test_avg3": null,
-      "rollouts": 464,
+      "rollouts": 465,
       "selected_or_incumbent": "擂主: base"
     },
     {
@@ -568,11 +568,11 @@
       "method_label": "H₀ (MiniAgent 基线)",
       "seed_label": "共享基线",
       "status": "running",
-      "stage_detail": "3 seeds 独立评测推进中 (0/315): s0(0/105), s1(0/105), s2(0/105)",
+      "stage_detail": "3 seeds 独立评测推进中 (107/315): s0=87.62%, s1(0/105), s2(2/105)",
       "h0_train": null,
       "best_train": null,
       "test_avg3": 0.87619,
-      "rollouts": 0,
+      "rollouts": 107,
       "selected_or_incumbent": "unmodified_h0"
     },
     {
@@ -682,7 +682,7 @@
       "h0_train": 0.8396,
       "best_train": 0.902,
       "test_avg3": null,
-      "rollouts": 1740,
+      "rollouts": 1741,
       "selected_or_incumbent": "擂主: r5A",
       "method_label": "RRSI",
       "seed_label": "seed_0"
@@ -714,7 +714,7 @@
       "h0_train": 0.875,
       "best_train": 0.875,
       "test_avg3": null,
-      "rollouts": 960,
+      "rollouts": 961,
       "selected_or_incumbent": "擂主: base",
       "method_label": "RRSI",
       "seed_label": "seed_2"
@@ -730,7 +730,7 @@
       "h0_train": 0.8491,
       "best_train": 0.8769,
       "test_avg3": null,
-      "rollouts": 1717,
+      "rollouts": 1718,
       "selected_or_incumbent": "Best: 7d022052",
       "method_label": "DarwinX",
       "seed_label": "seed_0"
@@ -982,7 +982,7 @@
       "h0_train": 0.6853,
       "best_train": 0.6853,
       "test_avg3": null,
-      "rollouts": 464,
+      "rollouts": 465,
       "selected_or_incumbent": "擂主: base",
       "method_label": "RRSI",
       "seed_label": "seed_0"
