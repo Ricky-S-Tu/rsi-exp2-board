@@ -191,12 +191,14 @@
     function statusBadge(st) {
       if (st === 'done') return '<span class="badge b-done">已完成终考</span>';
       if (st === 'running') return '<span class="badge b-running">搜索进行中</span>';
+      if (st === 'lost') return '<span class="badge b-fixing">主机失联</span>';
       if (st === 'queued' || st === 'fixing') return '<span class="badge b-fixing">' + (st === 'fixing' ? '修复待重跑' : '排队接力中') + '</span>';
       return '<span class="badge b-pending">待启动 (TB 后开启)</span>';
     }
     function cellClass(st) {
       if (st === 'done') return 'cell-card cell-done';
       if (st === 'running') return 'cell-card cell-running';
+      if (st === 'lost') return 'cell-card cell-fixing';
       if (st === 'queued' || st === 'fixing') return 'cell-card cell-fixing';
       return 'cell-card cell-pending';
     }
@@ -204,7 +206,8 @@
     function render(data) {
       GLOBAL_DATA = data;
       document.getElementById('updated-at').textContent =
-        `最后更新：${data.updated_at_bj}（北京时间） · 每分钟自动刷新`;
+        `最后更新：${data.updated_at_bj}（北京时间） · 每分钟自动刷新`
+        + ((data.lost_hosts || []).length ? ` · ⚠ 连不上的主机：${data.lost_hosts.join('、')}（其格子显示的是最后一次取到的数据）` : '');
 
       const s = data.summary;
       document.getElementById('kpis').innerHTML = `
