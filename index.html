@@ -45,6 +45,20 @@
     .kpi-val { font-size: 26px; font-weight: 700; margin-top: 4px; font-variant-numeric: tabular-nums; }
     .kpi-sub { font-size: 12.5px; color: var(--muted); margin-top: 4px; }
 
+    .srv-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 14px; margin-bottom: 8px; }
+    .srv { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px; }
+    .srv.srv-problem, .srv.srv-lost { border-color: var(--amber-bd); background: var(--amber-bg); }
+    .srv-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+    .srv-name { font-weight: 700; font-size: 15px; }
+    .srv-where { font-size: 12.5px; color: var(--muted); margin-top: 1px; }
+    .srv-nums { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin: 10px 0 8px; font-variant-numeric: tabular-nums; }
+    .srv-num b { display: block; font-size: 17px; }
+    .srv-num span { font-size: 11.5px; color: var(--muted); }
+    .srv-cells { font-size: 12.5px; line-height: 1.7; }
+    .srv-cells i { font-style: normal; color: var(--muted); }
+    .srv-note { font-size: 12.5px; margin-top: 8px; color: var(--amber-tx); font-weight: 600; }
+    .srv-note.calm { color: var(--muted); font-weight: 400; }
+
     .section-title {
       font-size: 17px; font-weight: 700; margin: 28px 0 12px;
       display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px;
@@ -150,6 +164,16 @@
     <div id="matrices"></div>
 
     <div class="section-title">
+      <span>服务器状态（每台机器现在能不能跑、在跑什么）</span>
+      <div class="legend">
+        <span class="badge b-done">● 正常</span>
+        <span class="badge b-fixing">● 需处理 / 连不上</span>
+        <span class="badge b-pending">● 空闲</span>
+      </div>
+    </div>
+    <div class="srv-grid" id="servers"></div>
+
+    <div class="section-title">
       <span>全量 38 格实验明细大表</span>
       <div class="filters" id="filters">
         <button class="f-btn active" data-filter="all">全部 (38)</button>
@@ -208,6 +232,24 @@
       document.getElementById('updated-at').textContent =
         `最后更新：${data.updated_at_bj}（北京时间） · 每分钟自动刷新`
         + ((data.lost_hosts || []).length ? ` · ⚠ 连不上的主机：${data.lost_hosts.join('、')}（其格子显示的是最后一次取到的数据）` : '');
+
+      const srvBadge = { ok: 'b-done', problem: 'b-fixing', lost: 'b-fixing', idle: 'b-pending' };
+      document.getElementById('servers').innerHTML = (data.servers || []).map(v => `
+        <div class="srv srv-${v.state}">
+          <div class="srv-head">
+            <div><div class="srv-name">${v.name}</div><div class="srv-where">${v.where}</div></div>
+            <span class="badge ${srvBadge[v.state] || 'b-pending'}">${v.state_text}</span>
+          </div>
+          ${v.state === 'lost' ? '' : `
+          <div class="srv-nums">
+            <div class="srv-num"><b>${v.cells.length} 格</b><span>我们在跑</span></div>
+            <div class="srv-num"><b>${v.usable30}</b><span>近 30 分钟有效结果</span></div>
+            <div class="srv-num"><b>${v.cpu_busy == null ? '未知' : v.cpu_busy + '%'}</b><span>整机 CPU 占用</span></div>
+          </div>
+          <div class="srv-cells">${v.cells.length ? v.cells.map(c => `${c.tag} <i>· 近 30 分钟 ${c.usable30} 个有效结果 · 累计 ${c.rollouts.toLocaleString()}</i>`).join('<br>') : '<i>没有在跑的格子</i>'}</div>
+          <div class="srv-cells"><i>磁盘剩 ${v.disk_free_g}G · 内存剩 ${v.mem_free_g}G · 模型中转${v.relay_ok ? '正常' : '不通'}</i></div>`}
+          ${v.note ? `<div class="srv-note ${v.state === 'ok' || v.state === 'idle' ? 'calm' : ''}">${v.note}</div>` : ''}
+        </div>`).join('') || '<div class="srv"><i>本次没有取到服务器状态</i></div>';
 
       const s = data.summary;
       document.getElementById('kpis').innerHTML = `
