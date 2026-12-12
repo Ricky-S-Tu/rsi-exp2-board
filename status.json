@@ -1,5 +1,5 @@
 {
-  "updated_at_bj": "2026-12-13 00:55:13",
+  "updated_at_bj": "2026-12-13 01:10:14",
   "lost_hosts": [
     "shadeform"
   ],
@@ -17,25 +17,25 @@
       "cells": [
         {
           "tag": "TB DGM s1",
-          "usable30": 15,
+          "usable30": 16,
           "conc": 5,
-          "rollouts": 2375,
+          "rollouts": 2381,
           "doing": ""
         },
         {
           "tag": "TB DGM s2",
-          "usable30": 0,
+          "usable30": 9,
           "conc": 5,
-          "rollouts": 2285,
-          "doing": "评测进行中，新结果还没出来（近 15 分钟 64 次模型请求）"
+          "rollouts": 2294,
+          "doing": ""
         }
       ],
-      "cpu_busy": 59,
-      "load": 5,
+      "cpu_busy": 19,
+      "load": 2,
       "cores": 16,
-      "disk_free_g": 113,
-      "mem_free_g": 49,
-      "usable30": 15,
+      "disk_free_g": 115,
+      "mem_free_g": 53,
+      "usable30": 25,
       "relay_ok": true
     },
     {
@@ -55,44 +55,44 @@
           "tag": "TB DGM s0",
           "usable30": 5,
           "conc": 3,
-          "rollouts": 2633,
+          "rollouts": 2635,
           "doing": ""
         },
         {
           "tag": "TB ModularRSI s1",
-          "usable30": 5,
+          "usable30": 4,
           "conc": "2",
-          "rollouts": 2119,
+          "rollouts": 2121,
           "doing": ""
         },
         {
           "tag": "TB ModularRSI s2",
-          "usable30": 0,
+          "usable30": 1,
           "conc": "3",
-          "rollouts": 2474,
-          "doing": "评测进行中，新结果还没出来（近 15 分钟 7 次模型请求）"
+          "rollouts": 2475,
+          "doing": ""
         },
         {
           "tag": "TB RRSI s0",
           "usable30": 0,
           "conc": 3,
           "rollouts": 3949,
-          "doing": ""
+          "doing": "正在分析或改代码（近 15 分钟 53 次模型请求）"
         },
         {
           "tag": "TB RRSI s1",
-          "usable30": 5,
+          "usable30": 6,
           "conc": 3,
-          "rollouts": 3454,
+          "rollouts": 3456,
           "doing": ""
         }
       ],
-      "cpu_busy": 52,
-      "load": 9,
+      "cpu_busy": 28,
+      "load": 8,
       "cores": 16,
-      "disk_free_g": 97,
-      "mem_free_g": 38,
-      "usable30": 15,
+      "disk_free_g": 99,
+      "mem_free_g": 37,
+      "usable30": 16,
       "relay_ok": true
     },
     {
@@ -110,23 +110,23 @@
           "tag": "APEX AHE s0",
           "usable30": 8,
           "conc": "3",
-          "rollouts": 3050,
+          "rollouts": 3054,
           "doing": ""
         },
         {
           "tag": "APEX AHE s1",
-          "usable30": 11,
+          "usable30": 13,
           "conc": "3",
-          "rollouts": 3044,
+          "rollouts": 3050,
           "doing": ""
         }
       ],
       "cpu_busy": 20,
-      "load": 9,
+      "load": 6,
       "cores": 16,
       "disk_free_g": 229,
-      "mem_free_g": 50,
-      "usable30": 19,
+      "mem_free_g": 54,
+      "usable30": 21,
       "relay_ok": true
     },
     {
@@ -144,53 +144,53 @@
       "cells": [
         {
           "tag": "APEX DarwinX s0",
-          "usable30": 25,
+          "usable30": 5,
           "conc": 14,
           "rollouts": 5656,
           "doing": ""
         },
         {
           "tag": "APEX DarwinX s1",
-          "usable30": 38,
+          "usable30": 52,
           "conc": 14,
-          "rollouts": 7185,
+          "rollouts": 7210,
           "doing": ""
         },
         {
           "tag": "APEX DGM s1",
-          "usable30": 27,
+          "usable30": 40,
           "conc": 14,
-          "rollouts": 3608,
+          "rollouts": 3629,
           "doing": ""
         },
         {
           "tag": "APEX ModularRSI s0",
-          "usable30": 14,
+          "usable30": 5,
           "conc": "14",
-          "rollouts": 3603,
+          "rollouts": 3604,
           "doing": ""
         },
         {
           "tag": "APEX ModularRSI s1",
-          "usable30": 16,
+          "usable30": 14,
           "conc": "14",
-          "rollouts": 3419,
+          "rollouts": 3427,
           "doing": ""
         },
         {
           "tag": "APEX RRSI s1",
-          "usable30": 45,
+          "usable30": 63,
           "conc": 14,
-          "rollouts": 4265,
+          "rollouts": 4299,
           "doing": ""
         }
       ],
-      "cpu_busy": 58,
-      "load": 110,
+      "cpu_busy": 63,
+      "load": 156,
       "cores": 192,
-      "disk_free_g": 956,
-      "mem_free_g": 202,
-      "usable30": 165,
+      "disk_free_g": 958,
+      "mem_free_g": 195,
+      "usable30": 179,
       "relay_ok": true
     },
     {
@@ -208,30 +208,30 @@
       "cells": [
         {
           "tag": "APEX DarwinX s2",
-          "usable30": 60,
+          "usable30": 63,
           "conc": 16,
-          "rollouts": 6051,
+          "rollouts": 6076,
           "doing": ""
         },
         {
           "tag": "APEX DGM s2",
-          "usable30": 10,
+          "usable30": 16,
           "conc": 16,
-          "rollouts": 3826,
+          "rollouts": 3833,
           "doing": ""
         },
         {
           "tag": "APEX ModularRSI s2",
-          "usable30": 6,
+          "usable30": 21,
           "conc": "16",
-          "rollouts": 4043,
+          "rollouts": 4063,
           "doing": ""
         },
         {
           "tag": "TB PluginRSI s2",
-          "usable30": 23,
+          "usable30": 25,
           "conc": "6",
-          "rollouts": 2785,
+          "rollouts": 2794,
           "doing": ""
         },
         {
@@ -239,15 +239,15 @@
           "usable30": 0,
           "conc": 16,
           "rollouts": 5234,
-          "doing": "正在分析或改代码（近 15 分钟 154 次模型请求）"
+          "doing": "正在分析或改代码（近 15 分钟 41 次模型请求）"
         }
       ],
       "cpu_busy": 54,
-      "load": 127,
+      "load": 168,
       "cores": 192,
-      "disk_free_g": 487,
-      "mem_free_g": 213,
-      "usable30": 99,
+      "disk_free_g": 488,
+      "mem_free_g": 219,
+      "usable30": 125,
       "relay_ok": true
     },
     {
@@ -265,7 +265,7 @@
       "cells": [
         {
           "tag": "TB DarwinX s0",
-          "usable30": 7,
+          "usable30": 3,
           "conc": 2,
           "rollouts": 1507,
           "doing": ""
@@ -275,29 +275,29 @@
           "usable30": 0,
           "conc": 10,
           "rollouts": 1507,
-          "doing": ""
+          "doing": "正在分析或改代码（近 15 分钟 31 次模型请求）"
         },
         {
           "tag": "APEX DGM s0",
-          "usable30": 3,
+          "usable30": 5,
           "conc": 2,
-          "rollouts": 3029,
+          "rollouts": 3032,
           "doing": ""
         },
         {
           "tag": "APEX RRSI s0",
-          "usable30": 9,
+          "usable30": 10,
           "conc": 2,
-          "rollouts": 3466,
+          "rollouts": 3470,
           "doing": ""
         }
       ],
-      "cpu_busy": 44,
-      "load": 91,
+      "cpu_busy": 39,
+      "load": 86,
       "cores": 192,
       "disk_free_g": 1472,
-      "mem_free_g": 271,
-      "usable30": 19,
+      "mem_free_g": 273,
+      "usable30": 18,
       "relay_ok": true
     },
     {
@@ -343,7 +343,7 @@
     "tb21_running_cells": 10,
     "apex_done_cells": 5,
     "apex_running_cells": 14,
-    "total_search_rollouts": 109568
+    "total_search_rollouts": 109759
   },
   "h0": {
     "tb21": {
@@ -481,7 +481,7 @@
       "h0_train": 0.8462,
       "best_train": 0.8846,
       "test_avg3": null,
-      "rollouts": 2784,
+      "rollouts": 2794,
       "selected_or_incumbent": "Best: c000036",
       "score_note": null
     },
@@ -511,7 +511,7 @@
       "h0_train": 0.8725,
       "best_train": 0.9216,
       "test_avg3": null,
-      "rollouts": 3454,
+      "rollouts": 3456,
       "selected_or_incumbent": "擂主: r6A",
       "score_note": null
     },
@@ -589,7 +589,7 @@
       "h0_train": 0.8627,
       "best_train": 0.9216,
       "test_avg3": null,
-      "rollouts": 2633,
+      "rollouts": 2635,
       "selected_or_incumbent": "Best: gen005_c1",
       "score_note": null
     },
@@ -598,13 +598,13 @@
       "benchmark": "tb21",
       "seed": 1,
       "status": "running",
-      "stage_text": "第 23/40 代",
-      "stage_detail": "第 23/40 代 (40 代 × 2 子代 = 80)",
-      "progress_pct": 65,
+      "stage_text": "第 24/40 代",
+      "stage_detail": "第 24/40 代 (40 代 × 2 子代 = 80)",
+      "progress_pct": 66,
       "h0_train": 0.8846,
       "best_train": 0.9057,
       "test_avg3": null,
-      "rollouts": 2375,
+      "rollouts": 2381,
       "selected_or_incumbent": "Best: gen004_c0",
       "score_note": null
     },
@@ -619,7 +619,7 @@
       "h0_train": 0.8077,
       "best_train": 0.9057,
       "test_avg3": null,
-      "rollouts": 2285,
+      "rollouts": 2294,
       "selected_or_incumbent": "Best: gen022_c0",
       "score_note": null
     },
@@ -649,7 +649,7 @@
       "h0_train": null,
       "best_train": null,
       "test_avg3": null,
-      "rollouts": 2119,
+      "rollouts": 2121,
       "selected_or_incumbent": "晋升: 0 个变体",
       "score_note": "累计通过率 86.8%"
     },
@@ -664,7 +664,7 @@
       "h0_train": null,
       "best_train": null,
       "test_avg3": null,
-      "rollouts": 2474,
+      "rollouts": 2475,
       "selected_or_incumbent": "晋升: 0 个变体",
       "score_note": "累计通过率 86.4%"
     },
@@ -679,7 +679,7 @@
       "h0_train": 0.6989,
       "best_train": 0.8629,
       "test_avg3": null,
-      "rollouts": 3050,
+      "rollouts": 3054,
       "selected_or_incumbent": "Best: iteration_005",
       "score_note": null
     },
@@ -694,7 +694,7 @@
       "h0_train": 0.6863,
       "best_train": 0.8742,
       "test_avg3": null,
-      "rollouts": 3044,
+      "rollouts": 3050,
       "selected_or_incumbent": "Best: iteration_008",
       "score_note": null
     },
@@ -769,7 +769,7 @@
       "h0_train": 0.6853,
       "best_train": 0.6879,
       "test_avg3": null,
-      "rollouts": 3466,
+      "rollouts": 3470,
       "selected_or_incumbent": "擂主: r4A",
       "score_note": null
     },
@@ -784,7 +784,7 @@
       "h0_train": 0.6856,
       "best_train": 0.7918,
       "test_avg3": null,
-      "rollouts": 4264,
+      "rollouts": 4299,
       "selected_or_incumbent": "擂主: r4B",
       "score_note": null
     },
@@ -829,7 +829,7 @@
       "h0_train": 0.6854,
       "best_train": 0.703,
       "test_avg3": null,
-      "rollouts": 7185,
+      "rollouts": 7210,
       "selected_or_incumbent": "Best: c945ab58",
       "score_note": null
     },
@@ -844,7 +844,7 @@
       "h0_train": 0.6841,
       "best_train": 0.7409,
       "test_avg3": null,
-      "rollouts": 6051,
+      "rollouts": 6076,
       "selected_or_incumbent": "Best: 7eae93c2",
       "score_note": null
     },
@@ -859,7 +859,7 @@
       "h0_train": 0.6856,
       "best_train": 0.7118,
       "test_avg3": null,
-      "rollouts": 3029,
+      "rollouts": 3032,
       "selected_or_incumbent": "Best: gen017_c0",
       "score_note": null
     },
@@ -874,7 +874,7 @@
       "h0_train": 0.6965,
       "best_train": 0.7338,
       "test_avg3": null,
-      "rollouts": 3608,
+      "rollouts": 3629,
       "selected_or_incumbent": "Best: gen026_c1",
       "score_note": null
     },
@@ -889,7 +889,7 @@
       "h0_train": 0.6856,
       "best_train": 0.7419,
       "test_avg3": null,
-      "rollouts": 3826,
+      "rollouts": 3833,
       "selected_or_incumbent": "Best: gen017_c1",
       "score_note": null
     },
@@ -904,7 +904,7 @@
       "h0_train": null,
       "best_train": null,
       "test_avg3": null,
-      "rollouts": 3603,
+      "rollouts": 3604,
       "selected_or_incumbent": "晋升: 8 个变体",
       "score_note": "累计通过率 75.5%"
     },
@@ -919,7 +919,7 @@
       "h0_train": null,
       "best_train": null,
       "test_avg3": null,
-      "rollouts": 3419,
+      "rollouts": 3427,
       "selected_or_incumbent": "晋升: 9 个变体",
       "score_note": "累计通过率 75.1%"
     },
@@ -929,14 +929,14 @@
       "seed": 2,
       "status": "running",
       "stage_text": "阶段 3/6 (context_mgmt)",
-      "stage_detail": "阶段 3/6 (context_mgmt) (5×3 + 1 = 16 epochs) · 累计通过率 68.0%（全部变体混合的平均，不是某个版本的 Train 分数；本方法不做全量训练评测）",
+      "stage_detail": "阶段 3/6 (context_mgmt) (5×3 + 1 = 16 epochs) · 累计通过率 68.1%（全部变体混合的平均，不是某个版本的 Train 分数；本方法不做全量训练评测）",
       "progress_pct": 54,
       "h0_train": null,
       "best_train": null,
       "test_avg3": null,
-      "rollouts": 4043,
+      "rollouts": 4063,
       "selected_or_incumbent": "晋升: 13 个变体",
-      "score_note": "累计通过率 68.0%"
+      "score_note": "累计通过率 68.1%"
     }
   ],
   "all_rows": [
@@ -1049,7 +1049,7 @@
       "h0_train": 0.8462,
       "best_train": 0.8846,
       "test_avg3": null,
-      "rollouts": 2784,
+      "rollouts": 2794,
       "selected_or_incumbent": "Best: c000036",
       "score_note": null,
       "method_label": "PluginRSI",
@@ -1083,7 +1083,7 @@
       "h0_train": 0.8725,
       "best_train": 0.9216,
       "test_avg3": null,
-      "rollouts": 3454,
+      "rollouts": 3456,
       "selected_or_incumbent": "擂主: r6A",
       "score_note": null,
       "method_label": "RRSI",
@@ -1171,7 +1171,7 @@
       "h0_train": 0.8627,
       "best_train": 0.9216,
       "test_avg3": null,
-      "rollouts": 2633,
+      "rollouts": 2635,
       "selected_or_incumbent": "Best: gen005_c1",
       "score_note": null,
       "method_label": "DGM",
@@ -1182,13 +1182,13 @@
       "benchmark": "tb21",
       "seed": 1,
       "status": "running",
-      "stage_text": "第 23/40 代",
-      "stage_detail": "第 23/40 代 (40 代 × 2 子代 = 80)",
-      "progress_pct": 65,
+      "stage_text": "第 24/40 代",
+      "stage_detail": "第 24/40 代 (40 代 × 2 子代 = 80)",
+      "progress_pct": 66,
       "h0_train": 0.8846,
       "best_train": 0.9057,
       "test_avg3": null,
-      "rollouts": 2375,
+      "rollouts": 2381,
       "selected_or_incumbent": "Best: gen004_c0",
       "score_note": null,
       "method_label": "DGM",
@@ -1205,7 +1205,7 @@
       "h0_train": 0.8077,
       "best_train": 0.9057,
       "test_avg3": null,
-      "rollouts": 2285,
+      "rollouts": 2294,
       "selected_or_incumbent": "Best: gen022_c0",
       "score_note": null,
       "method_label": "DGM",
@@ -1239,7 +1239,7 @@
       "h0_train": null,
       "best_train": null,
       "test_avg3": null,
-      "rollouts": 2119,
+      "rollouts": 2121,
       "selected_or_incumbent": "晋升: 0 个变体",
       "score_note": "累计通过率 86.8%",
       "method_label": "ModularRSI",
@@ -1256,7 +1256,7 @@
       "h0_train": null,
       "best_train": null,
       "test_avg3": null,
-      "rollouts": 2474,
+      "rollouts": 2475,
       "selected_or_incumbent": "晋升: 0 个变体",
       "score_note": "累计通过率 86.4%",
       "method_label": "ModularRSI",
@@ -1285,7 +1285,7 @@
       "h0_train": 0.6989,
       "best_train": 0.8629,
       "test_avg3": null,
-      "rollouts": 3050,
+      "rollouts": 3054,
       "selected_or_incumbent": "Best: iteration_005",
       "score_note": null,
       "method_label": "AHE",
@@ -1302,7 +1302,7 @@
       "h0_train": 0.6863,
       "best_train": 0.8742,
       "test_avg3": null,
-      "rollouts": 3044,
+      "rollouts": 3050,
       "selected_or_incumbent": "Best: iteration_008",
       "score_note": null,
       "method_label": "AHE",
@@ -1387,7 +1387,7 @@
       "h0_train": 0.6853,
       "best_train": 0.6879,
       "test_avg3": null,
-      "rollouts": 3466,
+      "rollouts": 3470,
       "selected_or_incumbent": "擂主: r4A",
       "score_note": null,
       "method_label": "RRSI",
@@ -1404,7 +1404,7 @@
       "h0_train": 0.6856,
       "best_train": 0.7918,
       "test_avg3": null,
-      "rollouts": 4264,
+      "rollouts": 4299,
       "selected_or_incumbent": "擂主: r4B",
       "score_note": null,
       "method_label": "RRSI",
@@ -1455,7 +1455,7 @@
       "h0_train": 0.6854,
       "best_train": 0.703,
       "test_avg3": null,
-      "rollouts": 7185,
+      "rollouts": 7210,
       "selected_or_incumbent": "Best: c945ab58",
       "score_note": null,
       "method_label": "DarwinX",
@@ -1472,7 +1472,7 @@
       "h0_train": 0.6841,
       "best_train": 0.7409,
       "test_avg3": null,
-      "rollouts": 6051,
+      "rollouts": 6076,
       "selected_or_incumbent": "Best: 7eae93c2",
       "score_note": null,
       "method_label": "DarwinX",
@@ -1489,7 +1489,7 @@
       "h0_train": 0.6856,
       "best_train": 0.7118,
       "test_avg3": null,
-      "rollouts": 3029,
+      "rollouts": 3032,
       "selected_or_incumbent": "Best: gen017_c0",
       "score_note": null,
       "method_label": "DGM",
@@ -1506,7 +1506,7 @@
       "h0_train": 0.6965,
       "best_train": 0.7338,
       "test_avg3": null,
-      "rollouts": 3608,
+      "rollouts": 3629,
       "selected_or_incumbent": "Best: gen026_c1",
       "score_note": null,
       "method_label": "DGM",
@@ -1523,7 +1523,7 @@
       "h0_train": 0.6856,
       "best_train": 0.7419,
       "test_avg3": null,
-      "rollouts": 3826,
+      "rollouts": 3833,
       "selected_or_incumbent": "Best: gen017_c1",
       "score_note": null,
       "method_label": "DGM",
@@ -1540,7 +1540,7 @@
       "h0_train": null,
       "best_train": null,
       "test_avg3": null,
-      "rollouts": 3603,
+      "rollouts": 3604,
       "selected_or_incumbent": "晋升: 8 个变体",
       "score_note": "累计通过率 75.5%",
       "method_label": "ModularRSI",
@@ -1557,7 +1557,7 @@
       "h0_train": null,
       "best_train": null,
       "test_avg3": null,
-      "rollouts": 3419,
+      "rollouts": 3427,
       "selected_or_incumbent": "晋升: 9 个变体",
       "score_note": "累计通过率 75.1%",
       "method_label": "ModularRSI",
@@ -1569,14 +1569,14 @@
       "seed": 2,
       "status": "running",
       "stage_text": "阶段 3/6 (context_mgmt)",
-      "stage_detail": "阶段 3/6 (context_mgmt) (5×3 + 1 = 16 epochs) · 累计通过率 68.0%（全部变体混合的平均，不是某个版本的 Train 分数；本方法不做全量训练评测）",
+      "stage_detail": "阶段 3/6 (context_mgmt) (5×3 + 1 = 16 epochs) · 累计通过率 68.1%（全部变体混合的平均，不是某个版本的 Train 分数；本方法不做全量训练评测）",
       "progress_pct": 54,
       "h0_train": null,
       "best_train": null,
       "test_avg3": null,
-      "rollouts": 4043,
+      "rollouts": 4063,
       "selected_or_incumbent": "晋升: 13 个变体",
-      "score_note": "累计通过率 68.0%",
+      "score_note": "累计通过率 68.1%",
       "method_label": "ModularRSI",
       "seed_label": "seed_2"
     }
