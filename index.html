@@ -47,7 +47,8 @@
 
     .srv-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 14px; margin-bottom: 8px; }
     .srv { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px; }
-    .srv.srv-problem, .srv.srv-lost { border-color: var(--amber-bd); background: var(--amber-bg); }
+    .srv.srv-problem { border-color: var(--amber-bd); background: var(--amber-bg); }
+    .srv.srv-lost { border: 1px dashed #94a3b8; background: var(--gray-bg); color: var(--gray-tx); }
     .srv-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
     .srv-name { font-weight: 700; font-size: 15px; }
     .srv-where { font-size: 12.5px; color: var(--muted); margin-top: 1px; }
@@ -58,6 +59,7 @@
     .srv-cells i { font-style: normal; color: var(--muted); }
     .srv-note { font-size: 12.5px; margin-top: 8px; color: var(--amber-tx); font-weight: 600; }
     .srv-note.calm { color: var(--muted); font-weight: 400; }
+    .srv-hint { font-size: 12.5px; color: var(--muted); margin: -4px 0 12px; }
 
     .section-title {
       font-size: 17px; font-weight: 700; margin: 28px 0 12px;
@@ -72,6 +74,7 @@
     .b-running { background: var(--blue-bg);  border-color: var(--blue-bd);  color: var(--blue-tx); }
     .b-fixing  { background: var(--amber-bg); border-color: var(--amber-bd); color: var(--amber-tx); }
     .b-pending { background: var(--gray-bg);  border-color: var(--gray-bd);  color: var(--gray-tx); }
+    .b-off     { background: var(--gray-bg);  border: 1px dashed #94a3b8;     color: var(--gray-tx); }
 
     .bench-box {
       background: var(--card); border: 1px solid var(--border); border-radius: 14px;
@@ -167,10 +170,12 @@
       <span>服务器状态（每台机器现在能不能跑、在跑什么）</span>
       <div class="legend">
         <span class="badge b-done">● 正常</span>
-        <span class="badge b-fixing">● 需处理 / 连不上</span>
+        <span class="badge b-fixing">● 需处理（真有问题）</span>
         <span class="badge b-pending">● 空闲</span>
+        <span class="badge b-off">● 已停用 / 长期连不上</span>
       </div>
     </div>
+    <div class="srv-hint">黄色“需处理”只在真出问题时才亮：进程没了、长时间没有任何动静、模型中转不通或请求被拒、磁盘快满、机器连不上。卡片里的灰字只是说明（比如在跑终考、在分析、有旧容器待清理），不用处理。</div>
     <div class="srv-grid" id="servers"></div>
 
     <div class="section-title">
@@ -233,23 +238,38 @@
         `最后更新：${data.updated_at_bj}（北京时间） · 每分钟自动刷新`
         + ((data.lost_hosts || []).length ? ` · ⚠ 连不上的主机：${data.lost_hosts.join('、')}（其格子显示的是最后一次取到的数据）` : '');
 
-      const srvBadge = { ok: 'b-done', problem: 'b-fixing', lost: 'b-fixing', idle: 'b-pending' };
-      document.getElementById('servers').innerHTML = (data.servers || []).map(v => `
+      const srvBadge = { ok: 'b-done', problem: 'b-fixing', lost: 'b-off', idle: 'b-pending' };
+      // One line per cell: what it is doing when it has no new results (final test, analysis ...), then its numbers.
+      const cellLine = c => {
+        const bits = [];
+        if (c.doing) bits.push(c.doing);
+        if (c.usable30 || !c.doing) bits.push(`近 30 分钟 ${c.usable30} 个有效结果`);
+        bits.push(`累计 ${c.rollouts.toLocaleString()}`);
+        return `${c.tag} <i>· ${bits.join(' · ')}</i>`;
+      };
+      document.getElementById('servers').innerHTML = (data.servers || []).map(v => {
+        const bare = v.state === 'lost' || v.unreachable;   // nothing was read from this machine
+        // `problems` = really wrong (amber); `info` = true but harmless (grey). Older data only has `note`.
+        const problems = v.problems || (v.state === 'problem' && v.note ? [v.note] : []);
+        const info = v.info || (v.state !== 'problem' && v.note ? [v.note] : []);
+        return `
         <div class="srv srv-${v.state}">
           <div class="srv-head">
             <div><div class="srv-name">${v.name}</div><div class="srv-where">${v.where}</div></div>
             <span class="badge ${srvBadge[v.state] || 'b-pending'}">${v.state_text}</span>
           </div>
-          ${v.state === 'lost' ? '' : `
+          ${bare ? '' : `
           <div class="srv-nums">
             <div class="srv-num"><b>${v.cells.length} 格</b><span>我们在跑</span></div>
             <div class="srv-num"><b>${v.usable30}</b><span>近 30 分钟有效结果</span></div>
             <div class="srv-num"><b>${v.cpu_busy == null ? '未知' : v.cpu_busy + '%'}</b><span>整机 CPU 占用</span></div>
           </div>
-          <div class="srv-cells">${v.cells.length ? v.cells.map(c => `${c.tag} <i>· 近 30 分钟 ${c.usable30} 个有效结果 · 累计 ${c.rollouts.toLocaleString()}</i>`).join('<br>') : '<i>没有在跑的格子</i>'}</div>
+          <div class="srv-cells">${v.cells.length ? v.cells.map(cellLine).join('<br>') : '<i>没有在跑的格子</i>'}</div>
           <div class="srv-cells"><i>磁盘剩 ${v.disk_free_g}G · 内存剩 ${v.mem_free_g}G · 模型中转${v.relay_ok ? '正常' : '不通'}</i></div>`}
-          ${v.note ? `<div class="srv-note ${v.state === 'ok' || v.state === 'idle' ? 'calm' : ''}">${v.note}</div>` : ''}
-        </div>`).join('') || '<div class="srv"><i>本次没有取到服务器状态</i></div>';
+          ${problems.length ? `<div class="srv-note">${problems.map(x => '⚠ ' + x).join('<br>')}</div>` : ''}
+          ${info.length ? `<div class="srv-note calm">${info.join('；')}</div>` : ''}
+        </div>`;
+      }).join('') || '<div class="srv"><i>本次没有取到服务器状态</i></div>';
 
       const s = data.summary;
       document.getElementById('kpis').innerHTML = `
