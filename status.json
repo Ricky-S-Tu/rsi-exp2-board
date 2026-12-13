@@ -1,5 +1,5 @@
 {
-  "updated_at_bj": "2026-12-13 23:25:16",
+  "updated_at_bj": "2026-12-13 23:25:42",
   "lost_hosts": [],
   "servers": [
     {
@@ -7,31 +7,33 @@
       "where": "阿里云 · 16 核",
       "state": "ok",
       "state_text": "正常",
-      "note": "",
+      "note": "还有余量",
       "problems": [],
-      "info": [],
+      "info": [
+        "还有余量"
+      ],
       "cells": [
         {
           "tag": "TB DGM s1",
-          "usable30": 20,
+          "usable30": 19,
           "conc": 5,
           "rollouts": 3021,
           "doing": ""
         },
         {
           "tag": "TB DGM s2",
-          "usable30": 25,
+          "usable30": 24,
           "conc": 5,
           "rollouts": 2947,
           "doing": ""
         }
       ],
-      "cpu_busy": 50,
-      "load": 5,
+      "cpu_busy": 40,
+      "load": 6,
       "cores": 16,
       "disk_free_g": 95,
-      "mem_free_g": 51,
-      "usable30": 45,
+      "mem_free_g": 52,
+      "usable30": 43,
       "relay_ok": true
     },
     {
@@ -55,9 +57,9 @@
         },
         {
           "tag": "TB ModularRSI s1",
-          "usable30": 14,
+          "usable30": 15,
           "conc": "2",
-          "rollouts": 2487,
+          "rollouts": 2488,
           "doing": ""
         },
         {
@@ -68,12 +70,12 @@
           "doing": ""
         }
       ],
-      "cpu_busy": 18,
+      "cpu_busy": 14,
       "load": 3,
       "cores": 16,
       "disk_free_g": 85,
       "mem_free_g": 39,
-      "usable30": 27,
+      "usable30": 28,
       "relay_ok": true
     },
     {
@@ -172,7 +174,7 @@
     "tb21_running_cells": 7,
     "apex_done_cells": 9,
     "apex_running_cells": 10,
-    "total_search_rollouts": 126790
+    "total_search_rollouts": 126792
   },
   "h0": {
     "tb21": {
@@ -472,7 +474,7 @@
       "h0_train": null,
       "best_train": null,
       "test_avg3": null,
-      "rollouts": 2487,
+      "rollouts": 2488,
       "selected_or_incumbent": "晋升: 0 个变体",
       "score_note": "累计通过率 87.0%"
     },
@@ -727,7 +729,7 @@
       "h0_train": null,
       "best_train": null,
       "test_avg3": null,
-      "rollouts": 4518,
+      "rollouts": 4519,
       "selected_or_incumbent": "晋升: 8 个变体",
       "score_note": "累计通过率 75.8%"
     },
@@ -1056,7 +1058,7 @@
       "h0_train": null,
       "best_train": null,
       "test_avg3": null,
-      "rollouts": 2487,
+      "rollouts": 2488,
       "selected_or_incumbent": "晋升: 0 个变体",
       "score_note": "累计通过率 87.0%",
       "method_label": "ModularRSI",
@@ -1357,7 +1359,7 @@
       "h0_train": null,
       "best_train": null,
       "test_avg3": null,
-      "rollouts": 4518,
+      "rollouts": 4519,
       "selected_or_incumbent": "晋升: 8 个变体",
       "score_note": "累计通过率 75.8%",
       "method_label": "ModularRSI",
