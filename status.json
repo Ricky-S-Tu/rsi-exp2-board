@@ -1,5 +1,5 @@
 {
-  "updated_at_bj": "2026-12-14 18:55:16",
+  "updated_at_bj": "2026-12-14 19:11:31",
   "lost_hosts": [
     "8.208.26.204",
     "memento-harbor",
@@ -30,22 +30,30 @@
     {
       "name": "memento-harbor-new",
       "where": "阿里云 · 16 核",
-      "state": "problem",
-      "state_text": "连不上",
-      "note": "这一次没连上，上面的格子现在什么状态不知道",
-      "problems": [
-        "这一次没连上，上面的格子现在什么状态不知道"
+      "state": "ok",
+      "state_text": "正常",
+      "note": "磁盘余 36G，偏紧；还有余量",
+      "problems": [],
+      "info": [
+        "磁盘余 36G，偏紧",
+        "还有余量"
       ],
-      "info": [],
-      "cells": [],
-      "unreachable": true,
-      "cpu_busy": null,
-      "load": null,
-      "cores": null,
-      "disk_free_g": null,
-      "mem_free_g": null,
-      "usable30": 0,
-      "relay_ok": false
+      "cells": [
+        {
+          "tag": "TB DGM s0",
+          "usable30": 9,
+          "conc": 5,
+          "rollouts": 3416,
+          "doing": ""
+        }
+      ],
+      "cpu_busy": 19,
+      "load": 4,
+      "cores": 16,
+      "disk_free_g": 36,
+      "mem_free_g": 41,
+      "usable30": 9,
+      "relay_ok": true
     },
     {
       "name": "8.208.26.204",
