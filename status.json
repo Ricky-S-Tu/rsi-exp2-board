@@ -1,5 +1,5 @@
 {
-  "updated_at_bj": "2026-12-18 02:37:33",
+  "updated_at_bj": "2026-12-18 02:52:33",
   "lost_hosts": [],
   "servers": [
     {
@@ -34,7 +34,7 @@
       ],
       "info": [],
       "cells": [],
-      "cpu_busy": 18,
+      "cpu_busy": 2,
       "load": 2,
       "cores": 16,
       "disk_free_g": 15,
@@ -141,7 +141,7 @@
     "tb21_running_cells": 2,
     "apex_done_cells": 16,
     "apex_running_cells": 3,
-    "total_search_rollouts": 156606
+    "total_search_rollouts": 156746
   },
   "h0": {
     "tb21": {
@@ -319,11 +319,11 @@
       "status": "running",
       "stage_text": "第 9/20 轮",
       "stage_detail": "第 9/20 轮 (原版 T=20 轮 × m=2)",
-      "progress_pct": 46,
+      "progress_pct": 48,
       "h0_train": 0.8868,
       "best_train": 0.9057,
       "test_avg3": null,
-      "rollouts": 1945,
+      "rollouts": 2022,
       "selected_or_incumbent": "擂主: r2B",
       "score_note": null
     },
@@ -364,11 +364,11 @@
       "status": "running",
       "stage_text": "节点 7/15",
       "stage_detail": "节点 7/15 (15 节点 + avg@5 终审)",
-      "progress_pct": 43,
+      "progress_pct": 44,
       "h0_train": 0.8792,
       "best_train": 0.8792,
       "test_avg3": null,
-      "rollouts": 2267,
+      "rollouts": 2302,
       "selected_or_incumbent": "Best: d6e05a90",
       "score_note": null
     },
@@ -578,7 +578,7 @@
       "h0_train": 0.6856,
       "best_train": 0.8198,
       "test_avg3": null,
-      "rollouts": 9296,
+      "rollouts": 9324,
       "selected_or_incumbent": "擂主: r9B",
       "score_note": null
     },
@@ -889,11 +889,11 @@
       "status": "running",
       "stage_text": "第 9/20 轮",
       "stage_detail": "第 9/20 轮 (原版 T=20 轮 × m=2)",
-      "progress_pct": 46,
+      "progress_pct": 48,
       "h0_train": 0.8868,
       "best_train": 0.9057,
       "test_avg3": null,
-      "rollouts": 1945,
+      "rollouts": 2022,
       "selected_or_incumbent": "擂主: r2B",
       "score_note": null,
       "method_label": "RRSI",
@@ -940,11 +940,11 @@
       "status": "running",
       "stage_text": "节点 7/15",
       "stage_detail": "节点 7/15 (15 节点 + avg@5 终审)",
-      "progress_pct": 43,
+      "progress_pct": 44,
       "h0_train": 0.8792,
       "best_train": 0.8792,
       "test_avg3": null,
-      "rollouts": 2267,
+      "rollouts": 2302,
       "selected_or_incumbent": "Best: d6e05a90",
       "score_note": null,
       "method_label": "DarwinX",
@@ -1194,7 +1194,7 @@
       "h0_train": 0.6856,
       "best_train": 0.8198,
       "test_avg3": null,
-      "rollouts": 9296,
+      "rollouts": 9324,
       "selected_or_incumbent": "擂主: r9B",
       "score_note": null,
       "method_label": "RRSI",
