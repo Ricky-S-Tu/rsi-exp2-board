@@ -1,5 +1,5 @@
 {
-  "updated_at_bj": "2026-12-17 18:37:33",
+  "updated_at_bj": "2026-12-17 18:52:36",
   "lost_hosts": [],
   "servers": [
     {
@@ -34,8 +34,8 @@
       ],
       "info": [],
       "cells": [],
-      "cpu_busy": 11,
-      "load": 1,
+      "cpu_busy": 8,
+      "load": 2,
       "cores": 16,
       "disk_free_g": 16,
       "mem_free_g": 43,
@@ -141,7 +141,7 @@
     "tb21_running_cells": 2,
     "apex_done_cells": 16,
     "apex_running_cells": 3,
-    "total_search_rollouts": 154266
+    "total_search_rollouts": 154319
   },
   "h0": {
     "tb21": {
@@ -364,11 +364,11 @@
       "status": "running",
       "stage_text": "节点 5/15",
       "stage_detail": "节点 5/15 (15 节点 + avg@5 终审)",
-      "progress_pct": 31,
+      "progress_pct": 32,
       "h0_train": 0.8792,
       "best_train": 0.8792,
       "test_avg3": null,
-      "rollouts": 1644,
+      "rollouts": 1687,
       "selected_or_incumbent": "Best: d6e05a90",
       "score_note": null
     },
@@ -563,7 +563,7 @@
       "h0_train": 0.6853,
       "best_train": 0.7126,
       "test_avg3": null,
-      "rollouts": 7267,
+      "rollouts": 7274,
       "selected_or_incumbent": "擂主: r11B",
       "score_note": null
     },
@@ -593,7 +593,7 @@
       "h0_train": 0.6869,
       "best_train": 0.7971,
       "test_avg3": null,
-      "rollouts": 9175,
+      "rollouts": 9178,
       "selected_or_incumbent": "擂主: r13B",
       "score_note": null
     },
@@ -940,11 +940,11 @@
       "status": "running",
       "stage_text": "节点 5/15",
       "stage_detail": "节点 5/15 (15 节点 + avg@5 终审)",
-      "progress_pct": 31,
+      "progress_pct": 32,
       "h0_train": 0.8792,
       "best_train": 0.8792,
       "test_avg3": null,
-      "rollouts": 1644,
+      "rollouts": 1687,
       "selected_or_incumbent": "Best: d6e05a90",
       "score_note": null,
       "method_label": "DarwinX",
@@ -1177,7 +1177,7 @@
       "h0_train": 0.6853,
       "best_train": 0.7126,
       "test_avg3": null,
-      "rollouts": 7267,
+      "rollouts": 7274,
       "selected_or_incumbent": "擂主: r11B",
       "score_note": null,
       "method_label": "RRSI",
@@ -1211,7 +1211,7 @@
       "h0_train": 0.6869,
       "best_train": 0.7971,
       "test_avg3": null,
-      "rollouts": 9175,
+      "rollouts": 9178,
       "selected_or_incumbent": "擂主: r13B",
       "score_note": null,
       "method_label": "RRSI",
