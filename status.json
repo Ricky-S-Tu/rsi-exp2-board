@@ -1,5 +1,5 @@
 {
-  "updated_at_bj": "2026-12-17 15:22:39",
+  "updated_at_bj": "2026-12-17 15:37:53",
   "lost_hosts": [],
   "servers": [
     {
@@ -34,7 +34,7 @@
       ],
       "info": [],
       "cells": [],
-      "cpu_busy": 8,
+      "cpu_busy": 11,
       "load": 2,
       "cores": 16,
       "disk_free_g": 16,
@@ -141,14 +141,14 @@
     "tb21_running_cells": 3,
     "apex_done_cells": 16,
     "apex_running_cells": 3,
-    "total_search_rollouts": 153411
+    "total_search_rollouts": 153480
   },
   "h0": {
     "tb21": {
       "test_avg3": 0.919192,
       "test_std": 0.017495,
       "rollouts": 297,
-      "banner_extra": " ± 1.75%（3 seeds = 297 rollouts 已完结：s0=89.90% / s1=92.93% / s2=92.93%；s2 所在主机连不上，用的是最后一次取到的成绩）"
+      "banner_extra": " ± 1.75%（3 seeds = 297 rollouts 已完结：s0=89.90% / s1=92.93% / s2=92.93%；s0、s2 所在主机连不上，用的是最后一次取到的成绩）"
     },
     "apex113": {
       "test_avg3": 0.695402,
@@ -338,7 +338,7 @@
       "h0_train": 0.8885,
       "best_train": 0.8885,
       "test_avg3": null,
-      "rollouts": 5324,
+      "rollouts": 5339,
       "selected_or_incumbent": "Best: 6785851f",
       "score_note": null
     },
@@ -364,11 +364,11 @@
       "status": "running",
       "stage_text": "节点 4/15",
       "stage_detail": "节点 4/15 (15 节点 + avg@5 终审)",
-      "progress_pct": 24,
+      "progress_pct": 25,
       "h0_train": 0.8792,
       "best_train": 0.8792,
       "test_avg3": null,
-      "rollouts": 1283,
+      "rollouts": 1317,
       "selected_or_incumbent": "Best: d6e05a90",
       "score_note": null
     },
@@ -563,7 +563,7 @@
       "h0_train": 0.6853,
       "best_train": 0.7126,
       "test_avg3": null,
-      "rollouts": 7181,
+      "rollouts": 7187,
       "selected_or_incumbent": "擂主: r11B",
       "score_note": null
     },
@@ -578,7 +578,7 @@
       "h0_train": 0.6856,
       "best_train": 0.8198,
       "test_avg3": null,
-      "rollouts": 8786,
+      "rollouts": 8797,
       "selected_or_incumbent": "擂主: r9B",
       "score_note": null
     },
@@ -593,7 +593,7 @@
       "h0_train": 0.6869,
       "best_train": 0.7971,
       "test_avg3": null,
-      "rollouts": 9140,
+      "rollouts": 9143,
       "selected_or_incumbent": "擂主: r13B",
       "score_note": null
     },
@@ -739,7 +739,7 @@
       "method_label": "H₀ (MiniAgent 基线)",
       "seed_label": "3-seed 均值",
       "status": "done",
-      "stage_detail": "3 seeds × 99 = 297 rollouts 已全部跑满（33 道计分题 × 3） · s0=89.90%, s1=92.93%, s2=92.93% (Mean=91.92% ± 1.75%)；s2 所在主机连不上，用的是最后一次取到的成绩",
+      "stage_detail": "3 seeds × 99 = 297 rollouts 已全部跑满（33 道计分题 × 3） · s0=89.90%, s1=92.93%, s2=92.93% (Mean=91.92% ± 1.75%)；s0、s2 所在主机连不上，用的是最后一次取到的成绩",
       "h0_train": null,
       "best_train": null,
       "test_avg3": 0.919192,
@@ -910,7 +910,7 @@
       "h0_train": 0.8885,
       "best_train": 0.8885,
       "test_avg3": null,
-      "rollouts": 5324,
+      "rollouts": 5339,
       "selected_or_incumbent": "Best: 6785851f",
       "score_note": null,
       "method_label": "DarwinX",
@@ -940,11 +940,11 @@
       "status": "running",
       "stage_text": "节点 4/15",
       "stage_detail": "节点 4/15 (15 节点 + avg@5 终审)",
-      "progress_pct": 24,
+      "progress_pct": 25,
       "h0_train": 0.8792,
       "best_train": 0.8792,
       "test_avg3": null,
-      "rollouts": 1283,
+      "rollouts": 1317,
       "selected_or_incumbent": "Best: d6e05a90",
       "score_note": null,
       "method_label": "DarwinX",
@@ -1177,7 +1177,7 @@
       "h0_train": 0.6853,
       "best_train": 0.7126,
       "test_avg3": null,
-      "rollouts": 7181,
+      "rollouts": 7187,
       "selected_or_incumbent": "擂主: r11B",
       "score_note": null,
       "method_label": "RRSI",
@@ -1194,7 +1194,7 @@
       "h0_train": 0.6856,
       "best_train": 0.8198,
       "test_avg3": null,
-      "rollouts": 8786,
+      "rollouts": 8797,
       "selected_or_incumbent": "擂主: r9B",
       "score_note": null,
       "method_label": "RRSI",
@@ -1211,7 +1211,7 @@
       "h0_train": 0.6869,
       "best_train": 0.7971,
       "test_avg3": null,
-      "rollouts": 9140,
+      "rollouts": 9143,
       "selected_or_incumbent": "擂主: r13B",
       "score_note": null,
       "method_label": "RRSI",
