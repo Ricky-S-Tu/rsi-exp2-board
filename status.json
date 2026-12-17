@@ -1,8 +1,7 @@
 {
-  "updated_at_bj": "2026-12-17 20:37:57",
+  "updated_at_bj": "2026-12-17 20:53:11",
   "lost_hosts": [
-    "8.208.26.204",
-    "memento-harbor-new"
+    "8.208.26.204"
   ],
   "servers": [
     {
@@ -144,7 +143,7 @@
     "tb21_running_cells": 2,
     "apex_done_cells": 16,
     "apex_running_cells": 0,
-    "total_search_rollouts": 154539
+    "total_search_rollouts": 154583
   },
   "h0": {
     "tb21": {
@@ -215,17 +214,15 @@
       "benchmark": "tb21",
       "seed": 1,
       "status": "done",
-      "stage_text": "已完成终考 · 主机失联",
-      "stage_detail": "搜索 + Test avg@3 已全部完成（⚠ 主机 memento-harbor-new 暂时连不上，以下是 12-17 20:22 最后一次取到的数据；成绩已定，不受影响）",
+      "stage_text": "已完成终考",
+      "stage_detail": "搜索 + Test avg@3 已全部完成",
       "progress_pct": 100,
       "h0_train": 0.8922,
       "best_train": 0.9327,
       "test_avg3": 0.9394,
       "rollouts": 1018,
       "selected_or_incumbent": "Best: iteration_009",
-      "score_note": null,
-      "host_lost": true,
-      "last_seen_bj": "2026-12-17 20:22:31"
+      "score_note": null
     },
     {
       "method": "ahe",
@@ -293,17 +290,15 @@
       "benchmark": "tb21",
       "seed": 0,
       "status": "done",
-      "stage_text": "已完成终考 · 主机失联",
-      "stage_detail": "搜索 + Test avg@3 已全部完成（⚠ 主机 memento-harbor-new 暂时连不上，以下是 12-17 20:22 最后一次取到的数据；成绩已定，不受影响）",
+      "stage_text": "已完成终考",
+      "stage_detail": "搜索 + Test avg@3 已全部完成",
       "progress_pct": 100,
       "h0_train": 0.8396,
       "best_train": 0.902,
       "test_avg3": 0.9091,
       "rollouts": 4381,
       "selected_or_incumbent": "擂主: r7A",
-      "score_note": null,
-      "host_lost": true,
-      "last_seen_bj": "2026-12-17 20:22:31"
+      "score_note": null
     },
     {
       "method": "rrsi",
@@ -329,11 +324,11 @@
       "status": "running",
       "stage_text": "第 7/20 轮",
       "stage_detail": "第 7/20 轮 (原版 T=20 轮 × m=2)",
-      "progress_pct": 35,
+      "progress_pct": 36,
       "h0_train": 0.8868,
       "best_train": 0.9057,
       "test_avg3": null,
-      "rollouts": 1511,
+      "rollouts": 1552,
       "selected_or_incumbent": "擂主: r2B",
       "score_note": null
     },
@@ -378,7 +373,7 @@
       "h0_train": 0.8792,
       "best_train": 0.8792,
       "test_avg3": null,
-      "rollouts": 1736,
+      "rollouts": 1739,
       "selected_or_incumbent": "Best: d6e05a90",
       "score_note": null
     },
@@ -387,17 +382,15 @@
       "benchmark": "tb21",
       "seed": 0,
       "status": "done",
-      "stage_text": "已完成终考 · 主机失联",
-      "stage_detail": "搜索 + Test avg@3 已全部完成（⚠ 主机 memento-harbor-new 暂时连不上，以下是 12-17 20:22 最后一次取到的数据；成绩已定，不受影响）",
+      "stage_text": "已完成终考",
+      "stage_detail": "搜索 + Test avg@3 已全部完成",
       "progress_pct": 100,
       "h0_train": 0.8627,
       "best_train": 0.9216,
       "test_avg3": 0.9091,
       "rollouts": 4193,
       "selected_or_incumbent": "Best: gen005_c1",
-      "score_note": null,
-      "host_lost": true,
-      "last_seen_bj": "2026-12-17 20:22:31"
+      "score_note": null
     },
     {
       "method": "dgm",
@@ -466,17 +459,15 @@
       "benchmark": "tb21",
       "seed": 2,
       "status": "done",
-      "stage_text": "已完成终考 · 主机失联",
-      "stage_detail": "搜索 + Test avg@3 已全部完成（⚠ 主机 memento-harbor-new 暂时连不上，以下是 12-17 20:22 最后一次取到的数据；成绩已定，不受影响）",
+      "stage_text": "已完成终考",
+      "stage_detail": "搜索 + Test avg@3 已全部完成",
       "progress_pct": 100,
       "h0_train": null,
       "best_train": null,
       "test_avg3": 0.9091,
       "rollouts": 2544,
       "selected_or_incumbent": "晋升: 0 个变体",
-      "score_note": "累计通过率 86.4%",
-      "host_lost": true,
-      "last_seen_bj": "2026-12-17 20:22:31"
+      "score_note": "累计通过率 86.4%"
     },
     {
       "method": "ahe",
@@ -818,8 +809,8 @@
       "benchmark": "tb21",
       "seed": 1,
       "status": "done",
-      "stage_text": "已完成终考 · 主机失联",
-      "stage_detail": "搜索 + Test avg@3 已全部完成（⚠ 主机 memento-harbor-new 暂时连不上，以下是 12-17 20:22 最后一次取到的数据；成绩已定，不受影响）",
+      "stage_text": "已完成终考",
+      "stage_detail": "搜索 + Test avg@3 已全部完成",
       "progress_pct": 100,
       "h0_train": 0.8922,
       "best_train": 0.9327,
@@ -827,8 +818,6 @@
       "rollouts": 1018,
       "selected_or_incumbent": "Best: iteration_009",
       "score_note": null,
-      "host_lost": true,
-      "last_seen_bj": "2026-12-17 20:22:31",
       "method_label": "AHE",
       "seed_label": "seed_1"
     },
@@ -906,8 +895,8 @@
       "benchmark": "tb21",
       "seed": 0,
       "status": "done",
-      "stage_text": "已完成终考 · 主机失联",
-      "stage_detail": "搜索 + Test avg@3 已全部完成（⚠ 主机 memento-harbor-new 暂时连不上，以下是 12-17 20:22 最后一次取到的数据；成绩已定，不受影响）",
+      "stage_text": "已完成终考",
+      "stage_detail": "搜索 + Test avg@3 已全部完成",
       "progress_pct": 100,
       "h0_train": 0.8396,
       "best_train": 0.902,
@@ -915,8 +904,6 @@
       "rollouts": 4381,
       "selected_or_incumbent": "擂主: r7A",
       "score_note": null,
-      "host_lost": true,
-      "last_seen_bj": "2026-12-17 20:22:31",
       "method_label": "RRSI",
       "seed_label": "seed_0"
     },
@@ -946,11 +933,11 @@
       "status": "running",
       "stage_text": "第 7/20 轮",
       "stage_detail": "第 7/20 轮 (原版 T=20 轮 × m=2)",
-      "progress_pct": 35,
+      "progress_pct": 36,
       "h0_train": 0.8868,
       "best_train": 0.9057,
       "test_avg3": null,
-      "rollouts": 1511,
+      "rollouts": 1552,
       "selected_or_incumbent": "擂主: r2B",
       "score_note": null,
       "method_label": "RRSI",
@@ -1001,7 +988,7 @@
       "h0_train": 0.8792,
       "best_train": 0.8792,
       "test_avg3": null,
-      "rollouts": 1736,
+      "rollouts": 1739,
       "selected_or_incumbent": "Best: d6e05a90",
       "score_note": null,
       "method_label": "DarwinX",
@@ -1012,8 +999,8 @@
       "benchmark": "tb21",
       "seed": 0,
       "status": "done",
-      "stage_text": "已完成终考 · 主机失联",
-      "stage_detail": "搜索 + Test avg@3 已全部完成（⚠ 主机 memento-harbor-new 暂时连不上，以下是 12-17 20:22 最后一次取到的数据；成绩已定，不受影响）",
+      "stage_text": "已完成终考",
+      "stage_detail": "搜索 + Test avg@3 已全部完成",
       "progress_pct": 100,
       "h0_train": 0.8627,
       "best_train": 0.9216,
@@ -1021,8 +1008,6 @@
       "rollouts": 4193,
       "selected_or_incumbent": "Best: gen005_c1",
       "score_note": null,
-      "host_lost": true,
-      "last_seen_bj": "2026-12-17 20:22:31",
       "method_label": "DGM",
       "seed_label": "seed_0"
     },
@@ -1101,8 +1086,8 @@
       "benchmark": "tb21",
       "seed": 2,
       "status": "done",
-      "stage_text": "已完成终考 · 主机失联",
-      "stage_detail": "搜索 + Test avg@3 已全部完成（⚠ 主机 memento-harbor-new 暂时连不上，以下是 12-17 20:22 最后一次取到的数据；成绩已定，不受影响）",
+      "stage_text": "已完成终考",
+      "stage_detail": "搜索 + Test avg@3 已全部完成",
       "progress_pct": 100,
       "h0_train": null,
       "best_train": null,
@@ -1110,8 +1095,6 @@
       "rollouts": 2544,
       "selected_or_incumbent": "晋升: 0 个变体",
       "score_note": "累计通过率 86.4%",
-      "host_lost": true,
-      "last_seen_bj": "2026-12-17 20:22:31",
       "method_label": "ModularRSI",
       "seed_label": "seed_2"
     },
