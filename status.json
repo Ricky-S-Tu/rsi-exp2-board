@@ -1,5 +1,5 @@
 {
-  "updated_at_bj": "2026-12-18 22:54:34",
+  "updated_at_bj": "2026-12-18 23:09:14",
   "lost_hosts": [
     "8.208.26.204",
     "memento-harbor",
@@ -30,21 +30,21 @@
       "name": "memento-harbor-new",
       "where": "阿里云 · 16 核",
       "state": "problem",
-      "state_text": "连不上",
-      "note": "这一次没连上，上面的格子现在什么状态不知道",
+      "state_text": "需处理",
+      "note": "代码版本是 ccfecf1，应为 ccfecf1；磁盘只剩 19G",
       "problems": [
-        "这一次没连上，上面的格子现在什么状态不知道"
+        "代码版本是 ccfecf1，应为 ccfecf1",
+        "磁盘只剩 19G"
       ],
       "info": [],
       "cells": [],
-      "unreachable": true,
-      "cpu_busy": null,
-      "load": null,
-      "cores": null,
-      "disk_free_g": null,
-      "mem_free_g": null,
+      "cpu_busy": 23,
+      "load": 1,
+      "cores": 16,
+      "disk_free_g": 19,
+      "mem_free_g": 42,
       "usable30": 0,
-      "relay_ok": false
+      "relay_ok": true
     },
     {
       "name": "8.208.26.204",
