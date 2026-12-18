@@ -1,5 +1,5 @@
 {
-  "updated_at_bj": "2026-12-18 18:07:54",
+  "updated_at_bj": "2026-12-18 18:23:01",
   "lost_hosts": [],
   "servers": [
     {
@@ -34,7 +34,7 @@
       ],
       "info": [],
       "cells": [],
-      "cpu_busy": 9,
+      "cpu_busy": 16,
       "load": 2,
       "cores": 16,
       "disk_free_g": 19,
@@ -147,7 +147,7 @@
     "apex_running_cells": 3,
     "tb41_done_cells": 0,
     "tb41_running_cells": 1,
-    "total_search_rollouts": 165131
+    "total_search_rollouts": 165380
   },
   "h0": {
     "tb21": {
@@ -163,10 +163,10 @@
       "banner_extra": "（261 rollouts 已完结）"
     },
     "tb41": {
-      "test_avg3": 0.1111,
+      "test_avg3": 0.2222,
       "test_std": null,
-      "rollouts": 9,
-      "banner_extra": "（H₀ 体检进行中 9/189）"
+      "rollouts": 18,
+      "banner_extra": "（H₀ 体检进行中 18/189）"
     }
   },
   "tb41_preflight": {
@@ -192,10 +192,10 @@
       }
     ],
     "h0_running": true,
-    "h0_tasks_done": 3,
-    "h0_rollouts": 9,
-    "h0_mean": 0.1111,
-    "checked_at_bj": "2026-12-18 18:07:31"
+    "h0_tasks_done": 6,
+    "h0_rollouts": 18,
+    "h0_mean": 0.2222,
+    "checked_at_bj": "2026-12-18 18:22:30"
   },
   "methods_order": [
     "ahe",
@@ -363,7 +363,7 @@
       "h0_train": 0.8868,
       "best_train": 0.9057,
       "test_avg3": null,
-      "rollouts": 3446,
+      "rollouts": 3455,
       "selected_or_incumbent": "擂主: r2B",
       "score_note": null
     },
@@ -404,11 +404,11 @@
       "status": "running",
       "stage_text": "节点 12/15",
       "stage_detail": "节点 12/15 (15 节点 + avg@5 终审)",
-      "progress_pct": 74,
+      "progress_pct": 76,
       "h0_train": 0.8792,
       "best_train": 0.8792,
       "test_avg3": null,
-      "rollouts": 3875,
+      "rollouts": 3960,
       "selected_or_incumbent": "Best: d6e05a90",
       "score_note": null
     },
@@ -603,7 +603,7 @@
       "h0_train": 0.6853,
       "best_train": 0.7362,
       "test_avg3": null,
-      "rollouts": 9620,
+      "rollouts": 9699,
       "selected_or_incumbent": "擂主: r12B",
       "score_note": null
     },
@@ -618,7 +618,7 @@
       "h0_train": 0.6856,
       "best_train": 0.8218,
       "test_avg3": null,
-      "rollouts": 10942,
+      "rollouts": 11016,
       "selected_or_incumbent": "擂主: r16A",
       "score_note": null
     },
@@ -633,7 +633,7 @@
       "h0_train": 0.6869,
       "best_train": 0.7971,
       "test_avg3": null,
-      "rollouts": 11394,
+      "rollouts": 11396,
       "selected_or_incumbent": "擂主: r13B",
       "score_note": null
     },
@@ -1185,7 +1185,7 @@
       "h0_train": 0.8868,
       "best_train": 0.9057,
       "test_avg3": null,
-      "rollouts": 3446,
+      "rollouts": 3455,
       "selected_or_incumbent": "擂主: r2B",
       "score_note": null,
       "method_label": "RRSI",
@@ -1232,11 +1232,11 @@
       "status": "running",
       "stage_text": "节点 12/15",
       "stage_detail": "节点 12/15 (15 节点 + avg@5 终审)",
-      "progress_pct": 74,
+      "progress_pct": 76,
       "h0_train": 0.8792,
       "best_train": 0.8792,
       "test_avg3": null,
-      "rollouts": 3875,
+      "rollouts": 3960,
       "selected_or_incumbent": "Best: d6e05a90",
       "score_note": null,
       "method_label": "DarwinX",
@@ -1469,7 +1469,7 @@
       "h0_train": 0.6853,
       "best_train": 0.7362,
       "test_avg3": null,
-      "rollouts": 9620,
+      "rollouts": 9699,
       "selected_or_incumbent": "擂主: r12B",
       "score_note": null,
       "method_label": "RRSI",
@@ -1486,7 +1486,7 @@
       "h0_train": 0.6856,
       "best_train": 0.8218,
       "test_avg3": null,
-      "rollouts": 10942,
+      "rollouts": 11016,
       "selected_or_incumbent": "擂主: r16A",
       "score_note": null,
       "method_label": "RRSI",
@@ -1503,7 +1503,7 @@
       "h0_train": 0.6869,
       "best_train": 0.7971,
       "test_avg3": null,
-      "rollouts": 11394,
+      "rollouts": 11396,
       "selected_or_incumbent": "擂主: r13B",
       "score_note": null,
       "method_label": "RRSI",
@@ -1667,11 +1667,11 @@
       "method_label": "H₀ (MiniAgent 基线 · max_turns=300)",
       "seed_label": "共享基线",
       "status": "running",
-      "stage_detail": "H₀ 体检运行中 (9/189 rollouts)",
+      "stage_detail": "H₀ 体检运行中 (18/189 rollouts)",
       "h0_train": null,
       "best_train": null,
-      "test_avg3": 0.1111,
-      "rollouts": 9,
+      "test_avg3": 0.2222,
+      "rollouts": 18,
       "selected_or_incumbent": "unmodified_h0_tb41"
     },
     {
