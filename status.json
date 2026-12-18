@@ -1,5 +1,5 @@
 {
-  "updated_at_bj": "2026-12-19 03:22:48",
+  "updated_at_bj": "2026-12-19 03:37:48",
   "lost_hosts": [],
   "servers": [
     {
@@ -34,8 +34,8 @@
         "工作区有 4 个已跟踪文件改动"
       ],
       "cells": [],
-      "cpu_busy": 16,
-      "load": 1,
+      "cpu_busy": 12,
+      "load": 2,
       "cores": 16,
       "disk_free_g": 19,
       "mem_free_g": 42,
@@ -57,7 +57,7 @@
       ],
       "cells": [],
       "cpu_busy": 0,
-      "load": 1,
+      "load": 0,
       "cores": 16,
       "disk_free_g": 29,
       "mem_free_g": 55,
@@ -149,7 +149,7 @@
     "apex_running_cells": 1,
     "tb41_done_cells": 0,
     "tb41_running_cells": 0,
-    "total_search_rollouts": 171659
+    "total_search_rollouts": 171718
   },
   "h0": {
     "tb21": {
@@ -199,7 +199,7 @@
     "h0_tasks_done": 24,
     "h0_rollouts": 72,
     "h0_mean": 0.3611,
-    "checked_at_bj": "2026-12-19 03:22:28"
+    "checked_at_bj": "2026-12-19 03:37:28"
   },
   "methods_order": [
     "ahe",
@@ -361,13 +361,13 @@
       "benchmark": "tb21",
       "seed": 2,
       "status": "running",
-      "stage_text": "第 20/20 轮",
-      "stage_detail": "第 20/20 轮 (原版 T=20 轮 × m=2)",
-      "progress_pct": 98,
+      "stage_text": "终考中 (21/99)",
+      "stage_detail": "搜索已完成 · Test avg@3 评测中 (21/99)",
+      "progress_pct": 99,
       "h0_train": 0.8868,
       "best_train": 0.9057,
       "test_avg3": null,
-      "rollouts": 4425,
+      "rollouts": 4426,
       "selected_or_incumbent": "擂主: r2B",
       "score_note": null
     },
@@ -607,7 +607,7 @@
       "h0_train": 0.6853,
       "best_train": 0.7362,
       "test_avg3": null,
-      "rollouts": 11533,
+      "rollouts": 11591,
       "selected_or_incumbent": "擂主: r12B",
       "score_note": null
     },
@@ -1183,13 +1183,13 @@
       "benchmark": "tb21",
       "seed": 2,
       "status": "running",
-      "stage_text": "第 20/20 轮",
-      "stage_detail": "第 20/20 轮 (原版 T=20 轮 × m=2)",
-      "progress_pct": 98,
+      "stage_text": "终考中 (21/99)",
+      "stage_detail": "搜索已完成 · Test avg@3 评测中 (21/99)",
+      "progress_pct": 99,
       "h0_train": 0.8868,
       "best_train": 0.9057,
       "test_avg3": null,
-      "rollouts": 4425,
+      "rollouts": 4426,
       "selected_or_incumbent": "擂主: r2B",
       "score_note": null,
       "method_label": "RRSI",
@@ -1473,7 +1473,7 @@
       "h0_train": 0.6853,
       "best_train": 0.7362,
       "test_avg3": null,
-      "rollouts": 11533,
+      "rollouts": 11591,
       "selected_or_incumbent": "擂主: r12B",
       "score_note": null,
       "method_label": "RRSI",
