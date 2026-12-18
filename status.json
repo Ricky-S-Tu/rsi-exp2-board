@@ -1,5 +1,5 @@
 {
-  "updated_at_bj": "2026-12-18 12:26:18",
+  "updated_at_bj": "2026-12-18 12:28:09",
   "lost_hosts": [],
   "servers": [
     {
@@ -34,7 +34,7 @@
       ],
       "info": [],
       "cells": [],
-      "cpu_busy": 26,
+      "cpu_busy": 2,
       "load": 2,
       "cores": 16,
       "disk_free_g": 20,
@@ -147,7 +147,7 @@
     "apex_running_cells": 3,
     "tb41_done_cells": 0,
     "tb41_running_cells": 1,
-    "total_search_rollouts": 160631
+    "total_search_rollouts": 160643
   },
   "h0": {
     "tb21": {
@@ -638,7 +638,7 @@
       "h0_train": 0.6853,
       "best_train": 0.7362,
       "test_avg3": null,
-      "rollouts": 8560,
+      "rollouts": 8567,
       "selected_or_incumbent": "擂主: r12B",
       "score_note": null
     },
@@ -653,7 +653,7 @@
       "h0_train": 0.6856,
       "best_train": 0.8198,
       "test_avg3": null,
-      "rollouts": 9997,
+      "rollouts": 10001,
       "selected_or_incumbent": "擂主: r9B",
       "score_note": null
     },
@@ -668,7 +668,7 @@
       "h0_train": 0.6869,
       "best_train": 0.7971,
       "test_avg3": null,
-      "rollouts": 10469,
+      "rollouts": 10470,
       "selected_or_incumbent": "擂主: r13B",
       "score_note": null
     },
@@ -1504,7 +1504,7 @@
       "h0_train": 0.6853,
       "best_train": 0.7362,
       "test_avg3": null,
-      "rollouts": 8560,
+      "rollouts": 8567,
       "selected_or_incumbent": "擂主: r12B",
       "score_note": null,
       "method_label": "RRSI",
@@ -1521,7 +1521,7 @@
       "h0_train": 0.6856,
       "best_train": 0.8198,
       "test_avg3": null,
-      "rollouts": 9997,
+      "rollouts": 10001,
       "selected_or_incumbent": "擂主: r9B",
       "score_note": null,
       "method_label": "RRSI",
@@ -1538,7 +1538,7 @@
       "h0_train": 0.6869,
       "best_train": 0.7971,
       "test_avg3": null,
-      "rollouts": 10469,
+      "rollouts": 10470,
       "selected_or_incumbent": "擂主: r13B",
       "score_note": null,
       "method_label": "RRSI",
