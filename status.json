@@ -1,5 +1,5 @@
 {
-  "updated_at_bj": "2026-12-19 01:53:11",
+  "updated_at_bj": "2026-12-19 02:07:52",
   "lost_hosts": [],
   "servers": [
     {
@@ -147,7 +147,7 @@
     "apex_running_cells": 2,
     "tb41_done_cells": 0,
     "tb41_running_cells": 1,
-    "total_search_rollouts": 171305
+    "total_search_rollouts": 171312
   },
   "h0": {
     "tb21": {
@@ -163,10 +163,10 @@
       "banner_extra": "（261 rollouts 已完结）"
     },
     "tb41": {
-      "test_avg3": 0.3492,
+      "test_avg3": 0.3681,
       "test_std": null,
-      "rollouts": 63,
-      "banner_extra": "（H₀ 体检进行中 63/189）"
+      "rollouts": 68,
+      "banner_extra": "（H₀ 体检进行中 68/189）"
     }
   },
   "tb41_preflight": {
@@ -193,9 +193,9 @@
     ],
     "h0_running": true,
     "h0_tasks_done": 21,
-    "h0_rollouts": 63,
-    "h0_mean": 0.3492,
-    "checked_at_bj": "2026-12-19 01:52:29"
+    "h0_rollouts": 68,
+    "h0_mean": 0.3681,
+    "checked_at_bj": "2026-12-19 02:07:29"
   },
   "methods_order": [
     "ahe",
@@ -363,7 +363,7 @@
       "h0_train": 0.8868,
       "best_train": 0.9057,
       "test_avg3": null,
-      "rollouts": 4210,
+      "rollouts": 4217,
       "selected_or_incumbent": "擂主: r2B",
       "score_note": null
     },
@@ -612,8 +612,8 @@
       "benchmark": "apex113",
       "seed": 1,
       "status": "running",
-      "stage_text": "终考中 (205/261)",
-      "stage_detail": "搜索已完成 · Test avg@3 评测中 (205/261)",
+      "stage_text": "终考中 (255/261)",
+      "stage_detail": "搜索已完成 · Test avg@3 评测中 (255/261)",
       "progress_pct": 99,
       "h0_train": 0.6856,
       "best_train": 0.8218,
@@ -1185,7 +1185,7 @@
       "h0_train": 0.8868,
       "best_train": 0.9057,
       "test_avg3": null,
-      "rollouts": 4210,
+      "rollouts": 4217,
       "selected_or_incumbent": "擂主: r2B",
       "score_note": null,
       "method_label": "RRSI",
@@ -1480,8 +1480,8 @@
       "benchmark": "apex113",
       "seed": 1,
       "status": "running",
-      "stage_text": "终考中 (205/261)",
-      "stage_detail": "搜索已完成 · Test avg@3 评测中 (205/261)",
+      "stage_text": "终考中 (255/261)",
+      "stage_detail": "搜索已完成 · Test avg@3 评测中 (255/261)",
       "progress_pct": 99,
       "h0_train": 0.6856,
       "best_train": 0.8218,
@@ -1667,11 +1667,11 @@
       "method_label": "H₀ (MiniAgent 基线 · max_turns=300)",
       "seed_label": "共享基线",
       "status": "running",
-      "stage_detail": "H₀ 体检运行中 (63/189 rollouts)",
+      "stage_detail": "H₀ 体检运行中 (68/189 rollouts)",
       "h0_train": null,
       "best_train": null,
-      "test_avg3": 0.3492,
-      "rollouts": 63,
+      "test_avg3": 0.3681,
+      "rollouts": 68,
       "selected_or_incumbent": "unmodified_h0_tb41"
     },
     {
