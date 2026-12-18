@@ -1,5 +1,5 @@
 {
-  "updated_at_bj": "2026-12-19 04:38:05",
+  "updated_at_bj": "2026-12-19 04:52:48",
   "lost_hosts": [],
   "servers": [
     {
@@ -13,8 +13,8 @@
         "工作区有 4 个已跟踪文件改动"
       ],
       "cells": [],
-      "cpu_busy": 1,
-      "load": 0,
+      "cpu_busy": 6,
+      "load": 1,
       "cores": 16,
       "disk_free_g": 56,
       "mem_free_g": 54,
@@ -34,7 +34,7 @@
         "工作区有 4 个已跟踪文件改动"
       ],
       "cells": [],
-      "cpu_busy": 9,
+      "cpu_busy": 1,
       "load": 2,
       "cores": 16,
       "disk_free_g": 19,
@@ -149,7 +149,7 @@
     "apex_running_cells": 1,
     "tb41_done_cells": 0,
     "tb41_running_cells": 0,
-    "total_search_rollouts": 172035
+    "total_search_rollouts": 172129
   },
   "h0": {
     "tb21": {
@@ -199,7 +199,7 @@
     "h0_tasks_done": 24,
     "h0_rollouts": 72,
     "h0_mean": 0.3611,
-    "checked_at_bj": "2026-12-19 04:37:44"
+    "checked_at_bj": "2026-12-19 04:52:28"
   },
   "methods_order": [
     "ahe",
@@ -607,7 +607,7 @@
       "h0_train": 0.6853,
       "best_train": 0.7362,
       "test_avg3": null,
-      "rollouts": 11908,
+      "rollouts": 12002,
       "selected_or_incumbent": "擂主: r12B",
       "score_note": null
     },
@@ -1473,7 +1473,7 @@
       "h0_train": 0.6853,
       "best_train": 0.7362,
       "test_avg3": null,
-      "rollouts": 11908,
+      "rollouts": 12002,
       "selected_or_incumbent": "擂主: r12B",
       "score_note": null,
       "method_label": "RRSI",
