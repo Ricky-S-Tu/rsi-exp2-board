@@ -1,5 +1,5 @@
 {
-  "updated_at_bj": "2026-12-18 13:52:49",
+  "updated_at_bj": "2026-12-18 14:07:46",
   "lost_hosts": [],
   "servers": [
     {
@@ -34,7 +34,7 @@
       ],
       "info": [],
       "cells": [],
-      "cpu_busy": 20,
+      "cpu_busy": 9,
       "load": 2,
       "cores": 16,
       "disk_free_g": 20,
@@ -147,7 +147,7 @@
     "apex_running_cells": 3,
     "tb41_done_cells": 0,
     "tb41_running_cells": 0,
-    "total_search_rollouts": 161724
+    "total_search_rollouts": 161727
   },
   "h0": {
     "tb21": {
@@ -230,7 +230,7 @@
     "h0_tasks_done": 0,
     "h0_rollouts": 0,
     "h0_mean": null,
-    "checked_at_bj": "2026-12-18 13:52:29"
+    "checked_at_bj": "2026-12-18 14:07:28"
   },
   "methods_order": [
     "ahe",
@@ -398,7 +398,7 @@
       "h0_train": 0.8868,
       "best_train": 0.9057,
       "test_avg3": null,
-      "rollouts": 2805,
+      "rollouts": 2806,
       "selected_or_incumbent": "擂主: r2B",
       "score_note": null
     },
@@ -443,7 +443,7 @@
       "h0_train": 0.8792,
       "best_train": 0.8792,
       "test_avg3": null,
-      "rollouts": 3201,
+      "rollouts": 3203,
       "selected_or_incumbent": "Best: d6e05a90",
       "score_note": null
     },
@@ -1220,7 +1220,7 @@
       "h0_train": 0.8868,
       "best_train": 0.9057,
       "test_avg3": null,
-      "rollouts": 2805,
+      "rollouts": 2806,
       "selected_or_incumbent": "擂主: r2B",
       "score_note": null,
       "method_label": "RRSI",
@@ -1271,7 +1271,7 @@
       "h0_train": 0.8792,
       "best_train": 0.8792,
       "test_avg3": null,
-      "rollouts": 3201,
+      "rollouts": 3203,
       "selected_or_incumbent": "Best: d6e05a90",
       "score_note": null,
       "method_label": "DarwinX",
