@@ -182,12 +182,12 @@
       <span>服务器状态（每台机器现在能不能跑、在跑什么）</span>
       <div class="legend">
         <span class="badge b-done">● 正常</span>
-        <span class="badge b-fixing">● 需处理（真有问题）</span>
+        <span class="badge b-fixing">● 需处理</span>
         <span class="badge b-pending">● 空闲</span>
-        <span class="badge b-off">● 已停用 / 长期连不上</span>
+        <span class="badge b-off">● 未监控 / 巡检不完整</span>
       </div>
     </div>
-    <div class="srv-hint">黄色“需处理”只在真出问题时才亮：进程没了、长时间没有任何动静、模型中转不通或请求被拒、磁盘快满、机器连不上。卡片里的灰字只是说明（比如在跑终考、在分析、有旧容器待清理），不用处理。</div>
+    <div class="srv-hint">实验进度和服务器资源分开采集。进度可读但资源数据缺失时，卡片显示「巡检不完整」。黄色提示需要关注的连接、进程、磁盘或模型中转问题。</div>
     <div class="srv-grid" id="servers"></div>
 
     <div class="section-title">
@@ -231,6 +231,8 @@
       return (v === null || v === undefined) ? '—' : (v * 100).toFixed(2) + '%';
     }
     function statusBadge(st) {
+      if (st === 'disk_wait') return '<span class="badge b-fixing">等待磁盘空间</span>';
+      if (st === 'unverified') return '<span class="badge b-pending">待核实</span>';
       if (st === 'done') return '<span class="badge b-done">已完成终考</span>';
       if (st === 'running') return '<span class="badge b-running">搜索进行中</span>';
       if (st === 'lost') return '<span class="badge b-fixing">主机失联</span>';
@@ -248,7 +250,7 @@
     function render(data) {
       GLOBAL_DATA = data;
       document.getElementById('updated-at').textContent =
-        `最后更新：${data.updated_at_bj}（北京时间） · 每分钟自动刷新`
+        `最后更新：${data.updated_at_bj}（北京时间） · 约每 15 分钟采集 · 页面每分钟检查更新`
         + ((data.lost_hosts || []).length ? ` · ⚠ 连不上的主机：${data.lost_hosts.join('、')}（其格子显示的是最后一次取到的数据）` : '');
 
       const srvBadge = { ok: 'b-done', problem: 'b-fixing', lost: 'b-off', idle: 'b-pending' };
@@ -286,14 +288,16 @@
 
       const s = data.summary;
       const pf = data.tb41_preflight || null;
-      const tb41KpiVal = (s.tb41_running_cells || s.tb41_done_cells)
-        ? `${s.tb41_running_cells || 0} 格在跑 · ${s.tb41_done_cells || 0}/19 完结`
-        : (pf ? `Oracle ${pf.oracle_pass}/${pf.cpu_tasks} 通过` : '待启动');
-      const tb41KpiSub = (s.tb41_running_cells || s.tb41_done_cells)
-        ? `切分已冻结 (${pf ? `${pf.train_count} 训 / ${pf.test_count} 测` : '38/25'})`
-        : (pf
-            ? `9/9 特殊评分器通过 · ${pf.frozen ? '切分已冻结' : '待确认开启 H₀ 与冻结切分'}`
-            : '第三阶段待开启');
+      const h0State = !pf ? '' : pf.h0_disk_wait ? '等待磁盘空间'
+        : pf.h0_rollouts >= pf.cpu_tasks * 3 ? '已完成'
+        : pf.h0_running ? '运行中' : pf.h0_rollouts ? '待核实' : '待启动';
+      const tb41KpiVal = pf && pf.h0_disk_wait ? 'H₀ 等待磁盘空间'
+        : (s.tb41_running_cells || s.tb41_done_cells)
+          ? `${s.tb41_running_cells || 0} 格在跑 · ${s.tb41_done_cells || 0}/19 完结`
+          : (pf ? `Oracle ${pf.oracle_pass}/${pf.cpu_tasks} 通过` : '待启动');
+      const tb41KpiSub = pf
+        ? `H₀ ${pf.h0_rollouts || 0}/${pf.cpu_tasks * 3} · ${pf.frozen ? '切分已冻结' : '切分待冻结'}`
+        : '第三阶段待开启';
 
       document.getElementById('kpis').innerHTML = `
         <div class="kpi">
@@ -362,7 +366,7 @@
                 <span class="badge ${p.host_ok ? 'b-done' : 'b-fixing'}">Host 体检：${p.host_ok ? '通过' : '待查'} (Harbor ${p.harbor_version || '0.22.0'})</span>
                 <span class="badge ${p.oracle_done >= p.cpu_tasks ? 'b-done' : 'b-running'}">零成本 Oracle：${p.oracle_pass}/${p.cpu_tasks} 通过${p.oracle_running ? '（运行中）' : ''}</span>
                 <span class="badge ${p.root_verifier_pass === p.root_verifier_total ? 'b-done' : 'b-fixing'}">9 道 Root-Verifier 特殊题：${p.root_verifier_pass}/${p.root_verifier_total} 通过</span>
-                <span class="badge ${p.h0_rollouts > 0 ? 'b-running' : 'b-pending'}">付费 H₀ 体检：${p.h0_rollouts > 0 ? `${p.h0_rollouts}/${p.cpu_tasks * 3} rollouts` : '待确认启动'}</span>
+                <span class="badge ${p.h0_disk_wait ? 'b-fixing' : p.h0_rollouts >= p.cpu_tasks * 3 ? 'b-done' : p.h0_running ? 'b-running' : 'b-pending'}">H₀ 体检 · ${h0State} · ${p.h0_rollouts || 0}/${p.cpu_tasks * 3}</span>
                 <span class="badge ${p.frozen ? 'b-done' : 'b-fixing'}">切分文件：${p.frozen ? '已冻结' : '未冻结'}</span>
               </div>
               ${failListHtml}
