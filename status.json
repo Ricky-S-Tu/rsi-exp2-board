@@ -1,5 +1,5 @@
 {
-  "updated_at_bj": "2026-12-18 10:22:33",
+  "updated_at_bj": "2026-12-18 10:37:50",
   "lost_hosts": [],
   "servers": [
     {
@@ -141,7 +141,7 @@
     "tb21_running_cells": 2,
     "apex_done_cells": 16,
     "apex_running_cells": 3,
-    "total_search_rollouts": 159432
+    "total_search_rollouts": 159519
   },
   "h0": {
     "tb21": {
@@ -319,11 +319,11 @@
       "status": "running",
       "stage_text": "第 11/20 轮",
       "stage_detail": "第 11/20 轮 (原版 T=20 轮 × m=2)",
-      "progress_pct": 57,
+      "progress_pct": 59,
       "h0_train": 0.8868,
       "best_train": 0.9057,
       "test_avg3": null,
-      "rollouts": 2431,
+      "rollouts": 2479,
       "selected_or_incumbent": "擂主: r2B",
       "score_note": null
     },
@@ -368,7 +368,7 @@
       "h0_train": 0.8792,
       "best_train": 0.8792,
       "test_avg3": null,
-      "rollouts": 2871,
+      "rollouts": 2877,
       "selected_or_incumbent": "Best: d6e05a90",
       "score_note": null
     },
@@ -578,7 +578,7 @@
       "h0_train": 0.6856,
       "best_train": 0.8198,
       "test_avg3": null,
-      "rollouts": 9800,
+      "rollouts": 9833,
       "selected_or_incumbent": "擂主: r9B",
       "score_note": null
     },
@@ -889,11 +889,11 @@
       "status": "running",
       "stage_text": "第 11/20 轮",
       "stage_detail": "第 11/20 轮 (原版 T=20 轮 × m=2)",
-      "progress_pct": 57,
+      "progress_pct": 59,
       "h0_train": 0.8868,
       "best_train": 0.9057,
       "test_avg3": null,
-      "rollouts": 2431,
+      "rollouts": 2479,
       "selected_or_incumbent": "擂主: r2B",
       "score_note": null,
       "method_label": "RRSI",
@@ -944,7 +944,7 @@
       "h0_train": 0.8792,
       "best_train": 0.8792,
       "test_avg3": null,
-      "rollouts": 2871,
+      "rollouts": 2877,
       "selected_or_incumbent": "Best: d6e05a90",
       "score_note": null,
       "method_label": "DarwinX",
@@ -1194,7 +1194,7 @@
       "h0_train": 0.6856,
       "best_train": 0.8198,
       "test_avg3": null,
-      "rollouts": 9800,
+      "rollouts": 9833,
       "selected_or_incumbent": "擂主: r9B",
       "score_note": null,
       "method_label": "RRSI",
