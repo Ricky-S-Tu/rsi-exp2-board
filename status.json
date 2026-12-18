@@ -1,5 +1,5 @@
 {
-  "updated_at_bj": "2026-12-19 05:07:50",
+  "updated_at_bj": "2026-12-19 05:22:49",
   "lost_hosts": [],
   "servers": [
     {
@@ -13,10 +13,10 @@
         "工作区有 4 个已跟踪文件改动"
       ],
       "cells": [],
-      "cpu_busy": 1,
+      "cpu_busy": 5,
       "load": 1,
       "cores": 16,
-      "disk_free_g": 55,
+      "disk_free_g": 56,
       "mem_free_g": 54,
       "usable30": 0,
       "relay_ok": true
@@ -34,7 +34,7 @@
         "工作区有 4 个已跟踪文件改动"
       ],
       "cells": [],
-      "cpu_busy": 15,
+      "cpu_busy": 13,
       "load": 2,
       "cores": 16,
       "disk_free_g": 19,
@@ -56,7 +56,7 @@
         "工作区有 4 个已跟踪文件改动"
       ],
       "cells": [],
-      "cpu_busy": 14,
+      "cpu_busy": 0,
       "load": 0,
       "cores": 16,
       "disk_free_g": 29,
@@ -199,7 +199,7 @@
     "h0_tasks_done": 24,
     "h0_rollouts": 72,
     "h0_mean": 0.3611,
-    "checked_at_bj": "2026-12-19 05:07:28"
+    "checked_at_bj": "2026-12-19 05:22:28"
   },
   "methods_order": [
     "ahe",
@@ -601,8 +601,8 @@
       "benchmark": "apex113",
       "seed": 0,
       "status": "running",
-      "stage_text": "终考中 (33/261)",
-      "stage_detail": "搜索已完成 · Test avg@3 评测中 (33/261)",
+      "stage_text": "终考中 (83/261)",
+      "stage_detail": "搜索已完成 · Test avg@3 评测中 (83/261)",
       "progress_pct": 99,
       "h0_train": 0.6853,
       "best_train": 0.7362,
@@ -1467,8 +1467,8 @@
       "benchmark": "apex113",
       "seed": 0,
       "status": "running",
-      "stage_text": "终考中 (33/261)",
-      "stage_detail": "搜索已完成 · Test avg@3 评测中 (33/261)",
+      "stage_text": "终考中 (83/261)",
+      "stage_detail": "搜索已完成 · Test avg@3 评测中 (83/261)",
       "progress_pct": 99,
       "h0_train": 0.6853,
       "best_train": 0.7362,
