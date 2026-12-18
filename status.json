@@ -1,5 +1,5 @@
 {
-  "updated_at_bj": "2026-12-18 17:52:54",
+  "updated_at_bj": "2026-12-18 18:07:54",
   "lost_hosts": [],
   "servers": [
     {
@@ -146,8 +146,8 @@
     "apex_done_cells": 16,
     "apex_running_cells": 3,
     "tb41_done_cells": 0,
-    "tb41_running_cells": 0,
-    "total_search_rollouts": 164798
+    "tb41_running_cells": 1,
+    "total_search_rollouts": 165131
   },
   "h0": {
     "tb21": {
@@ -163,10 +163,10 @@
       "banner_extra": "（261 rollouts 已完结）"
     },
     "tb41": {
-      "test_avg3": null,
+      "test_avg3": 0.1111,
       "test_std": null,
-      "rollouts": 0,
-      "banner_extra": "（待确认启动付费 H₀ 体检 · 零成本 Oracle 已完成）"
+      "rollouts": 9,
+      "banner_extra": "（H₀ 体检进行中 9/189）"
     }
   },
   "tb41_preflight": {
@@ -179,58 +179,23 @@
     "cpu_tasks": 63,
     "harbor_version": "0.22.0",
     "oracle_done": 63,
-    "oracle_pass": 55,
-    "oracle_fail": 8,
+    "oracle_pass": 62,
+    "oracle_fail": 1,
     "oracle_running": false,
     "root_verifier_pass": 9,
     "root_verifier_total": 9,
     "oracle_failures": [
       {
-        "task": "atrx-vep-crispr",
-        "category": "rootless_uid",
-        "reason": "rootless Docker subuid 映射范围限制（换 rootful Docker 可过）"
-      },
-      {
-        "task": "cumulative-layout-shift",
-        "category": "rootless_uid",
-        "reason": "rootless Docker subuid 映射范围限制（换 rootful Docker 可过）"
-      },
-      {
-        "task": "distributed-dedup",
-        "category": "rootless_fs",
-        "reason": "rootless fuse-overlayfs 删目录白名单 bug（换 rootful overlay2 可过）"
-      },
-      {
-        "task": "formal-crypto",
-        "category": "rootless_uid",
-        "reason": "rootless Docker subuid 映射范围限制（换 rootful Docker 可过）"
-      },
-      {
         "task": "protein-autointerp-disulfide",
         "category": "upstream_404",
         "reason": "官方标准答案下载 RCSB 12GC.pdb 返回 404（不影响智能体解）"
-      },
-      {
-        "task": "vba-userform-port",
-        "category": "rootless_uid",
-        "reason": "rootless Docker subuid 映射范围限制（换 rootful Docker 可过）"
-      },
-      {
-        "task": "vllm-deepseek-streaming",
-        "category": "rootless_fs",
-        "reason": "rootless fuse-overlayfs 删目录白名单 bug（换 rootful overlay2 可过）"
-      },
-      {
-        "task": "wdm-design",
-        "category": "rootless_fs",
-        "reason": "rootless fuse-overlayfs 删目录白名单 bug（换 rootful overlay2 可过）"
       }
     ],
-    "h0_running": false,
-    "h0_tasks_done": 0,
-    "h0_rollouts": 0,
-    "h0_mean": null,
-    "checked_at_bj": "2026-12-18 17:52:30"
+    "h0_running": true,
+    "h0_tasks_done": 3,
+    "h0_rollouts": 9,
+    "h0_mean": 0.1111,
+    "checked_at_bj": "2026-12-18 18:07:31"
   },
   "methods_order": [
     "ahe",
@@ -394,11 +359,11 @@
       "status": "running",
       "stage_text": "第 16/20 轮",
       "stage_detail": "第 16/20 轮 (原版 T=20 轮 × m=2)",
-      "progress_pct": 79,
+      "progress_pct": 82,
       "h0_train": 0.8868,
       "best_train": 0.9057,
       "test_avg3": null,
-      "rollouts": 3350,
+      "rollouts": 3446,
       "selected_or_incumbent": "擂主: r2B",
       "score_note": null
     },
@@ -439,11 +404,11 @@
       "status": "running",
       "stage_text": "节点 12/15",
       "stage_detail": "节点 12/15 (15 节点 + avg@5 终审)",
-      "progress_pct": 72,
+      "progress_pct": 74,
       "h0_train": 0.8792,
       "best_train": 0.8792,
       "test_avg3": null,
-      "rollouts": 3787,
+      "rollouts": 3875,
       "selected_or_incumbent": "Best: d6e05a90",
       "score_note": null
     },
@@ -634,11 +599,11 @@
       "status": "running",
       "stage_text": "第 17/20 轮",
       "stage_detail": "第 17/20 轮 (原版 T=20 轮 × m=2)",
-      "progress_pct": 79,
+      "progress_pct": 80,
       "h0_train": 0.6853,
       "best_train": 0.7362,
       "test_avg3": null,
-      "rollouts": 9548,
+      "rollouts": 9620,
       "selected_or_incumbent": "擂主: r12B",
       "score_note": null
     },
@@ -649,11 +614,11 @@
       "status": "running",
       "stage_text": "第 18/20 轮",
       "stage_detail": "第 18/20 轮 (原版 T=20 轮 × m=2)",
-      "progress_pct": 90,
+      "progress_pct": 91,
       "h0_train": 0.6856,
       "best_train": 0.8218,
       "test_avg3": null,
-      "rollouts": 10865,
+      "rollouts": 10942,
       "selected_or_incumbent": "擂主: r16A",
       "score_note": null
     },
@@ -1216,11 +1181,11 @@
       "status": "running",
       "stage_text": "第 16/20 轮",
       "stage_detail": "第 16/20 轮 (原版 T=20 轮 × m=2)",
-      "progress_pct": 79,
+      "progress_pct": 82,
       "h0_train": 0.8868,
       "best_train": 0.9057,
       "test_avg3": null,
-      "rollouts": 3350,
+      "rollouts": 3446,
       "selected_or_incumbent": "擂主: r2B",
       "score_note": null,
       "method_label": "RRSI",
@@ -1267,11 +1232,11 @@
       "status": "running",
       "stage_text": "节点 12/15",
       "stage_detail": "节点 12/15 (15 节点 + avg@5 终审)",
-      "progress_pct": 72,
+      "progress_pct": 74,
       "h0_train": 0.8792,
       "best_train": 0.8792,
       "test_avg3": null,
-      "rollouts": 3787,
+      "rollouts": 3875,
       "selected_or_incumbent": "Best: d6e05a90",
       "score_note": null,
       "method_label": "DarwinX",
@@ -1500,11 +1465,11 @@
       "status": "running",
       "stage_text": "第 17/20 轮",
       "stage_detail": "第 17/20 轮 (原版 T=20 轮 × m=2)",
-      "progress_pct": 79,
+      "progress_pct": 80,
       "h0_train": 0.6853,
       "best_train": 0.7362,
       "test_avg3": null,
-      "rollouts": 9548,
+      "rollouts": 9620,
       "selected_or_incumbent": "擂主: r12B",
       "score_note": null,
       "method_label": "RRSI",
@@ -1517,11 +1482,11 @@
       "status": "running",
       "stage_text": "第 18/20 轮",
       "stage_detail": "第 18/20 轮 (原版 T=20 轮 × m=2)",
-      "progress_pct": 90,
+      "progress_pct": 91,
       "h0_train": 0.6856,
       "best_train": 0.8218,
       "test_avg3": null,
-      "rollouts": 10865,
+      "rollouts": 10942,
       "selected_or_incumbent": "擂主: r16A",
       "score_note": null,
       "method_label": "RRSI",
@@ -1701,12 +1666,12 @@
       "benchmark": "tb41",
       "method_label": "H₀ (MiniAgent 基线 · max_turns=300)",
       "seed_label": "共享基线",
-      "status": "pending",
-      "stage_detail": "零成本 Oracle 体检 55/63 通过（9/9 root-verifier 特殊题全过）· 付费 H₀ 体检待确认启动",
+      "status": "running",
+      "stage_detail": "H₀ 体检运行中 (9/189 rollouts)",
       "h0_train": null,
       "best_train": null,
-      "test_avg3": null,
-      "rollouts": 0,
+      "test_avg3": 0.1111,
+      "rollouts": 9,
       "selected_or_incumbent": "unmodified_h0_tb41"
     },
     {
