@@ -146,7 +146,7 @@
     "apex_done_cells": 16,
     "apex_running_cells": 3,
     "tb41_done_cells": 0,
-    "tb41_running_cells": 1,
+    "tb41_running_cells": 0,
     "total_search_rollouts": 160643
   },
   "h0": {
@@ -166,7 +166,7 @@
       "test_avg3": null,
       "test_std": null,
       "rollouts": 0,
-      "banner_extra": "（H₀ 体检进行中 0/189）"
+      "banner_extra": "（待确认启动付费 H₀ 体检 · 零成本 Oracle 已完成）"
     }
   },
   "tb41_preflight": {
@@ -181,7 +181,7 @@
     "oracle_done": 63,
     "oracle_pass": 55,
     "oracle_fail": 8,
-    "oracle_running": true,
+    "oracle_running": false,
     "root_verifier_pass": 9,
     "root_verifier_total": 9,
     "oracle_failures": [
@@ -226,11 +226,11 @@
         "reason": "rootless fuse-overlayfs 删目录白名单 bug（换 rootful overlay2 可过）"
       }
     ],
-    "h0_running": true,
+    "h0_running": false,
     "h0_tasks_done": 0,
     "h0_rollouts": 0,
     "h0_mean": null,
-    "checked_at_bj": "2026-12-18 12:25:40"
+    "checked_at_bj": "2026-12-18 12:29:00"
   },
   "methods_order": [
     "ahe",
@@ -1701,8 +1701,8 @@
       "benchmark": "tb41",
       "method_label": "H₀ (MiniAgent 基线 · max_turns=300)",
       "seed_label": "共享基线",
-      "status": "running",
-      "stage_detail": "H₀ 体检运行中 (0/189 rollouts)",
+      "status": "pending",
+      "stage_detail": "零成本 Oracle 体检 55/63 通过（9/9 root-verifier 特殊题全过）· 付费 H₀ 体检待确认启动",
       "h0_train": null,
       "best_train": null,
       "test_avg3": null,
