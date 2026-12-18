@@ -1,5 +1,5 @@
 {
-  "updated_at_bj": "2026-12-19 02:18:46",
+  "updated_at_bj": "2026-12-19 02:22:48",
   "lost_hosts": [],
   "servers": [
     {
@@ -13,7 +13,7 @@
         "工作区有 4 个已跟踪文件改动"
       ],
       "cells": [],
-      "cpu_busy": 6,
+      "cpu_busy": 1,
       "load": 1,
       "cores": 16,
       "disk_free_g": 56,
@@ -34,8 +34,8 @@
         "工作区有 4 个已跟踪文件改动"
       ],
       "cells": [],
-      "cpu_busy": 14,
-      "load": 1,
+      "cpu_busy": 5,
+      "load": 2,
       "cores": 16,
       "disk_free_g": 19,
       "mem_free_g": 42,
@@ -57,11 +57,11 @@
       ],
       "cells": [],
       "cpu_busy": 0,
-      "load": 0,
+      "load": 1,
       "cores": 16,
       "disk_free_g": 29,
       "mem_free_g": 55,
-      "usable30": 15,
+      "usable30": 9,
       "relay_ok": true
     },
     {
@@ -138,18 +138,18 @@
     }
   ],
   "summary": {
-    "done_cells": 35,
-    "f34_done_cells": 35,
+    "done_cells": 36,
+    "f34_done_cells": 36,
     "f34_total_cells": 38,
-    "total_done_cells": 35,
+    "total_done_cells": 36,
     "total_cells": 57,
     "tb21_done_cells": 18,
     "tb21_running_cells": 1,
-    "apex_done_cells": 17,
-    "apex_running_cells": 2,
+    "apex_done_cells": 18,
+    "apex_running_cells": 1,
     "tb41_done_cells": 0,
     "tb41_running_cells": 0,
-    "total_search_rollouts": 171390
+    "total_search_rollouts": 171406
   },
   "h0": {
     "tb21": {
@@ -195,11 +195,11 @@
     ],
     "h0_running": false,
     "h0_disk_wait": true,
-    "h0_usable30": 15,
+    "h0_usable30": 9,
     "h0_tasks_done": 24,
     "h0_rollouts": 72,
     "h0_mean": 0.3611,
-    "checked_at_bj": "2026-12-19 02:18:25"
+    "checked_at_bj": "2026-12-19 02:22:28"
   },
   "methods_order": [
     "ahe",
@@ -367,7 +367,7 @@
       "h0_train": 0.8868,
       "best_train": 0.9057,
       "test_avg3": null,
-      "rollouts": 4295,
+      "rollouts": 4311,
       "selected_or_incumbent": "擂主: r2B",
       "score_note": null
     },
@@ -615,13 +615,13 @@
       "method": "rrsi",
       "benchmark": "apex113",
       "seed": 1,
-      "status": "running",
-      "stage_text": "终考中 (260/261)",
-      "stage_detail": "搜索已完成 · Test avg@3 评测中 (260/261)",
-      "progress_pct": 99,
+      "status": "done",
+      "stage_text": "已完成终考",
+      "stage_detail": "搜索 + Test avg@3 已全部完成",
+      "progress_pct": 100,
       "h0_train": 0.6856,
       "best_train": 0.8218,
-      "test_avg3": null,
+      "test_avg3": 0.714,
       "rollouts": 12620,
       "selected_or_incumbent": "擂主: r18B",
       "score_note": null
@@ -1189,7 +1189,7 @@
       "h0_train": 0.8868,
       "best_train": 0.9057,
       "test_avg3": null,
-      "rollouts": 4295,
+      "rollouts": 4311,
       "selected_or_incumbent": "擂主: r2B",
       "score_note": null,
       "method_label": "RRSI",
@@ -1483,13 +1483,13 @@
       "method": "rrsi",
       "benchmark": "apex113",
       "seed": 1,
-      "status": "running",
-      "stage_text": "终考中 (260/261)",
-      "stage_detail": "搜索已完成 · Test avg@3 评测中 (260/261)",
-      "progress_pct": 99,
+      "status": "done",
+      "stage_text": "已完成终考",
+      "stage_detail": "搜索 + Test avg@3 已全部完成",
+      "progress_pct": 100,
       "h0_train": 0.6856,
       "best_train": 0.8218,
-      "test_avg3": null,
+      "test_avg3": 0.714,
       "rollouts": 12620,
       "selected_or_incumbent": "擂主: r18B",
       "score_note": null,
