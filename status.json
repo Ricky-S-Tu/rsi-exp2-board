@@ -1,5 +1,5 @@
 {
-  "updated_at_bj": "2026-12-19 03:52:48",
+  "updated_at_bj": "2026-12-19 04:07:48",
   "lost_hosts": [],
   "servers": [
     {
@@ -13,8 +13,8 @@
         "工作区有 4 个已跟踪文件改动"
       ],
       "cells": [],
-      "cpu_busy": 3,
-      "load": 0,
+      "cpu_busy": 7,
+      "load": 1,
       "cores": 16,
       "disk_free_g": 56,
       "mem_free_g": 54,
@@ -34,7 +34,7 @@
         "工作区有 4 个已跟踪文件改动"
       ],
       "cells": [],
-      "cpu_busy": 7,
+      "cpu_busy": 18,
       "load": 2,
       "cores": 16,
       "disk_free_g": 19,
@@ -60,7 +60,7 @@
       "load": 0,
       "cores": 16,
       "disk_free_g": 29,
-      "mem_free_g": 54,
+      "mem_free_g": 55,
       "usable30": 0,
       "relay_ok": true
     },
@@ -149,7 +149,7 @@
     "apex_running_cells": 1,
     "tb41_done_cells": 0,
     "tb41_running_cells": 0,
-    "total_search_rollouts": 171772
+    "total_search_rollouts": 171831
   },
   "h0": {
     "tb21": {
@@ -199,7 +199,7 @@
     "h0_tasks_done": 24,
     "h0_rollouts": 72,
     "h0_mean": 0.3611,
-    "checked_at_bj": "2026-12-19 03:52:28"
+    "checked_at_bj": "2026-12-19 04:07:28"
   },
   "methods_order": [
     "ahe",
@@ -361,8 +361,8 @@
       "benchmark": "tb21",
       "seed": 2,
       "status": "running",
-      "stage_text": "终考中 (52/99)",
-      "stage_detail": "搜索已完成 · Test avg@3 评测中 (52/99)",
+      "stage_text": "终考中 (90/99)",
+      "stage_detail": "搜索已完成 · Test avg@3 评测中 (90/99)",
       "progress_pct": 99,
       "h0_train": 0.8868,
       "best_train": 0.9057,
@@ -607,7 +607,7 @@
       "h0_train": 0.6853,
       "best_train": 0.7362,
       "test_avg3": null,
-      "rollouts": 11645,
+      "rollouts": 11704,
       "selected_or_incumbent": "擂主: r12B",
       "score_note": null
     },
@@ -1183,8 +1183,8 @@
       "benchmark": "tb21",
       "seed": 2,
       "status": "running",
-      "stage_text": "终考中 (52/99)",
-      "stage_detail": "搜索已完成 · Test avg@3 评测中 (52/99)",
+      "stage_text": "终考中 (90/99)",
+      "stage_detail": "搜索已完成 · Test avg@3 评测中 (90/99)",
       "progress_pct": 99,
       "h0_train": 0.8868,
       "best_train": 0.9057,
@@ -1473,7 +1473,7 @@
       "h0_train": 0.6853,
       "best_train": 0.7362,
       "test_avg3": null,
-      "rollouts": 11645,
+      "rollouts": 11704,
       "selected_or_incumbent": "擂主: r12B",
       "score_note": null,
       "method_label": "RRSI",
