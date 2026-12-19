@@ -1,5 +1,5 @@
 {
-  "updated_at_bj": "2026-12-20 05:53:11",
+  "updated_at_bj": "2026-12-20 06:08:10",
   "lost_hosts": [],
   "servers": [
     {
@@ -16,7 +16,7 @@
         "工作区有 4 个已跟踪文件改动"
       ],
       "cells": [],
-      "cpu_busy": 23,
+      "cpu_busy": 18,
       "load": 3,
       "cores": 16,
       "disk_free_g": 22,
@@ -37,7 +37,7 @@
         "工作区有 4 个已跟踪文件改动"
       ],
       "cells": [],
-      "cpu_busy": 39,
+      "cpu_busy": 15,
       "load": 4,
       "cores": 16,
       "disk_free_g": 16,
@@ -55,14 +55,15 @@
         "TB4.1 H₀ 未检测到运行进程（147/150）"
       ],
       "info": [
-        "工作区有 4 个已跟踪文件改动"
+        "工作区有 4 个已跟踪文件改动",
+        "磁盘余 48G，偏紧"
       ],
       "cells": [],
-      "cpu_busy": 97,
-      "load": 28,
+      "cpu_busy": 99,
+      "load": 22,
       "cores": 16,
-      "disk_free_g": 50,
-      "mem_free_g": 49,
+      "disk_free_g": 48,
+      "mem_free_g": 47,
       "usable30": 0,
       "relay_ok": true
     },
@@ -195,7 +196,7 @@
     "h0_tasks_done": 60,
     "h0_rollouts": 180,
     "h0_mean": 0.4667,
-    "checked_at_bj": "2026-12-20 05:52:41"
+    "checked_at_bj": "2026-12-20 06:07:41"
   },
   "methods_order": [
     "ahe",
