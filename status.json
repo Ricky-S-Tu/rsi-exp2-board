@@ -1,5 +1,5 @@
 {
-  "updated_at_bj": "2026-12-20 02:38:09",
+  "updated_at_bj": "2026-12-20 02:53:11",
   "lost_hosts": [],
   "servers": [
     {
@@ -7,19 +7,19 @@
       "where": "阿里云 · 16 核",
       "state": "problem",
       "state_text": "需处理",
-      "note": "TB4.1 H₀ 未检测到运行进程（33/39）；磁盘只剩 19G",
+      "note": "TB4.1 H₀ 未检测到运行进程（33/39）；磁盘只剩 22G",
       "problems": [
         "TB4.1 H₀ 未检测到运行进程（33/39）",
-        "磁盘只剩 19G"
+        "磁盘只剩 22G"
       ],
       "info": [
         "工作区有 4 个已跟踪文件改动"
       ],
       "cells": [],
-      "cpu_busy": 28,
-      "load": 5,
+      "cpu_busy": 33,
+      "load": 4,
       "cores": 16,
-      "disk_free_g": 19,
+      "disk_free_g": 22,
       "mem_free_g": 52,
       "usable30": 0,
       "relay_ok": true
@@ -29,18 +29,18 @@
       "where": "阿里云 · 16 核",
       "state": "problem",
       "state_text": "需处理",
-      "note": "磁盘只剩 16G",
+      "note": "磁盘只剩 18G",
       "problems": [
-        "磁盘只剩 16G"
+        "磁盘只剩 18G"
       ],
       "info": [
         "工作区有 4 个已跟踪文件改动"
       ],
       "cells": [],
-      "cpu_busy": 22,
+      "cpu_busy": 19,
       "load": 4,
       "cores": 16,
-      "disk_free_g": 16,
+      "disk_free_g": 18,
       "mem_free_g": 40,
       "usable30": 0,
       "relay_ok": true
@@ -50,20 +50,20 @@
       "where": "阿里云 · 16 核",
       "state": "problem",
       "state_text": "需处理",
-      "note": "TB4.1 H₀ 未检测到运行进程（146/150）",
+      "note": "TB4.1 H₀ 未检测到运行进程（147/150）",
       "problems": [
-        "TB4.1 H₀ 未检测到运行进程（146/150）"
+        "TB4.1 H₀ 未检测到运行进程（147/150）"
       ],
       "info": [
         "工作区有 4 个已跟踪文件改动"
       ],
       "cells": [],
-      "cpu_busy": 36,
-      "load": 7,
+      "cpu_busy": 20,
+      "load": 8,
       "cores": 16,
-      "disk_free_g": 51,
-      "mem_free_g": 52,
-      "usable30": 1,
+      "disk_free_g": 50,
+      "mem_free_g": 50,
+      "usable30": 2,
       "relay_ok": true
     },
     {
@@ -169,8 +169,8 @@
     "tb41": {
       "test_avg3": 0.4667,
       "test_std": null,
-      "rollouts": 179,
-      "banner_extra": "H₀ 体检状态待核实（179/189）"
+      "rollouts": 180,
+      "banner_extra": "H₀ 体检状态待核实（180/189）"
     }
   },
   "tb41_preflight": {
@@ -191,11 +191,11 @@
     "oracle_failures": [],
     "h0_running": false,
     "h0_disk_wait": false,
-    "h0_usable30": 1,
-    "h0_tasks_done": 59,
-    "h0_rollouts": 179,
+    "h0_usable30": 2,
+    "h0_tasks_done": 60,
+    "h0_rollouts": 180,
     "h0_mean": 0.4667,
-    "checked_at_bj": "2026-12-20 02:37:40"
+    "checked_at_bj": "2026-12-20 02:52:40"
   },
   "methods_order": [
     "ahe",
@@ -1687,11 +1687,11 @@
       "method_label": "H₀ (MiniAgent 基线 · max_turns=300)",
       "seed_label": "共享基线",
       "status": "unverified",
-      "stage_detail": "H₀ 体检状态待核实（179/189）",
+      "stage_detail": "H₀ 体检状态待核实（180/189）",
       "h0_train": null,
       "best_train": null,
       "test_avg3": 0.4667,
-      "rollouts": 179,
+      "rollouts": 180,
       "selected_or_incumbent": "unmodified_h0_tb41"
     },
     {
