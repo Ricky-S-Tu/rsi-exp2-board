@@ -1,5 +1,5 @@
 {
-  "updated_at_bj": "2026-12-19 10:37:55",
+  "updated_at_bj": "2026-12-19 10:52:56",
   "lost_hosts": [],
   "servers": [
     {
@@ -13,7 +13,7 @@
         "工作区有 4 个已跟踪文件改动"
       ],
       "cells": [],
-      "cpu_busy": 3,
+      "cpu_busy": 9,
       "load": 1,
       "cores": 16,
       "disk_free_g": 56,
@@ -34,7 +34,7 @@
         "工作区有 4 个已跟踪文件改动"
       ],
       "cells": [],
-      "cpu_busy": 8,
+      "cpu_busy": 14,
       "load": 2,
       "cores": 16,
       "disk_free_g": 19,
@@ -57,7 +57,7 @@
       ],
       "cells": [],
       "cpu_busy": 0,
-      "load": 0,
+      "load": 1,
       "cores": 16,
       "disk_free_g": 29,
       "mem_free_g": 55,
@@ -199,7 +199,7 @@
     "h0_tasks_done": 24,
     "h0_rollouts": 72,
     "h0_mean": 0.3611,
-    "checked_at_bj": "2026-12-19 10:37:31"
+    "checked_at_bj": "2026-12-19 10:52:31"
   },
   "methods_order": [
     "ahe",
