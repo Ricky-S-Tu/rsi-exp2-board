@@ -1,5 +1,5 @@
 {
-  "updated_at_bj": "2026-12-19 19:23:16",
+  "updated_at_bj": "2026-12-19 19:38:27",
   "lost_hosts": [],
   "servers": [
     {
@@ -16,7 +16,7 @@
         "工作区有 4 个已跟踪文件改动"
       ],
       "cells": [],
-      "cpu_busy": 10,
+      "cpu_busy": 3,
       "load": 1,
       "cores": 16,
       "disk_free_g": 22,
@@ -37,7 +37,7 @@
         "工作区有 4 个已跟踪文件改动"
       ],
       "cells": [],
-      "cpu_busy": 11,
+      "cpu_busy": 22,
       "load": 2,
       "cores": 16,
       "disk_free_g": 18,
@@ -59,18 +59,18 @@
       "cells": [
         {
           "tag": "TB4.1 H₀",
-          "usable30": 2,
+          "usable30": 1,
           "conc": null,
           "rollouts": 132,
           "doing": "基线体检 132/150"
         }
       ],
-      "cpu_busy": 100,
-      "load": 18,
+      "cpu_busy": 85,
+      "load": 22,
       "cores": 16,
       "disk_free_g": 72,
-      "mem_free_g": 47,
-      "usable30": 2,
+      "mem_free_g": 46,
+      "usable30": 1,
       "relay_ok": true
     },
     {
@@ -198,11 +198,11 @@
     "oracle_failures": [],
     "h0_running": true,
     "h0_disk_wait": false,
-    "h0_usable30": 2,
+    "h0_usable30": 1,
     "h0_tasks_done": 54,
     "h0_rollouts": 165,
     "h0_mean": 0.4643,
-    "checked_at_bj": "2026-12-19 19:22:39"
+    "checked_at_bj": "2026-12-19 19:37:39"
   },
   "methods_order": [
     "ahe",
