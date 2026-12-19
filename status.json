@@ -1,5 +1,5 @@
 {
-  "updated_at_bj": "2026-12-19 18:23:24",
+  "updated_at_bj": "2026-12-19 18:38:17",
   "lost_hosts": [],
   "servers": [
     {
@@ -16,8 +16,8 @@
         "工作区有 4 个已跟踪文件改动"
       ],
       "cells": [],
-      "cpu_busy": 16,
-      "load": 2,
+      "cpu_busy": 8,
+      "load": 3,
       "cores": 16,
       "disk_free_g": 22,
       "mem_free_g": 52,
@@ -37,8 +37,8 @@
         "工作区有 4 个已跟踪文件改动"
       ],
       "cells": [],
-      "cpu_busy": 11,
-      "load": 2,
+      "cpu_busy": 12,
+      "load": 1,
       "cores": 16,
       "disk_free_g": 18,
       "mem_free_g": 41,
@@ -48,30 +48,30 @@
     {
       "name": "8.208.26.204",
       "where": "阿里云 · 16 核",
-      "state": "ok",
-      "state_text": "正常",
-      "note": "工作区有 4 个已跟踪文件改动；磁盘余 34G，偏紧；还有余量",
-      "problems": [],
+      "state": "problem",
+      "state_text": "需处理",
+      "note": "磁盘只剩 23G",
+      "problems": [
+        "磁盘只剩 23G"
+      ],
       "info": [
-        "工作区有 4 个已跟踪文件改动",
-        "磁盘余 34G，偏紧",
-        "还有余量"
+        "工作区有 4 个已跟踪文件改动"
       ],
       "cells": [
         {
           "tag": "TB4.1 H₀",
-          "usable30": 5,
+          "usable30": 6,
           "conc": null,
-          "rollouts": 126,
-          "doing": "基线体检 126/150"
+          "rollouts": 129,
+          "doing": "基线体检 129/150"
         }
       ],
-      "cpu_busy": 20,
-      "load": 7,
+      "cpu_busy": 15,
+      "load": 5,
       "cores": 16,
-      "disk_free_g": 34,
+      "disk_free_g": 23,
       "mem_free_g": 53,
-      "usable30": 5,
+      "usable30": 6,
       "relay_ok": true
     },
     {
@@ -175,10 +175,10 @@
       "banner_extra": "（261 rollouts 已完结）"
     },
     "tb41": {
-      "test_avg3": 0.4654,
+      "test_avg3": 0.463,
       "test_std": null,
-      "rollouts": 159,
-      "banner_extra": "（H₀ 体检进行中 159/189）"
+      "rollouts": 162,
+      "banner_extra": "（H₀ 体检进行中 162/189）"
     }
   },
   "tb41_preflight": {
@@ -199,11 +199,11 @@
     "oracle_failures": [],
     "h0_running": true,
     "h0_disk_wait": false,
-    "h0_usable30": 5,
-    "h0_tasks_done": 53,
-    "h0_rollouts": 159,
-    "h0_mean": 0.4654,
-    "checked_at_bj": "2026-12-19 18:22:39"
+    "h0_usable30": 6,
+    "h0_tasks_done": 54,
+    "h0_rollouts": 162,
+    "h0_mean": 0.463,
+    "checked_at_bj": "2026-12-19 18:37:39"
   },
   "methods_order": [
     "ahe",
@@ -1695,11 +1695,11 @@
       "method_label": "H₀ (MiniAgent 基线 · max_turns=300)",
       "seed_label": "共享基线",
       "status": "running",
-      "stage_detail": "H₀ 体检运行中 (159/189 rollouts)",
+      "stage_detail": "H₀ 体检运行中 (162/189 rollouts)",
       "h0_train": null,
       "best_train": null,
-      "test_avg3": 0.4654,
-      "rollouts": 159,
+      "test_avg3": 0.463,
+      "rollouts": 162,
       "selected_or_incumbent": "unmodified_h0_tb41"
     },
     {
