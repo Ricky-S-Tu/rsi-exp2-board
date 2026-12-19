@@ -1,5 +1,5 @@
 {
-  "updated_at_bj": "2026-12-20 00:08:25",
+  "updated_at_bj": "2026-12-20 00:23:15",
   "lost_hosts": [],
   "servers": [
     {
@@ -7,20 +7,20 @@
       "where": "阿里云 · 16 核",
       "state": "problem",
       "state_text": "需处理",
-      "note": "TB4.1 H₀ 未检测到运行进程（33/39）；磁盘只剩 29G",
+      "note": "TB4.1 H₀ 未检测到运行进程（33/39）；磁盘只剩 27G",
       "problems": [
         "TB4.1 H₀ 未检测到运行进程（33/39）",
-        "磁盘只剩 29G"
+        "磁盘只剩 27G"
       ],
       "info": [
         "工作区有 4 个已跟踪文件改动"
       ],
       "cells": [],
-      "cpu_busy": 35,
-      "load": 2,
+      "cpu_busy": 13,
+      "load": 4,
       "cores": 16,
-      "disk_free_g": 29,
-      "mem_free_g": 53,
+      "disk_free_g": 27,
+      "mem_free_g": 52,
       "usable30": 0,
       "relay_ok": true
     },
@@ -37,7 +37,7 @@
         "工作区有 4 个已跟踪文件改动"
       ],
       "cells": [],
-      "cpu_busy": 8,
+      "cpu_busy": 18,
       "load": 3,
       "cores": 16,
       "disk_free_g": 17,
@@ -65,8 +65,8 @@
           "doing": "基线体检 143/150"
         }
       ],
-      "cpu_busy": 72,
-      "load": 15,
+      "cpu_busy": 85,
+      "load": 18,
       "cores": 16,
       "disk_free_g": 52,
       "mem_free_g": 48,
@@ -202,7 +202,7 @@
     "h0_tasks_done": 58,
     "h0_rollouts": 176,
     "h0_mean": 0.4576,
-    "checked_at_bj": "2026-12-20 00:07:41"
+    "checked_at_bj": "2026-12-20 00:22:40"
   },
   "methods_order": [
     "ahe",
