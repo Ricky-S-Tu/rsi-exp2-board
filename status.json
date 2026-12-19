@@ -1,5 +1,5 @@
 {
-  "updated_at_bj": "2026-12-19 19:08:17",
+  "updated_at_bj": "2026-12-19 19:23:16",
   "lost_hosts": [],
   "servers": [
     {
@@ -16,7 +16,7 @@
         "工作区有 4 个已跟踪文件改动"
       ],
       "cells": [],
-      "cpu_busy": 5,
+      "cpu_busy": 10,
       "load": 1,
       "cores": 16,
       "disk_free_g": 22,
@@ -37,7 +37,7 @@
         "工作区有 4 个已跟踪文件改动"
       ],
       "cells": [],
-      "cpu_busy": 7,
+      "cpu_busy": 11,
       "load": 2,
       "cores": 16,
       "disk_free_g": 18,
@@ -61,15 +61,15 @@
           "tag": "TB4.1 H₀",
           "usable30": 2,
           "conc": null,
-          "rollouts": 131,
-          "doing": "基线体检 131/150"
+          "rollouts": 132,
+          "doing": "基线体检 132/150"
         }
       ],
-      "cpu_busy": 99,
-      "load": 22,
+      "cpu_busy": 100,
+      "load": 18,
       "cores": 16,
-      "disk_free_g": 65,
-      "mem_free_g": 46,
+      "disk_free_g": 72,
+      "mem_free_g": 47,
       "usable30": 2,
       "relay_ok": true
     },
@@ -176,8 +176,8 @@
     "tb41": {
       "test_avg3": 0.4643,
       "test_std": null,
-      "rollouts": 164,
-      "banner_extra": "（H₀ 体检进行中 164/189）"
+      "rollouts": 165,
+      "banner_extra": "（H₀ 体检进行中 165/189）"
     }
   },
   "tb41_preflight": {
@@ -200,9 +200,9 @@
     "h0_disk_wait": false,
     "h0_usable30": 2,
     "h0_tasks_done": 54,
-    "h0_rollouts": 164,
+    "h0_rollouts": 165,
     "h0_mean": 0.4643,
-    "checked_at_bj": "2026-12-19 19:07:39"
+    "checked_at_bj": "2026-12-19 19:22:39"
   },
   "methods_order": [
     "ahe",
@@ -1694,11 +1694,11 @@
       "method_label": "H₀ (MiniAgent 基线 · max_turns=300)",
       "seed_label": "共享基线",
       "status": "running",
-      "stage_detail": "H₀ 体检运行中 (164/189 rollouts)",
+      "stage_detail": "H₀ 体检运行中 (165/189 rollouts)",
       "h0_train": null,
       "best_train": null,
       "test_avg3": 0.4643,
-      "rollouts": 164,
+      "rollouts": 165,
       "selected_or_incumbent": "unmodified_h0_tb41"
     },
     {
