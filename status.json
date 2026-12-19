@@ -1,5 +1,5 @@
 {
-  "updated_at_bj": "2026-12-20 02:53:11",
+  "updated_at_bj": "2026-12-20 03:08:10",
   "lost_hosts": [],
   "servers": [
     {
@@ -7,10 +7,10 @@
       "where": "阿里云 · 16 核",
       "state": "problem",
       "state_text": "需处理",
-      "note": "TB4.1 H₀ 未检测到运行进程（33/39）；磁盘只剩 22G",
+      "note": "TB4.1 H₀ 未检测到运行进程（33/39）；磁盘只剩 20G",
       "problems": [
         "TB4.1 H₀ 未检测到运行进程（33/39）",
-        "磁盘只剩 22G"
+        "磁盘只剩 20G"
       ],
       "info": [
         "工作区有 4 个已跟踪文件改动"
@@ -19,8 +19,8 @@
       "cpu_busy": 33,
       "load": 4,
       "cores": 16,
-      "disk_free_g": 22,
-      "mem_free_g": 52,
+      "disk_free_g": 20,
+      "mem_free_g": 51,
       "usable30": 0,
       "relay_ok": true
     },
@@ -29,18 +29,18 @@
       "where": "阿里云 · 16 核",
       "state": "problem",
       "state_text": "需处理",
-      "note": "磁盘只剩 18G",
+      "note": "磁盘只剩 16G",
       "problems": [
-        "磁盘只剩 18G"
+        "磁盘只剩 16G"
       ],
       "info": [
         "工作区有 4 个已跟踪文件改动"
       ],
       "cells": [],
-      "cpu_busy": 19,
-      "load": 4,
+      "cpu_busy": 28,
+      "load": 5,
       "cores": 16,
-      "disk_free_g": 18,
+      "disk_free_g": 16,
       "mem_free_g": 40,
       "usable30": 0,
       "relay_ok": true
@@ -55,15 +55,16 @@
         "TB4.1 H₀ 未检测到运行进程（147/150）"
       ],
       "info": [
-        "工作区有 4 个已跟踪文件改动"
+        "工作区有 4 个已跟踪文件改动",
+        "磁盘余 49G，偏紧"
       ],
       "cells": [],
-      "cpu_busy": 20,
-      "load": 8,
+      "cpu_busy": 100,
+      "load": 22,
       "cores": 16,
-      "disk_free_g": 50,
-      "mem_free_g": 50,
-      "usable30": 2,
+      "disk_free_g": 49,
+      "mem_free_g": 48,
+      "usable30": 1,
       "relay_ok": true
     },
     {
@@ -191,11 +192,11 @@
     "oracle_failures": [],
     "h0_running": false,
     "h0_disk_wait": false,
-    "h0_usable30": 2,
+    "h0_usable30": 1,
     "h0_tasks_done": 60,
     "h0_rollouts": 180,
     "h0_mean": 0.4667,
-    "checked_at_bj": "2026-12-20 02:52:40"
+    "checked_at_bj": "2026-12-20 03:07:41"
   },
   "methods_order": [
     "ahe",
