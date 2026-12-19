@@ -1,5 +1,5 @@
 {
-  "updated_at_bj": "2026-12-20 05:38:10",
+  "updated_at_bj": "2026-12-20 05:53:11",
   "lost_hosts": [],
   "servers": [
     {
@@ -7,20 +7,20 @@
       "where": "阿里云 · 16 核",
       "state": "problem",
       "state_text": "需处理",
-      "note": "TB4.1 H₀ 未检测到运行进程（33/39）；磁盘只剩 21G",
+      "note": "TB4.1 H₀ 未检测到运行进程（33/39）；磁盘只剩 22G",
       "problems": [
         "TB4.1 H₀ 未检测到运行进程（33/39）",
-        "磁盘只剩 21G"
+        "磁盘只剩 22G"
       ],
       "info": [
         "工作区有 4 个已跟踪文件改动"
       ],
       "cells": [],
-      "cpu_busy": 7,
-      "load": 2,
+      "cpu_busy": 23,
+      "load": 3,
       "cores": 16,
-      "disk_free_g": 21,
-      "mem_free_g": 53,
+      "disk_free_g": 22,
+      "mem_free_g": 52,
       "usable30": 0,
       "relay_ok": true
     },
@@ -29,18 +29,18 @@
       "where": "阿里云 · 16 核",
       "state": "problem",
       "state_text": "需处理",
-      "note": "磁盘只剩 13G",
+      "note": "磁盘只剩 16G",
       "problems": [
-        "磁盘只剩 13G"
+        "磁盘只剩 16G"
       ],
       "info": [
         "工作区有 4 个已跟踪文件改动"
       ],
       "cells": [],
-      "cpu_busy": 44,
+      "cpu_busy": 39,
       "load": 4,
       "cores": 16,
-      "disk_free_g": 13,
+      "disk_free_g": 16,
       "mem_free_g": 40,
       "usable30": 0,
       "relay_ok": true
@@ -58,11 +58,11 @@
         "工作区有 4 个已跟踪文件改动"
       ],
       "cells": [],
-      "cpu_busy": 99,
-      "load": 22,
+      "cpu_busy": 97,
+      "load": 28,
       "cores": 16,
       "disk_free_g": 50,
-      "mem_free_g": 47,
+      "mem_free_g": 49,
       "usable30": 0,
       "relay_ok": true
     },
@@ -195,7 +195,7 @@
     "h0_tasks_done": 60,
     "h0_rollouts": 180,
     "h0_mean": 0.4667,
-    "checked_at_bj": "2026-12-20 05:37:41"
+    "checked_at_bj": "2026-12-20 05:52:41"
   },
   "methods_order": [
     "ahe",
