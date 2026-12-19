@@ -1,5 +1,5 @@
 {
-  "updated_at_bj": "2026-12-20 07:38:11",
+  "updated_at_bj": "2026-12-20 07:53:10",
   "lost_hosts": [],
   "servers": [
     {
@@ -16,7 +16,7 @@
         "工作区有 4 个已跟踪文件改动"
       ],
       "cells": [],
-      "cpu_busy": 21,
+      "cpu_busy": 1,
       "load": 1,
       "cores": 16,
       "disk_free_g": 20,
@@ -29,19 +29,19 @@
       "where": "阿里云 · 16 核",
       "state": "problem",
       "state_text": "需处理",
-      "note": "磁盘只剩 17G",
+      "note": "磁盘只剩 16G",
       "problems": [
-        "磁盘只剩 17G"
+        "磁盘只剩 16G"
       ],
       "info": [
         "工作区有 4 个已跟踪文件改动"
       ],
       "cells": [],
-      "cpu_busy": 26,
+      "cpu_busy": 25,
       "load": 3,
       "cores": 16,
-      "disk_free_g": 17,
-      "mem_free_g": 40,
+      "disk_free_g": 16,
+      "mem_free_g": 39,
       "usable30": 0,
       "relay_ok": true
     },
@@ -59,11 +59,11 @@
         "磁盘余 47G，偏紧"
       ],
       "cells": [],
-      "cpu_busy": 99,
-      "load": 22,
+      "cpu_busy": 100,
+      "load": 28,
       "cores": 16,
       "disk_free_g": 47,
-      "mem_free_g": 49,
+      "mem_free_g": 48,
       "usable30": 0,
       "relay_ok": true
     },
@@ -196,7 +196,7 @@
     "h0_tasks_done": 60,
     "h0_rollouts": 180,
     "h0_mean": 0.4667,
-    "checked_at_bj": "2026-12-20 07:37:41"
+    "checked_at_bj": "2026-12-20 07:52:41"
   },
   "methods_order": [
     "ahe",
