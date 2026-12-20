@@ -1,5 +1,5 @@
 {
-  "updated_at_bj": "2026-12-20 11:53:11",
+  "updated_at_bj": "2026-12-20 12:08:12",
   "lost_hosts": [],
   "servers": [
     {
@@ -16,7 +16,7 @@
         "工作区有 4 个已跟踪文件改动"
       ],
       "cells": [],
-      "cpu_busy": 7,
+      "cpu_busy": 3,
       "load": 3,
       "cores": 16,
       "disk_free_g": 16,
@@ -37,11 +37,11 @@
         "工作区有 4 个已跟踪文件改动"
       ],
       "cells": [],
-      "cpu_busy": 83,
+      "cpu_busy": 28,
       "load": 4,
       "cores": 16,
       "disk_free_g": 16,
-      "mem_free_g": 40,
+      "mem_free_g": 39,
       "usable30": 0,
       "relay_ok": true
     },
@@ -56,14 +56,14 @@
       ],
       "info": [
         "工作区有 4 个已跟踪文件改动",
-        "磁盘余 46G，偏紧"
+        "磁盘余 45G，偏紧"
       ],
       "cells": [],
-      "cpu_busy": 100,
-      "load": 24,
+      "cpu_busy": 79,
+      "load": 18,
       "cores": 16,
-      "disk_free_g": 46,
-      "mem_free_g": 43,
+      "disk_free_g": 45,
+      "mem_free_g": 44,
       "usable30": 0,
       "relay_ok": true
     },
@@ -196,7 +196,7 @@
     "h0_tasks_done": 60,
     "h0_rollouts": 180,
     "h0_mean": 0.4667,
-    "checked_at_bj": "2026-12-20 11:52:41"
+    "checked_at_bj": "2026-12-20 12:07:41"
   },
   "methods_order": [
     "ahe",
