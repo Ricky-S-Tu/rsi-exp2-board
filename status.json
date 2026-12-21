@@ -1,5 +1,5 @@
 {
-  "updated_at_bj": "2026-12-21 12:38:06",
+  "updated_at_bj": "2026-12-21 12:53:19",
   "lost_hosts": [],
   "servers": [
     {
@@ -15,7 +15,7 @@
         "工作区有 4 个已跟踪文件改动"
       ],
       "cells": [],
-      "cpu_busy": 2,
+      "cpu_busy": 1,
       "load": 0,
       "cores": 16,
       "disk_free_g": 56,
@@ -36,7 +36,7 @@
         "工作区有 4 个已跟踪文件改动"
       ],
       "cells": [],
-      "cpu_busy": 2,
+      "cpu_busy": 11,
       "load": 2,
       "cores": 16,
       "disk_free_g": 20,
@@ -56,11 +56,11 @@
         "磁盘余 37G，偏紧"
       ],
       "cells": [],
-      "cpu_busy": 29,
-      "load": 6,
+      "cpu_busy": 17,
+      "load": 4,
       "cores": 16,
       "disk_free_g": 37,
-      "mem_free_g": 46,
+      "mem_free_g": 52,
       "usable30": 0,
       "relay_ok": true
     },
@@ -151,7 +151,7 @@
     "tb41_running_cells": 18,
     "apex4_done_cells": 1,
     "apex4_running_cells": 18,
-    "total_search_rollouts": 196635
+    "total_search_rollouts": 196710
   },
   "h0": {
     "tb21": {
@@ -201,7 +201,7 @@
     "h0_tasks_done": 61,
     "h0_rollouts": 183,
     "h0_mean": 0.459,
-    "checked_at_bj": "2026-12-21 12:37:49"
+    "checked_at_bj": "2026-12-21 12:53:02"
   },
   "methods_order": [
     "ahe",
@@ -1245,11 +1245,11 @@
       "status": "running",
       "stage_text": "第 9/40 代",
       "stage_detail": "第 9/40 代 (40 代 × 2 子代 = 80)",
-      "progress_pct": 15,
+      "progress_pct": 16,
       "h0_train": 0.8159,
       "best_train": 0.8535,
       "test_avg3": null,
-      "rollouts": 1340,
+      "rollouts": 1366,
       "selected_or_incumbent": "Best: gen005_c1",
       "score_note": null
     },
@@ -1264,7 +1264,7 @@
       "h0_train": 0.8243,
       "best_train": 0.848,
       "test_avg3": null,
-      "rollouts": 1302,
+      "rollouts": 1325,
       "selected_or_incumbent": "Best: gen000_c0",
       "score_note": null
     },
@@ -1273,13 +1273,13 @@
       "benchmark": "apex4",
       "seed": 2,
       "status": "running",
-      "stage_text": "第 8/40 代",
-      "stage_detail": "第 8/40 代 (40 代 × 2 子代 = 80)",
+      "stage_text": "第 9/40 代",
+      "stage_detail": "第 9/40 代 (40 代 × 2 子代 = 80)",
       "progress_pct": 15,
       "h0_train": 0.8062,
       "best_train": 0.8462,
       "test_avg3": null,
-      "rollouts": 1306,
+      "rollouts": 1332,
       "selected_or_incumbent": "Best: gen003_c1",
       "score_note": null
     },
@@ -2517,11 +2517,11 @@
       "status": "running",
       "stage_text": "第 9/40 代",
       "stage_detail": "第 9/40 代 (40 代 × 2 子代 = 80)",
-      "progress_pct": 15,
+      "progress_pct": 16,
       "h0_train": 0.8159,
       "best_train": 0.8535,
       "test_avg3": null,
-      "rollouts": 1340,
+      "rollouts": 1366,
       "selected_or_incumbent": "Best: gen005_c1",
       "score_note": null,
       "method_label": "DGM",
@@ -2538,7 +2538,7 @@
       "h0_train": 0.8243,
       "best_train": 0.848,
       "test_avg3": null,
-      "rollouts": 1302,
+      "rollouts": 1325,
       "selected_or_incumbent": "Best: gen000_c0",
       "score_note": null,
       "method_label": "DGM",
@@ -2549,13 +2549,13 @@
       "benchmark": "apex4",
       "seed": 2,
       "status": "running",
-      "stage_text": "第 8/40 代",
-      "stage_detail": "第 8/40 代 (40 代 × 2 子代 = 80)",
+      "stage_text": "第 9/40 代",
+      "stage_detail": "第 9/40 代 (40 代 × 2 子代 = 80)",
       "progress_pct": 15,
       "h0_train": 0.8062,
       "best_train": 0.8462,
       "test_avg3": null,
-      "rollouts": 1306,
+      "rollouts": 1332,
       "selected_or_incumbent": "Best: gen003_c1",
       "score_note": null,
       "method_label": "DGM",
