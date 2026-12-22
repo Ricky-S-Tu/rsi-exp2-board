@@ -1,5 +1,5 @@
 {
-  "updated_at_bj": "2026-12-22 17:01:58",
+  "updated_at_bj": "2026-12-22 17:16:56",
   "lost_hosts": [],
   "servers": [
     {
@@ -16,11 +16,11 @@
         "磁盘余 36G，偏紧"
       ],
       "cells": [],
-      "cpu_busy": 68,
-      "load": 18,
+      "cpu_busy": 89,
+      "load": 16,
       "cores": 16,
       "disk_free_g": 36,
-      "mem_free_g": 46,
+      "mem_free_g": 45,
       "usable30": 0,
       "relay_ok": true
     },
@@ -36,8 +36,8 @@
         "磁盘余 37G，偏紧"
       ],
       "cells": [],
-      "cpu_busy": 9,
-      "load": 2,
+      "cpu_busy": 12,
+      "load": 1,
       "cores": 16,
       "disk_free_g": 37,
       "mem_free_g": 40,
@@ -49,18 +49,18 @@
       "where": "阿里云 · 16 核",
       "state": "problem",
       "state_text": "需处理",
-      "note": "磁盘只剩 23G",
+      "note": "磁盘只剩 22G",
       "problems": [
-        "磁盘只剩 23G"
+        "磁盘只剩 22G"
       ],
       "info": [
         "工作区有 4 个已跟踪文件改动"
       ],
       "cells": [],
-      "cpu_busy": 58,
-      "load": 8,
+      "cpu_busy": 48,
+      "load": 9,
       "cores": 16,
-      "disk_free_g": 23,
+      "disk_free_g": 22,
       "mem_free_g": 51,
       "usable30": 0,
       "relay_ok": true
@@ -152,14 +152,14 @@
     "tb41_running_cells": 15,
     "apex4_done_cells": 1,
     "apex4_running_cells": 13,
-    "total_search_rollouts": 206896
+    "total_search_rollouts": 206938
   },
   "h0": {
     "tb21": {
       "test_avg3": 0.919192,
       "test_std": 0.017495,
       "rollouts": 297,
-      "banner_extra": " ± 1.75%（3 seeds = 297 rollouts 已完结：s0=89.90% / s1=92.93% / s2=92.93%；s0 所在主机连不上，用的是最后一次取到的成绩）"
+      "banner_extra": " ± 1.75%（3 seeds = 297 rollouts 已完结：s0=89.90% / s1=92.93% / s2=92.93%）"
     },
     "apex113": {
       "test_avg3": 0.695402,
@@ -202,7 +202,7 @@
     "h0_tasks_done": 61,
     "h0_rollouts": 183,
     "h0_mean": 0.459,
-    "checked_at_bj": "2026-12-22 17:01:09"
+    "checked_at_bj": "2026-12-22 17:16:08"
   },
   "methods_order": [
     "ahe",
@@ -1115,7 +1115,7 @@
       "h0_train": 0.7729,
       "best_train": 0.8723,
       "test_avg3": null,
-      "rollouts": 1798,
+      "rollouts": 1809,
       "selected_or_incumbent": "Best: c000018",
       "score_note": null
     },
@@ -1126,11 +1126,11 @@
       "status": "running",
       "stage_text": "第 7/15 轮",
       "stage_detail": "第 7/15 轮 (H₀ + 15 轮重组)",
-      "progress_pct": 49,
+      "progress_pct": 50,
       "h0_train": 0.7827,
       "best_train": 0.8561,
       "test_avg3": null,
-      "rollouts": 1888,
+      "rollouts": 1902,
       "selected_or_incumbent": "Best: c000027",
       "score_note": null
     },
@@ -1145,7 +1145,7 @@
       "h0_train": 0.7521,
       "best_train": 0.8201,
       "test_avg3": null,
-      "rollouts": 1913,
+      "rollouts": 1930,
       "selected_or_incumbent": "Best: c000009",
       "score_note": null
     },
@@ -1336,7 +1336,7 @@
       "method_label": "H₀ (MiniAgent 基线)",
       "seed_label": "3-seed 均值",
       "status": "done",
-      "stage_detail": "3 seeds × 99 = 297 rollouts 已全部跑满（33 道计分题 × 3） · s0=89.90%, s1=92.93%, s2=92.93% (Mean=91.92% ± 1.75%)；s0 所在主机连不上，用的是最后一次取到的成绩",
+      "stage_detail": "3 seeds × 99 = 297 rollouts 已全部跑满（33 道计分题 × 3） · s0=89.90%, s1=92.93%, s2=92.93% (Mean=91.92% ± 1.75%)",
       "h0_train": null,
       "best_train": null,
       "test_avg3": 0.919192,
@@ -2369,7 +2369,7 @@
       "h0_train": 0.7729,
       "best_train": 0.8723,
       "test_avg3": null,
-      "rollouts": 1798,
+      "rollouts": 1809,
       "selected_or_incumbent": "Best: c000018",
       "score_note": null,
       "method_label": "PluginRSI",
@@ -2382,11 +2382,11 @@
       "status": "running",
       "stage_text": "第 7/15 轮",
       "stage_detail": "第 7/15 轮 (H₀ + 15 轮重组)",
-      "progress_pct": 49,
+      "progress_pct": 50,
       "h0_train": 0.7827,
       "best_train": 0.8561,
       "test_avg3": null,
-      "rollouts": 1888,
+      "rollouts": 1902,
       "selected_or_incumbent": "Best: c000027",
       "score_note": null,
       "method_label": "PluginRSI",
@@ -2403,7 +2403,7 @@
       "h0_train": 0.7521,
       "best_train": 0.8201,
       "test_avg3": null,
-      "rollouts": 1913,
+      "rollouts": 1930,
       "selected_or_incumbent": "Best: c000009",
       "score_note": null,
       "method_label": "PluginRSI",
