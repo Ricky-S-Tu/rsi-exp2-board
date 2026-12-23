@@ -1,5 +1,5 @@
 {
-  "updated_at_bj": "2026-12-23 14:00:46",
+  "updated_at_bj": "2026-12-23 14:18:59",
   "lost_hosts": [
     "8.208.26.204",
     "memento-harbor",
@@ -9,62 +9,38 @@
     {
       "name": "memento-harbor",
       "where": "阿里云 · 16 核",
-      "state": "problem",
-      "state_text": "连不上",
-      "note": "这一次没连上，上面的格子现在什么状态不知道",
-      "problems": [
-        "这一次没连上，上面的格子现在什么状态不知道"
+      "state": "lost",
+      "state_text": "巡检不完整",
+      "note": "未取得巡检数据，暂时无法确认状态",
+      "problems": [],
+      "info": [
+        "未取得巡检数据，暂时无法确认状态"
       ],
-      "info": [],
-      "cells": [],
-      "unreachable": true,
-      "cpu_busy": null,
-      "load": null,
-      "cores": null,
-      "disk_free_g": null,
-      "mem_free_g": null,
-      "usable30": 0,
-      "relay_ok": false
+      "cells": []
     },
     {
       "name": "memento-harbor-new",
       "where": "阿里云 · 16 核",
-      "state": "problem",
-      "state_text": "连不上",
-      "note": "这一次没连上，上面的格子现在什么状态不知道",
-      "problems": [
-        "这一次没连上，上面的格子现在什么状态不知道"
+      "state": "lost",
+      "state_text": "巡检不完整",
+      "note": "未取得巡检数据，暂时无法确认状态",
+      "problems": [],
+      "info": [
+        "未取得巡检数据，暂时无法确认状态"
       ],
-      "info": [],
-      "cells": [],
-      "unreachable": true,
-      "cpu_busy": null,
-      "load": null,
-      "cores": null,
-      "disk_free_g": null,
-      "mem_free_g": null,
-      "usable30": 0,
-      "relay_ok": false
+      "cells": []
     },
     {
       "name": "8.208.26.204",
       "where": "阿里云 · 16 核",
-      "state": "problem",
-      "state_text": "连不上",
-      "note": "这一次没连上，上面的格子现在什么状态不知道",
-      "problems": [
-        "这一次没连上，上面的格子现在什么状态不知道"
+      "state": "lost",
+      "state_text": "巡检不完整",
+      "note": "未取得巡检数据，暂时无法确认状态",
+      "problems": [],
+      "info": [
+        "未取得巡检数据，暂时无法确认状态"
       ],
-      "info": [],
-      "cells": [],
-      "unreachable": true,
-      "cpu_busy": null,
-      "load": null,
-      "cores": null,
-      "disk_free_g": null,
-      "mem_free_g": null,
-      "usable30": 0,
-      "relay_ok": false
+      "cells": []
     },
     {
       "name": "ai4ai-2",
