@@ -1,5 +1,5 @@
 {
-  "updated_at_bj": "2026-12-23 11:16:41",
+  "updated_at_bj": "2026-12-23 11:31:23",
   "lost_hosts": [],
   "servers": [
     {
@@ -7,20 +7,20 @@
       "where": "阿里云 · 16 核",
       "state": "problem",
       "state_text": "需处理",
-      "note": "TB4.1 H₀ 未检测到运行进程（33/39）；磁盘只剩 16G",
+      "note": "TB4.1 H₀ 未检测到运行进程（33/39）；磁盘只剩 15G",
       "problems": [
         "TB4.1 H₀ 未检测到运行进程（33/39）",
-        "磁盘只剩 16G"
+        "磁盘只剩 15G"
       ],
       "info": [
         "工作区有 4 个已跟踪文件改动"
       ],
       "cells": [],
-      "cpu_busy": 92,
-      "load": 19,
+      "cpu_busy": 98,
+      "load": 22,
       "cores": 16,
-      "disk_free_g": 16,
-      "mem_free_g": 46,
+      "disk_free_g": 15,
+      "mem_free_g": 45,
       "usable30": 0,
       "relay_ok": true
     },
@@ -36,8 +36,8 @@
         "磁盘余 33G，偏紧"
       ],
       "cells": [],
-      "cpu_busy": 10,
-      "load": 2,
+      "cpu_busy": 1,
+      "load": 1,
       "cores": 16,
       "disk_free_g": 33,
       "mem_free_g": 44,
@@ -49,19 +49,19 @@
       "where": "阿里云 · 16 核",
       "state": "problem",
       "state_text": "需处理",
-      "note": "磁盘只剩 20G",
+      "note": "磁盘只剩 18G",
       "problems": [
-        "磁盘只剩 20G"
+        "磁盘只剩 18G"
       ],
       "info": [
         "工作区有 4 个已跟踪文件改动"
       ],
       "cells": [],
-      "cpu_busy": 87,
-      "load": 22,
+      "cpu_busy": 97,
+      "load": 25,
       "cores": 16,
-      "disk_free_g": 20,
-      "mem_free_g": 49,
+      "disk_free_g": 18,
+      "mem_free_g": 46,
       "usable30": 0,
       "relay_ok": true
     },
@@ -152,7 +152,7 @@
     "tb41_running_cells": 18,
     "apex4_done_cells": 5,
     "apex4_running_cells": 12,
-    "total_search_rollouts": 176020
+    "total_search_rollouts": 176077
   },
   "h0": {
     "tb21": {
@@ -202,7 +202,7 @@
     "h0_tasks_done": 61,
     "h0_rollouts": 183,
     "h0_mean": 0.459,
-    "checked_at_bj": "2026-12-23 11:16:13"
+    "checked_at_bj": "2026-12-23 11:31:04"
   },
   "methods_order": [
     "ahe",
@@ -1103,7 +1103,7 @@
       "h0_train": 0.7729,
       "best_train": 0.8723,
       "test_avg3": null,
-      "rollouts": 2780,
+      "rollouts": 2794,
       "selected_or_incumbent": "Best: c000018",
       "score_note": null
     },
@@ -1118,7 +1118,7 @@
       "h0_train": 0.7827,
       "best_train": 0.859,
       "test_avg3": null,
-      "rollouts": 3133,
+      "rollouts": 3147,
       "selected_or_incumbent": "Best: c000063",
       "score_note": null
     },
@@ -1133,7 +1133,7 @@
       "h0_train": 0.7521,
       "best_train": 0.8576,
       "test_avg3": null,
-      "rollouts": 2872,
+      "rollouts": 2885,
       "selected_or_incumbent": "Best: c000081",
       "score_note": null
     },
@@ -1148,7 +1148,7 @@
       "h0_train": 0.8285,
       "best_train": 0.8643,
       "test_avg3": null,
-      "rollouts": 2465,
+      "rollouts": 2481,
       "selected_or_incumbent": "擂主: r1B",
       "score_note": null
     },
@@ -2345,7 +2345,7 @@
       "h0_train": 0.7729,
       "best_train": 0.8723,
       "test_avg3": null,
-      "rollouts": 2780,
+      "rollouts": 2794,
       "selected_or_incumbent": "Best: c000018",
       "score_note": null,
       "method_label": "PluginRSI",
@@ -2362,7 +2362,7 @@
       "h0_train": 0.7827,
       "best_train": 0.859,
       "test_avg3": null,
-      "rollouts": 3133,
+      "rollouts": 3147,
       "selected_or_incumbent": "Best: c000063",
       "score_note": null,
       "method_label": "PluginRSI",
@@ -2379,7 +2379,7 @@
       "h0_train": 0.7521,
       "best_train": 0.8576,
       "test_avg3": null,
-      "rollouts": 2872,
+      "rollouts": 2885,
       "selected_or_incumbent": "Best: c000081",
       "score_note": null,
       "method_label": "PluginRSI",
@@ -2396,7 +2396,7 @@
       "h0_train": 0.8285,
       "best_train": 0.8643,
       "test_avg3": null,
-      "rollouts": 2465,
+      "rollouts": 2481,
       "selected_or_incumbent": "擂主: r1B",
       "score_note": null,
       "method_label": "RRSI",
