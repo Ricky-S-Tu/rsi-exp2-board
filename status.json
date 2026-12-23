@@ -1,5 +1,5 @@
 {
-  "updated_at_bj": "2026-12-23 08:31:46",
+  "updated_at_bj": "2026-12-23 08:46:15",
   "lost_hosts": [],
   "servers": [
     {
@@ -7,20 +7,20 @@
       "where": "阿里云 · 16 核",
       "state": "problem",
       "state_text": "需处理",
-      "note": "TB4.1 H₀ 未检测到运行进程（33/39）；磁盘只剩 16G",
+      "note": "TB4.1 H₀ 未检测到运行进程（33/39）；磁盘只剩 21G",
       "problems": [
         "TB4.1 H₀ 未检测到运行进程（33/39）",
-        "磁盘只剩 16G"
+        "磁盘只剩 21G"
       ],
       "info": [
         "工作区有 4 个已跟踪文件改动"
       ],
       "cells": [],
-      "cpu_busy": 99,
-      "load": 18,
+      "cpu_busy": 91,
+      "load": 20,
       "cores": 16,
-      "disk_free_g": 16,
-      "mem_free_g": 45,
+      "disk_free_g": 21,
+      "mem_free_g": 47,
       "usable30": 0,
       "relay_ok": true
     },
@@ -36,11 +36,11 @@
         "磁盘余 34G，偏紧"
       ],
       "cells": [],
-      "cpu_busy": 11,
+      "cpu_busy": 3,
       "load": 1,
       "cores": 16,
       "disk_free_g": 34,
-      "mem_free_g": 34,
+      "mem_free_g": 39,
       "usable30": 0,
       "relay_ok": true
     },
@@ -49,19 +49,19 @@
       "where": "阿里云 · 16 核",
       "state": "problem",
       "state_text": "需处理",
-      "note": "磁盘只剩 18G",
+      "note": "磁盘只剩 20G",
       "problems": [
-        "磁盘只剩 18G"
+        "磁盘只剩 20G"
       ],
       "info": [
         "工作区有 4 个已跟踪文件改动"
       ],
       "cells": [],
-      "cpu_busy": 84,
-      "load": 21,
+      "cpu_busy": 92,
+      "load": 22,
       "cores": 16,
-      "disk_free_g": 18,
-      "mem_free_g": 49,
+      "disk_free_g": 20,
+      "mem_free_g": 48,
       "usable30": 0,
       "relay_ok": true
     },
@@ -152,7 +152,7 @@
     "tb41_running_cells": 18,
     "apex4_done_cells": 5,
     "apex4_running_cells": 12,
-    "total_search_rollouts": 175404
+    "total_search_rollouts": 175469
   },
   "h0": {
     "tb21": {
@@ -202,7 +202,7 @@
     "h0_tasks_done": 61,
     "h0_rollouts": 183,
     "h0_mean": 0.459,
-    "checked_at_bj": "2026-12-23 08:31:29"
+    "checked_at_bj": "2026-12-23 08:45:55"
   },
   "methods_order": [
     "ahe",
@@ -1097,13 +1097,13 @@
       "benchmark": "apex4",
       "seed": 0,
       "status": "running",
-      "stage_text": "第 8/15 轮",
-      "stage_detail": "第 8/15 轮 (H₀ + 15 轮重组)",
+      "stage_text": "第 9/15 轮",
+      "stage_detail": "第 9/15 轮 (H₀ + 15 轮重组)",
       "progress_pct": 69,
       "h0_train": 0.7729,
       "best_train": 0.8723,
       "test_avg3": null,
-      "rollouts": 2631,
+      "rollouts": 2647,
       "selected_or_incumbent": "Best: c000018",
       "score_note": null
     },
@@ -1118,7 +1118,7 @@
       "h0_train": 0.7827,
       "best_train": 0.859,
       "test_avg3": null,
-      "rollouts": 2940,
+      "rollouts": 2957,
       "selected_or_incumbent": "Best: c000063",
       "score_note": null
     },
@@ -1127,14 +1127,14 @@
       "benchmark": "apex4",
       "seed": 2,
       "status": "running",
-      "stage_text": "第 9/15 轮",
-      "stage_detail": "第 9/15 轮 (H₀ + 15 轮重组)",
-      "progress_pct": 71,
+      "stage_text": "第 10/15 轮",
+      "stage_detail": "第 10/15 轮 (H₀ + 15 轮重组)",
+      "progress_pct": 72,
       "h0_train": 0.7521,
-      "best_train": 0.838,
+      "best_train": 0.867,
       "test_avg3": null,
-      "rollouts": 2731,
-      "selected_or_incumbent": "Best: c000072",
+      "rollouts": 2746,
+      "selected_or_incumbent": "Best: c000081",
       "score_note": null
     },
     {
@@ -1148,7 +1148,7 @@
       "h0_train": 0.8285,
       "best_train": 0.8643,
       "test_avg3": null,
-      "rollouts": 2332,
+      "rollouts": 2349,
       "selected_or_incumbent": "擂主: r1B",
       "score_note": null
     },
@@ -2339,13 +2339,13 @@
       "benchmark": "apex4",
       "seed": 0,
       "status": "running",
-      "stage_text": "第 8/15 轮",
-      "stage_detail": "第 8/15 轮 (H₀ + 15 轮重组)",
+      "stage_text": "第 9/15 轮",
+      "stage_detail": "第 9/15 轮 (H₀ + 15 轮重组)",
       "progress_pct": 69,
       "h0_train": 0.7729,
       "best_train": 0.8723,
       "test_avg3": null,
-      "rollouts": 2631,
+      "rollouts": 2647,
       "selected_or_incumbent": "Best: c000018",
       "score_note": null,
       "method_label": "PluginRSI",
@@ -2362,7 +2362,7 @@
       "h0_train": 0.7827,
       "best_train": 0.859,
       "test_avg3": null,
-      "rollouts": 2940,
+      "rollouts": 2957,
       "selected_or_incumbent": "Best: c000063",
       "score_note": null,
       "method_label": "PluginRSI",
@@ -2373,14 +2373,14 @@
       "benchmark": "apex4",
       "seed": 2,
       "status": "running",
-      "stage_text": "第 9/15 轮",
-      "stage_detail": "第 9/15 轮 (H₀ + 15 轮重组)",
-      "progress_pct": 71,
+      "stage_text": "第 10/15 轮",
+      "stage_detail": "第 10/15 轮 (H₀ + 15 轮重组)",
+      "progress_pct": 72,
       "h0_train": 0.7521,
-      "best_train": 0.838,
+      "best_train": 0.867,
       "test_avg3": null,
-      "rollouts": 2731,
-      "selected_or_incumbent": "Best: c000072",
+      "rollouts": 2746,
+      "selected_or_incumbent": "Best: c000081",
       "score_note": null,
       "method_label": "PluginRSI",
       "seed_label": "seed_2"
@@ -2396,7 +2396,7 @@
       "h0_train": 0.8285,
       "best_train": 0.8643,
       "test_avg3": null,
-      "rollouts": 2332,
+      "rollouts": 2349,
       "selected_or_incumbent": "擂主: r1B",
       "score_note": null,
       "method_label": "RRSI",
