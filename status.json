@@ -1,5 +1,5 @@
 {
-  "updated_at_bj": "2026-12-23 09:16:19",
+  "updated_at_bj": "2026-12-23 09:31:16",
   "lost_hosts": [],
   "servers": [
     {
@@ -7,20 +7,20 @@
       "where": "阿里云 · 16 核",
       "state": "problem",
       "state_text": "需处理",
-      "note": "TB4.1 H₀ 未检测到运行进程（33/39）；磁盘只剩 14G",
+      "note": "TB4.1 H₀ 未检测到运行进程（33/39）；磁盘只剩 16G",
       "problems": [
         "TB4.1 H₀ 未检测到运行进程（33/39）",
-        "磁盘只剩 14G"
+        "磁盘只剩 16G"
       ],
       "info": [
         "工作区有 4 个已跟踪文件改动"
       ],
       "cells": [],
-      "cpu_busy": 94,
-      "load": 20,
+      "cpu_busy": 78,
+      "load": 17,
       "cores": 16,
-      "disk_free_g": 14,
-      "mem_free_g": 44,
+      "disk_free_g": 16,
+      "mem_free_g": 45,
       "usable30": 0,
       "relay_ok": true
     },
@@ -36,11 +36,11 @@
         "磁盘余 33G，偏紧"
       ],
       "cells": [],
-      "cpu_busy": 7,
+      "cpu_busy": 9,
       "load": 2,
       "cores": 16,
       "disk_free_g": 33,
-      "mem_free_g": 40,
+      "mem_free_g": 41,
       "usable30": 0,
       "relay_ok": true
     },
@@ -57,11 +57,11 @@
         "工作区有 4 个已跟踪文件改动"
       ],
       "cells": [],
-      "cpu_busy": 92,
-      "load": 20,
+      "cpu_busy": 62,
+      "load": 19,
       "cores": 16,
       "disk_free_g": 14,
-      "mem_free_g": 44,
+      "mem_free_g": 48,
       "usable30": 0,
       "relay_ok": true
     },
@@ -152,7 +152,7 @@
     "tb41_running_cells": 18,
     "apex4_done_cells": 5,
     "apex4_running_cells": 12,
-    "total_search_rollouts": 175580
+    "total_search_rollouts": 175628
   },
   "h0": {
     "tb21": {
@@ -202,7 +202,7 @@
     "h0_tasks_done": 61,
     "h0_rollouts": 183,
     "h0_mean": 0.459,
-    "checked_at_bj": "2026-12-23 09:15:59"
+    "checked_at_bj": "2026-12-23 09:30:58"
   },
   "methods_order": [
     "ahe",
@@ -1103,7 +1103,7 @@
       "h0_train": 0.7729,
       "best_train": 0.8723,
       "test_avg3": null,
-      "rollouts": 2672,
+      "rollouts": 2683,
       "selected_or_incumbent": "Best: c000018",
       "score_note": null
     },
@@ -1114,11 +1114,11 @@
       "status": "running",
       "stage_text": "第 11/15 轮",
       "stage_detail": "第 11/15 轮 (H₀ + 15 轮重组)",
-      "progress_pct": 78,
+      "progress_pct": 79,
       "h0_train": 0.7827,
       "best_train": 0.859,
       "test_avg3": null,
-      "rollouts": 2999,
+      "rollouts": 3015,
       "selected_or_incumbent": "Best: c000063",
       "score_note": null
     },
@@ -1133,7 +1133,7 @@
       "h0_train": 0.7521,
       "best_train": 0.8576,
       "test_avg3": null,
-      "rollouts": 2764,
+      "rollouts": 2772,
       "selected_or_incumbent": "Best: c000081",
       "score_note": null
     },
@@ -1148,7 +1148,7 @@
       "h0_train": 0.8285,
       "best_train": 0.8643,
       "test_avg3": null,
-      "rollouts": 2375,
+      "rollouts": 2388,
       "selected_or_incumbent": "擂主: r1B",
       "score_note": null
     },
@@ -2345,7 +2345,7 @@
       "h0_train": 0.7729,
       "best_train": 0.8723,
       "test_avg3": null,
-      "rollouts": 2672,
+      "rollouts": 2683,
       "selected_or_incumbent": "Best: c000018",
       "score_note": null,
       "method_label": "PluginRSI",
@@ -2358,11 +2358,11 @@
       "status": "running",
       "stage_text": "第 11/15 轮",
       "stage_detail": "第 11/15 轮 (H₀ + 15 轮重组)",
-      "progress_pct": 78,
+      "progress_pct": 79,
       "h0_train": 0.7827,
       "best_train": 0.859,
       "test_avg3": null,
-      "rollouts": 2999,
+      "rollouts": 3015,
       "selected_or_incumbent": "Best: c000063",
       "score_note": null,
       "method_label": "PluginRSI",
@@ -2379,7 +2379,7 @@
       "h0_train": 0.7521,
       "best_train": 0.8576,
       "test_avg3": null,
-      "rollouts": 2764,
+      "rollouts": 2772,
       "selected_or_incumbent": "Best: c000081",
       "score_note": null,
       "method_label": "PluginRSI",
@@ -2396,7 +2396,7 @@
       "h0_train": 0.8285,
       "best_train": 0.8643,
       "test_avg3": null,
-      "rollouts": 2375,
+      "rollouts": 2388,
       "selected_or_incumbent": "擂主: r1B",
       "score_note": null,
       "method_label": "RRSI",
