@@ -550,9 +550,9 @@
           : '40 训练题 / 26 测试题 · 切分已冻结';
         benches.push({
           key: 'tb41',
-          title: `阶段三：Terminal-Bench 4.1（v4.1.0 共 66 题 · ${splitDesc} · 单题最长 8h · H₀ max_turns=300）`,
+          title: '阶段三：Terminal-Bench 4.1（共 66 题：40 训练题 / 26 测试题）',
           h0: data.h0.tb41,
-          preflight: pf,
+          preflight: null,
         });
       }
       if (data.h0 && data.h0.apex4) {
@@ -612,8 +612,8 @@
             const c = data.cells.find(x => x.benchmark === b.key && x.method === m && x.seed === seed);
             let scoreLine = '—';
             if (c.test_avg3 !== null) {
-              const lbl = c.test_label || 'Test';
-              scoreLine = `${lbl}: ${pct(c.test_avg3)}`;
+              const sub = c.test_sub ? `<span class="c-delta" style="color:#64748b;font-weight:500">${c.test_sub}</span>` : '';
+              scoreLine = `Test: ${pct(c.test_avg3)}${sub}`;
             } else if (c.best_train !== null) {
               const dlt = (c.h0_train !== null) ? (c.best_train - c.h0_train) : null;
               const dStr = (dlt !== null) ? `<span class="c-delta ${dlt < 0 ? 'neg' : ''}">${dlt >= 0 ? '+' : ''}${(dlt*100).toFixed(2)}%</span>` : '';
