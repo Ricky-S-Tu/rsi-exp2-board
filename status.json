@@ -1,5 +1,5 @@
 {
-  "updated_at_bj": "2026-12-26 17:39:28",
+  "updated_at_bj": "2026-12-26 17:54:11",
   "lost_hosts": [
     "memento-harbor-new"
   ],
@@ -22,7 +22,7 @@
       "load": 1,
       "cores": 16,
       "disk_free_g": 34,
-      "mem_free_g": 53,
+      "mem_free_g": 52,
       "usable30": 0,
       "relay_ok": true
     },
@@ -58,7 +58,7 @@
         "磁盘余 40G，偏紧"
       ],
       "cells": [],
-      "cpu_busy": 0,
+      "cpu_busy": 2,
       "load": 0,
       "cores": 16,
       "disk_free_g": 40,
@@ -203,7 +203,7 @@
     "h0_tasks_done": 61,
     "h0_rollouts": 183,
     "h0_mean": 0.459,
-    "checked_at_bj": "2026-12-26 17:39:04"
+    "checked_at_bj": "2026-12-26 17:53:53"
   },
   "methods_order": [
     "ahe",
