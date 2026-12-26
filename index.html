@@ -588,6 +588,7 @@
                 <span class="badge ${p.root_verifier_pass === p.root_verifier_total ? 'b-done' : 'b-fixing'}">9 道 Root-Verifier 特殊题：${p.root_verifier_pass}/${p.root_verifier_total} 通过</span>
                 <span class="badge ${p.h0_disk_wait ? 'b-fixing' : p.h0_rollouts >= p.cpu_tasks * 3 ? 'b-done' : p.h0_running ? 'b-running' : 'b-pending'}">H₀ 体检 · ${h0State} · ${p.h0_rollouts || 0}/${p.cpu_tasks * 3}</span>
                 <span class="badge ${p.frozen ? 'b-done' : 'b-fixing'}">切分文件：${p.frozen ? '已冻结' : '未冻结'}</span>
+                <span class="badge b-fixing">⚠️ 尚缺 2 道 H100 题待跑（fp8-rmsnorm-gemm · jax-speedrun-gpu）</span>
               </div>
               ${failListHtml}
             </div>`;
@@ -611,7 +612,8 @@
             const c = data.cells.find(x => x.benchmark === b.key && x.method === m && x.seed === seed);
             let scoreLine = '—';
             if (c.test_avg3 !== null) {
-              scoreLine = `Test: ${pct(c.test_avg3)}`;
+              const lbl = c.test_label || 'Test';
+              scoreLine = `${lbl}: ${pct(c.test_avg3)}`;
             } else if (c.best_train !== null) {
               const dlt = (c.h0_train !== null) ? (c.best_train - c.h0_train) : null;
               const dStr = (dlt !== null) ? `<span class="c-delta ${dlt < 0 ? 'neg' : ''}">${dlt >= 0 ? '+' : ''}${(dlt*100).toFixed(2)}%</span>` : '';
