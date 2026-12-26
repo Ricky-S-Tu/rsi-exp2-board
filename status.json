@@ -1,5 +1,5 @@
 {
-  "updated_at_bj": "2026-12-26 19:09:16",
+  "updated_at_bj": "2026-12-26 19:24:16",
   "lost_hosts": [
     "memento-harbor-new"
   ],
@@ -15,13 +15,13 @@
       ],
       "info": [
         "工作区有 4 个已跟踪文件改动",
-        "磁盘余 34G，偏紧"
+        "磁盘余 33G，偏紧"
       ],
       "cells": [],
-      "cpu_busy": 8,
+      "cpu_busy": 11,
       "load": 1,
       "cores": 16,
-      "disk_free_g": 34,
+      "disk_free_g": 33,
       "mem_free_g": 52,
       "usable30": 0,
       "relay_ok": true
@@ -59,10 +59,10 @@
       ],
       "cells": [],
       "cpu_busy": 0,
-      "load": 0,
+      "load": 1,
       "cores": 16,
       "disk_free_g": 40,
-      "mem_free_g": 55,
+      "mem_free_g": 54,
       "usable30": 0,
       "relay_ok": true
     },
@@ -203,7 +203,7 @@
     "h0_tasks_done": 61,
     "h0_rollouts": 183,
     "h0_mean": 0.459,
-    "checked_at_bj": "2026-12-26 19:08:55"
+    "checked_at_bj": "2026-12-26 19:23:57"
   },
   "methods_order": [
     "ahe",
