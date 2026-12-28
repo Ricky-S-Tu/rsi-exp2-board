@@ -1,5 +1,5 @@
 {
-  "updated_at_bj": "2026-12-28 09:54:15",
+  "updated_at_bj": "2026-12-28 10:09:17",
   "lost_hosts": [
     "memento-harbor-new"
   ],
@@ -7,20 +7,22 @@
     {
       "name": "memento-harbor",
       "where": "阿里云 · 16 核",
-      "state": "idle",
-      "state_text": "空闲",
-      "note": "工作区有 4 个已跟踪文件改动；磁盘余 33G，偏紧",
-      "problems": [],
+      "state": "problem",
+      "state_text": "需处理",
+      "note": "TB4.1 H₀ 未检测到运行进程（33/39）",
+      "problems": [
+        "TB4.1 H₀ 未检测到运行进程（33/39）"
+      ],
       "info": [
         "工作区有 4 个已跟踪文件改动",
         "磁盘余 33G，偏紧"
       ],
       "cells": [],
-      "cpu_busy": 2,
-      "load": 1,
+      "cpu_busy": 1,
+      "load": 0,
       "cores": 16,
       "disk_free_g": 33,
-      "mem_free_g": 52,
+      "mem_free_g": 53,
       "usable30": 0,
       "relay_ok": true
     },
@@ -148,10 +150,10 @@
     "apex_done_cells": 19,
     "apex_running_cells": 0,
     "tb41_done_cells": 0,
-    "tb41_running_cells": 6,
+    "tb41_running_cells": 5,
     "apex4_done_cells": 4,
     "apex4_running_cells": 1,
-    "total_search_rollouts": 143174
+    "total_search_rollouts": 143205
   },
   "h0": {
     "tb21": {
@@ -201,7 +203,7 @@
     "h0_tasks_done": 61,
     "h0_rollouts": 183,
     "h0_mean": 0.459,
-    "checked_at_bj": "2026-12-28 09:53:59"
+    "checked_at_bj": "2026-12-28 10:08:57"
   },
   "methods_order": [
     "ahe",
@@ -339,7 +341,7 @@
       "h0_train": 0.8077,
       "best_train": 0.8302,
       "test_avg3": null,
-      "rollouts": 1488,
+      "rollouts": 1495,
       "selected_or_incumbent": "擂主: r5B",
       "score_note": null
     },
@@ -465,14 +467,14 @@
       "seed": 0,
       "status": "running",
       "stage_text": "阶段 2/6 (observation)",
-      "stage_detail": "阶段 2/6 (observation) (5×3 + 1 = 16 epochs) · 累计通过率 78.9%（全部变体混合的平均，不是某个版本的 Train 分数；本方法不做全量训练评测）",
-      "progress_pct": 22,
+      "stage_detail": "阶段 2/6 (observation) (5×3 + 1 = 16 epochs) · 累计通过率 79.4%（全部变体混合的平均，不是某个版本的 Train 分数；本方法不做全量训练评测）",
+      "progress_pct": 23,
       "h0_train": null,
       "best_train": null,
       "test_avg3": null,
-      "rollouts": 589,
+      "rollouts": 612,
       "selected_or_incumbent": "晋升: 1 个变体",
-      "score_note": "累计通过率 78.9%"
+      "score_note": "累计通过率 79.4%"
     },
     {
       "method": "modular_rsi",
@@ -776,9 +778,9 @@
       "method": "ahe",
       "benchmark": "tb41",
       "seed": 0,
-      "status": "running",
-      "stage_text": "终考中 (68/78)",
-      "stage_detail": "搜索已完成 · Test avg@3 评测中 (68/78)",
+      "status": "queued",
+      "stage_text": "终考中 (69/78)",
+      "stage_detail": "搜索已完成 · Test avg@3 评测中 (69/78)",
       "progress_pct": 99,
       "h0_train": 0.5,
       "best_train": 0.575,
@@ -1000,14 +1002,14 @@
       "seed": 0,
       "status": "running",
       "stage_text": "阶段 1/6 (agent_loop)",
-      "stage_detail": "阶段 1/6 (agent_loop) (5×3 + 1 = 16 epochs) · 累计通过率 52.7%（全部变体混合的平均，不是某个版本的 Train 分数；本方法不做全量训练评测）",
+      "stage_detail": "阶段 1/6 (agent_loop) (5×3 + 1 = 16 epochs) · 累计通过率 52.5%（全部变体混合的平均，不是某个版本的 Train 分数；本方法不做全量训练评测）",
       "progress_pct": 18,
       "h0_train": null,
       "best_train": null,
       "test_avg3": null,
-      "rollouts": 374,
+      "rollouts": 375,
       "selected_or_incumbent": "晋升: 2 个变体",
-      "score_note": "累计通过率 52.7%"
+      "score_note": "累计通过率 52.5%"
     },
     {
       "method": "modular_rsi",
@@ -1420,7 +1422,7 @@
       "h0_train": 0.8077,
       "best_train": 0.8302,
       "test_avg3": null,
-      "rollouts": 1488,
+      "rollouts": 1495,
       "selected_or_incumbent": "擂主: r5B",
       "score_note": null,
       "method_label": "RRSI",
@@ -1564,14 +1566,14 @@
       "seed": 0,
       "status": "running",
       "stage_text": "阶段 2/6 (observation)",
-      "stage_detail": "阶段 2/6 (observation) (5×3 + 1 = 16 epochs) · 累计通过率 78.9%（全部变体混合的平均，不是某个版本的 Train 分数；本方法不做全量训练评测）",
-      "progress_pct": 22,
+      "stage_detail": "阶段 2/6 (observation) (5×3 + 1 = 16 epochs) · 累计通过率 79.4%（全部变体混合的平均，不是某个版本的 Train 分数；本方法不做全量训练评测）",
+      "progress_pct": 23,
       "h0_train": null,
       "best_train": null,
       "test_avg3": null,
-      "rollouts": 589,
+      "rollouts": 612,
       "selected_or_incumbent": "晋升: 1 个变体",
-      "score_note": "累计通过率 78.9%",
+      "score_note": "累计通过率 79.4%",
       "method_label": "ModularRSI",
       "seed_label": "seed_0"
     },
@@ -1941,9 +1943,9 @@
       "method": "ahe",
       "benchmark": "tb41",
       "seed": 0,
-      "status": "running",
-      "stage_text": "终考中 (68/78)",
-      "stage_detail": "搜索已完成 · Test avg@3 评测中 (68/78)",
+      "status": "queued",
+      "stage_text": "终考中 (69/78)",
+      "stage_detail": "搜索已完成 · Test avg@3 评测中 (69/78)",
       "progress_pct": 99,
       "h0_train": 0.5,
       "best_train": 0.575,
@@ -2195,14 +2197,14 @@
       "seed": 0,
       "status": "running",
       "stage_text": "阶段 1/6 (agent_loop)",
-      "stage_detail": "阶段 1/6 (agent_loop) (5×3 + 1 = 16 epochs) · 累计通过率 52.7%（全部变体混合的平均，不是某个版本的 Train 分数；本方法不做全量训练评测）",
+      "stage_detail": "阶段 1/6 (agent_loop) (5×3 + 1 = 16 epochs) · 累计通过率 52.5%（全部变体混合的平均，不是某个版本的 Train 分数；本方法不做全量训练评测）",
       "progress_pct": 18,
       "h0_train": null,
       "best_train": null,
       "test_avg3": null,
-      "rollouts": 374,
+      "rollouts": 375,
       "selected_or_incumbent": "晋升: 2 个变体",
-      "score_note": "累计通过率 52.7%",
+      "score_note": "累计通过率 52.5%",
       "method_label": "ModularRSI",
       "seed_label": "seed_0"
     },
