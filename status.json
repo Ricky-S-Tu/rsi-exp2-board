@@ -1,5 +1,5 @@
 {
-  "updated_at_bj": "2026-12-29 06:09:29",
+  "updated_at_bj": "2026-12-29 06:24:29",
   "lost_hosts": [
     "memento-harbor-new"
   ],
@@ -18,7 +18,7 @@
         "磁盘余 33G，偏紧"
       ],
       "cells": [],
-      "cpu_busy": 0,
+      "cpu_busy": 2,
       "load": 0,
       "cores": 16,
       "disk_free_g": 33,
@@ -153,7 +153,7 @@
     "tb41_running_cells": 2,
     "apex4_done_cells": 5,
     "apex4_running_cells": 2,
-    "total_search_rollouts": 163369
+    "total_search_rollouts": 163469
   },
   "h0": {
     "tb21": {
@@ -203,7 +203,7 @@
     "h0_tasks_done": 61,
     "h0_rollouts": 183,
     "h0_mean": 0.459,
-    "checked_at_bj": "2026-12-29 06:09:03"
+    "checked_at_bj": "2026-12-29 06:24:03"
   },
   "methods_order": [
     "ahe",
@@ -337,11 +337,11 @@
       "status": "running",
       "stage_text": "第 11/20 轮",
       "stage_detail": "第 11/20 轮 (原版 T=20 轮 × m=2)",
-      "progress_pct": 55,
+      "progress_pct": 56,
       "h0_train": 0.8077,
       "best_train": 0.8585,
       "test_avg3": null,
-      "rollouts": 2351,
+      "rollouts": 2355,
       "selected_or_incumbent": "擂主: r9B",
       "score_note": null
     },
@@ -429,7 +429,7 @@
       "h0_train": 0.8113,
       "best_train": 0.8462,
       "test_avg3": null,
-      "rollouts": 1261,
+      "rollouts": 1262,
       "selected_or_incumbent": "Best: gen000_c1",
       "score_note": null
     },
@@ -960,11 +960,11 @@
       "status": "running",
       "stage_text": "第 12/40 代",
       "stage_detail": "第 12/40 代 (40 代 × 2 子代 = 80)",
-      "progress_pct": 34,
+      "progress_pct": 35,
       "h0_train": 0.525,
       "best_train": 0.575,
       "test_avg3": null,
-      "rollouts": 908,
+      "rollouts": 916,
       "selected_or_incumbent": "Best: gen004_c0",
       "score_note": null
     },
@@ -1134,11 +1134,11 @@
       "status": "running",
       "stage_text": "第 14/20 轮",
       "stage_detail": "第 14/20 轮 (原版 T=20 轮 × m=2)",
-      "progress_pct": 69,
+      "progress_pct": 70,
       "h0_train": 0.8488,
       "best_train": 0.8737,
       "test_avg3": null,
-      "rollouts": 8384,
+      "rollouts": 8466,
       "selected_or_incumbent": "擂主: r9A",
       "score_note": null
     },
@@ -1224,7 +1224,7 @@
       "h0_train": 0.8477,
       "best_train": 0.8622,
       "test_avg3": null,
-      "rollouts": 3589,
+      "rollouts": 3594,
       "selected_or_incumbent": "Best: gen000_c1",
       "score_note": null
     },
@@ -1422,11 +1422,11 @@
       "status": "running",
       "stage_text": "第 11/20 轮",
       "stage_detail": "第 11/20 轮 (原版 T=20 轮 × m=2)",
-      "progress_pct": 55,
+      "progress_pct": 56,
       "h0_train": 0.8077,
       "best_train": 0.8585,
       "test_avg3": null,
-      "rollouts": 2351,
+      "rollouts": 2355,
       "selected_or_incumbent": "擂主: r9B",
       "score_note": null,
       "method_label": "RRSI",
@@ -1526,7 +1526,7 @@
       "h0_train": 0.8113,
       "best_train": 0.8462,
       "test_avg3": null,
-      "rollouts": 1261,
+      "rollouts": 1262,
       "selected_or_incumbent": "Best: gen000_c1",
       "score_note": null,
       "method_label": "DGM",
@@ -2153,11 +2153,11 @@
       "status": "running",
       "stage_text": "第 12/40 代",
       "stage_detail": "第 12/40 代 (40 代 × 2 子代 = 80)",
-      "progress_pct": 34,
+      "progress_pct": 35,
       "h0_train": 0.525,
       "best_train": 0.575,
       "test_avg3": null,
-      "rollouts": 908,
+      "rollouts": 916,
       "selected_or_incumbent": "Best: gen004_c0",
       "score_note": null,
       "method_label": "DGM",
@@ -2363,11 +2363,11 @@
       "status": "running",
       "stage_text": "第 14/20 轮",
       "stage_detail": "第 14/20 轮 (原版 T=20 轮 × m=2)",
-      "progress_pct": 69,
+      "progress_pct": 70,
       "h0_train": 0.8488,
       "best_train": 0.8737,
       "test_avg3": null,
-      "rollouts": 8384,
+      "rollouts": 8466,
       "selected_or_incumbent": "擂主: r9A",
       "score_note": null,
       "method_label": "RRSI",
@@ -2465,7 +2465,7 @@
       "h0_train": 0.8477,
       "best_train": 0.8622,
       "test_avg3": null,
-      "rollouts": 3589,
+      "rollouts": 3594,
       "selected_or_incumbent": "Best: gen000_c1",
       "score_note": null,
       "method_label": "DGM",
