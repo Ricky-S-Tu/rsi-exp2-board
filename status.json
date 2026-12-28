@@ -1,5 +1,5 @@
 {
-  "updated_at_bj": "2026-12-28 09:24:16",
+  "updated_at_bj": "2026-12-28 09:39:17",
   "lost_hosts": [
     "memento-harbor-new"
   ],
@@ -18,7 +18,7 @@
         "磁盘余 33G，偏紧"
       ],
       "cells": [],
-      "cpu_busy": 2,
+      "cpu_busy": 3,
       "load": 0,
       "cores": 16,
       "disk_free_g": 33,
@@ -62,7 +62,7 @@
       "load": 0,
       "cores": 16,
       "disk_free_g": 39,
-      "mem_free_g": 55,
+      "mem_free_g": 54,
       "usable30": 0,
       "relay_ok": true
     },
@@ -153,7 +153,7 @@
     "tb41_running_cells": 6,
     "apex4_done_cells": 4,
     "apex4_running_cells": 1,
-    "total_search_rollouts": 143019
+    "total_search_rollouts": 143065
   },
   "h0": {
     "tb21": {
@@ -203,7 +203,7 @@
     "h0_tasks_done": 61,
     "h0_rollouts": 183,
     "h0_mean": 0.459,
-    "checked_at_bj": "2026-12-28 09:23:57"
+    "checked_at_bj": "2026-12-28 09:38:57"
   },
   "methods_order": [
     "ahe",
@@ -341,7 +341,7 @@
       "h0_train": 0.8077,
       "best_train": 0.8302,
       "test_avg3": null,
-      "rollouts": 1393,
+      "rollouts": 1420,
       "selected_or_incumbent": "擂主: r5B",
       "score_note": null
     },
@@ -429,7 +429,7 @@
       "h0_train": 0.8113,
       "best_train": 0.8462,
       "test_avg3": null,
-      "rollouts": 840,
+      "rollouts": 841,
       "selected_or_incumbent": "Best: gen000_c1",
       "score_note": null
     },
@@ -913,8 +913,8 @@
       "benchmark": "tb41",
       "seed": 0,
       "status": "running",
-      "stage_text": "终考中 (65/78)",
-      "stage_detail": "搜索已完成 · Test avg@3 评测中 (65/78)",
+      "stage_text": "终考中 (66/78)",
+      "stage_detail": "搜索已完成 · Test avg@3 评测中 (66/78)",
       "progress_pct": 99,
       "h0_train": 0.42,
       "best_train": 0.455,
@@ -960,11 +960,11 @@
       "status": "running",
       "stage_text": "第 8/40 代",
       "stage_detail": "第 8/40 代 (40 代 × 2 子代 = 80)",
-      "progress_pct": 23,
+      "progress_pct": 24,
       "h0_train": 0.525,
       "best_train": 0.575,
       "test_avg3": null,
-      "rollouts": 620,
+      "rollouts": 632,
       "selected_or_incumbent": "Best: gen004_c0",
       "score_note": null
     },
@@ -1179,7 +1179,7 @@
       "h0_train": 0.8307,
       "best_train": 0.8492,
       "test_avg3": null,
-      "rollouts": 4875,
+      "rollouts": 4881,
       "selected_or_incumbent": "Best: 4e41d696",
       "score_note": null
     },
@@ -1422,7 +1422,7 @@
       "h0_train": 0.8077,
       "best_train": 0.8302,
       "test_avg3": null,
-      "rollouts": 1393,
+      "rollouts": 1420,
       "selected_or_incumbent": "擂主: r5B",
       "score_note": null,
       "method_label": "RRSI",
@@ -1522,7 +1522,7 @@
       "h0_train": 0.8113,
       "best_train": 0.8462,
       "test_avg3": null,
-      "rollouts": 840,
+      "rollouts": 841,
       "selected_or_incumbent": "Best: gen000_c1",
       "score_note": null,
       "method_label": "DGM",
@@ -2096,8 +2096,8 @@
       "benchmark": "tb41",
       "seed": 0,
       "status": "running",
-      "stage_text": "终考中 (65/78)",
-      "stage_detail": "搜索已完成 · Test avg@3 评测中 (65/78)",
+      "stage_text": "终考中 (66/78)",
+      "stage_detail": "搜索已完成 · Test avg@3 评测中 (66/78)",
       "progress_pct": 99,
       "h0_train": 0.42,
       "best_train": 0.455,
@@ -2149,11 +2149,11 @@
       "status": "running",
       "stage_text": "第 8/40 代",
       "stage_detail": "第 8/40 代 (40 代 × 2 子代 = 80)",
-      "progress_pct": 23,
+      "progress_pct": 24,
       "h0_train": 0.525,
       "best_train": 0.575,
       "test_avg3": null,
-      "rollouts": 620,
+      "rollouts": 632,
       "selected_or_incumbent": "Best: gen004_c0",
       "score_note": null,
       "method_label": "DGM",
@@ -2410,7 +2410,7 @@
       "h0_train": 0.8307,
       "best_train": 0.8492,
       "test_avg3": null,
-      "rollouts": 4875,
+      "rollouts": 4881,
       "selected_or_incumbent": "Best: 4e41d696",
       "score_note": null,
       "method_label": "DarwinX",
