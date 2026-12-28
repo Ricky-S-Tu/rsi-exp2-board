@@ -1,5 +1,5 @@
 {
-  "updated_at_bj": "2026-12-28 16:39:53",
+  "updated_at_bj": "2026-12-28 16:54:42",
   "lost_hosts": [
     "memento-harbor-new"
   ],
@@ -18,11 +18,11 @@
         "磁盘余 33G，偏紧"
       ],
       "cells": [],
-      "cpu_busy": 2,
+      "cpu_busy": 8,
       "load": 0,
       "cores": 16,
       "disk_free_g": 33,
-      "mem_free_g": 54,
+      "mem_free_g": 52,
       "usable30": 0,
       "relay_ok": true
     },
@@ -62,7 +62,7 @@
       "load": 0,
       "cores": 16,
       "disk_free_g": 39,
-      "mem_free_g": 55,
+      "mem_free_g": 53,
       "usable30": 0,
       "relay_ok": true
     },
@@ -153,7 +153,7 @@
     "tb41_running_cells": 3,
     "apex4_done_cells": 4,
     "apex4_running_cells": 1,
-    "total_search_rollouts": 144976
+    "total_search_rollouts": 144983
   },
   "h0": {
     "tb21": {
@@ -203,7 +203,7 @@
     "h0_tasks_done": 61,
     "h0_rollouts": 183,
     "h0_mean": 0.459,
-    "checked_at_bj": "2026-12-28 16:39:13"
+    "checked_at_bj": "2026-12-28 16:54:06"
   },
   "methods_order": [
     "ahe",
@@ -425,11 +425,11 @@
       "status": "running",
       "stage_text": "第 10/40 代",
       "stage_detail": "第 10/40 代 (40 代 × 2 子代 = 80)",
-      "progress_pct": 27,
+      "progress_pct": 28,
       "h0_train": 0.8113,
       "best_train": 0.8462,
       "test_avg3": null,
-      "rollouts": 1002,
+      "rollouts": 1009,
       "selected_or_incumbent": "Best: gen000_c1",
       "score_note": null
     },
@@ -1518,11 +1518,11 @@
       "status": "running",
       "stage_text": "第 10/40 代",
       "stage_detail": "第 10/40 代 (40 代 × 2 子代 = 80)",
-      "progress_pct": 27,
+      "progress_pct": 28,
       "h0_train": 0.8113,
       "best_train": 0.8462,
       "test_avg3": null,
-      "rollouts": 1002,
+      "rollouts": 1009,
       "selected_or_incumbent": "Best: gen000_c1",
       "score_note": null,
       "method_label": "DGM",
