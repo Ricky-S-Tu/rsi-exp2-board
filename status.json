@@ -1,5 +1,5 @@
 {
-  "updated_at_bj": "2026-12-28 11:54:15",
+  "updated_at_bj": "2026-12-28 12:09:15",
   "lost_hosts": [
     "memento-harbor-new"
   ],
@@ -62,7 +62,7 @@
       "load": 0,
       "cores": 16,
       "disk_free_g": 39,
-      "mem_free_g": 55,
+      "mem_free_g": 54,
       "usable30": 0,
       "relay_ok": true
     },
@@ -153,7 +153,7 @@
     "tb41_running_cells": 3,
     "apex4_done_cells": 4,
     "apex4_running_cells": 1,
-    "total_search_rollouts": 143739
+    "total_search_rollouts": 143900
   },
   "h0": {
     "tb21": {
@@ -203,7 +203,7 @@
     "h0_tasks_done": 61,
     "h0_rollouts": 183,
     "h0_mean": 0.459,
-    "checked_at_bj": "2026-12-28 11:53:56"
+    "checked_at_bj": "2026-12-28 12:08:56"
   },
   "methods_order": [
     "ahe",
@@ -298,7 +298,7 @@
       "h0_train": 0.8269,
       "best_train": 0.8654,
       "test_avg3": null,
-      "rollouts": 2517,
+      "rollouts": 2524,
       "selected_or_incumbent": "Best: c000018",
       "score_note": null
     },
@@ -337,11 +337,11 @@
       "status": "running",
       "stage_text": "第 7/20 轮",
       "stage_detail": "第 7/20 轮 (原版 T=20 轮 × m=2)",
-      "progress_pct": 35,
+      "progress_pct": 37,
       "h0_train": 0.8077,
       "best_train": 0.8302,
       "test_avg3": null,
-      "rollouts": 1500,
+      "rollouts": 1560,
       "selected_or_incumbent": "擂主: r5B",
       "score_note": null
     },
@@ -429,7 +429,7 @@
       "h0_train": 0.8113,
       "best_train": 0.8462,
       "test_avg3": null,
-      "rollouts": 888,
+      "rollouts": 891,
       "selected_or_incumbent": "Best: gen000_c1",
       "score_note": null
     },
@@ -1179,7 +1179,7 @@
       "h0_train": 0.8307,
       "best_train": 0.8492,
       "test_avg3": null,
-      "rollouts": 5180,
+      "rollouts": 5271,
       "selected_or_incumbent": "Best: 4e41d696",
       "score_note": null
     },
@@ -1373,7 +1373,7 @@
       "h0_train": 0.8269,
       "best_train": 0.8654,
       "test_avg3": null,
-      "rollouts": 2517,
+      "rollouts": 2524,
       "selected_or_incumbent": "Best: c000018",
       "score_note": null,
       "method_label": "PluginRSI",
@@ -1418,11 +1418,11 @@
       "status": "running",
       "stage_text": "第 7/20 轮",
       "stage_detail": "第 7/20 轮 (原版 T=20 轮 × m=2)",
-      "progress_pct": 35,
+      "progress_pct": 37,
       "h0_train": 0.8077,
       "best_train": 0.8302,
       "test_avg3": null,
-      "rollouts": 1500,
+      "rollouts": 1560,
       "selected_or_incumbent": "擂主: r5B",
       "score_note": null,
       "method_label": "RRSI",
@@ -1522,7 +1522,7 @@
       "h0_train": 0.8113,
       "best_train": 0.8462,
       "test_avg3": null,
-      "rollouts": 888,
+      "rollouts": 891,
       "selected_or_incumbent": "Best: gen000_c1",
       "score_note": null,
       "method_label": "DGM",
@@ -2410,7 +2410,7 @@
       "h0_train": 0.8307,
       "best_train": 0.8492,
       "test_avg3": null,
-      "rollouts": 5180,
+      "rollouts": 5271,
       "selected_or_incumbent": "Best: 4e41d696",
       "score_note": null,
       "method_label": "DarwinX",
