@@ -1,5 +1,5 @@
 {
-  "updated_at_bj": "2026-12-28 10:09:17",
+  "updated_at_bj": "2026-12-28 10:24:15",
   "lost_hosts": [
     "memento-harbor-new"
   ],
@@ -19,7 +19,7 @@
       ],
       "cells": [],
       "cpu_busy": 1,
-      "load": 0,
+      "load": 1,
       "cores": 16,
       "disk_free_g": 33,
       "mem_free_g": 53,
@@ -153,7 +153,7 @@
     "tb41_running_cells": 5,
     "apex4_done_cells": 4,
     "apex4_running_cells": 1,
-    "total_search_rollouts": 143205
+    "total_search_rollouts": 143221
   },
   "h0": {
     "tb21": {
@@ -203,7 +203,7 @@
     "h0_tasks_done": 61,
     "h0_rollouts": 183,
     "h0_mean": 0.459,
-    "checked_at_bj": "2026-12-28 10:08:57"
+    "checked_at_bj": "2026-12-28 10:23:57"
   },
   "methods_order": [
     "ahe",
@@ -341,7 +341,7 @@
       "h0_train": 0.8077,
       "best_train": 0.8302,
       "test_avg3": null,
-      "rollouts": 1495,
+      "rollouts": 1497,
       "selected_or_incumbent": "擂主: r5B",
       "score_note": null
     },
@@ -467,14 +467,14 @@
       "seed": 0,
       "status": "running",
       "stage_text": "阶段 2/6 (observation)",
-      "stage_detail": "阶段 2/6 (observation) (5×3 + 1 = 16 epochs) · 累计通过率 79.4%（全部变体混合的平均，不是某个版本的 Train 分数；本方法不做全量训练评测）",
+      "stage_detail": "阶段 2/6 (observation) (5×3 + 1 = 16 epochs) · 累计通过率 79.3%（全部变体混合的平均，不是某个版本的 Train 分数；本方法不做全量训练评测）",
       "progress_pct": 23,
       "h0_train": null,
       "best_train": null,
       "test_avg3": null,
-      "rollouts": 612,
+      "rollouts": 614,
       "selected_or_incumbent": "晋升: 1 个变体",
-      "score_note": "累计通过率 79.4%"
+      "score_note": "累计通过率 79.3%"
     },
     {
       "method": "modular_rsi",
@@ -1001,15 +1001,15 @@
       "benchmark": "tb41",
       "seed": 0,
       "status": "running",
-      "stage_text": "阶段 1/6 (agent_loop)",
-      "stage_detail": "阶段 1/6 (agent_loop) (5×3 + 1 = 16 epochs) · 累计通过率 52.5%（全部变体混合的平均，不是某个版本的 Train 分数；本方法不做全量训练评测）",
-      "progress_pct": 18,
+      "stage_text": "阶段 2/6 (observation)",
+      "stage_detail": "阶段 2/6 (observation) (5×3 + 1 = 16 epochs) · 累计通过率 52.0%（全部变体混合的平均，不是某个版本的 Train 分数；本方法不做全量训练评测）",
+      "progress_pct": 19,
       "h0_train": null,
       "best_train": null,
       "test_avg3": null,
-      "rollouts": 375,
+      "rollouts": 381,
       "selected_or_incumbent": "晋升: 2 个变体",
-      "score_note": "累计通过率 52.5%"
+      "score_note": "累计通过率 52.0%"
     },
     {
       "method": "modular_rsi",
@@ -1179,7 +1179,7 @@
       "h0_train": 0.8307,
       "best_train": 0.8492,
       "test_avg3": null,
-      "rollouts": 4884,
+      "rollouts": 4890,
       "selected_or_incumbent": "Best: 4e41d696",
       "score_note": null
     },
@@ -1422,7 +1422,7 @@
       "h0_train": 0.8077,
       "best_train": 0.8302,
       "test_avg3": null,
-      "rollouts": 1495,
+      "rollouts": 1497,
       "selected_or_incumbent": "擂主: r5B",
       "score_note": null,
       "method_label": "RRSI",
@@ -1566,14 +1566,14 @@
       "seed": 0,
       "status": "running",
       "stage_text": "阶段 2/6 (observation)",
-      "stage_detail": "阶段 2/6 (observation) (5×3 + 1 = 16 epochs) · 累计通过率 79.4%（全部变体混合的平均，不是某个版本的 Train 分数；本方法不做全量训练评测）",
+      "stage_detail": "阶段 2/6 (observation) (5×3 + 1 = 16 epochs) · 累计通过率 79.3%（全部变体混合的平均，不是某个版本的 Train 分数；本方法不做全量训练评测）",
       "progress_pct": 23,
       "h0_train": null,
       "best_train": null,
       "test_avg3": null,
-      "rollouts": 612,
+      "rollouts": 614,
       "selected_or_incumbent": "晋升: 1 个变体",
-      "score_note": "累计通过率 79.4%",
+      "score_note": "累计通过率 79.3%",
       "method_label": "ModularRSI",
       "seed_label": "seed_0"
     },
@@ -2196,15 +2196,15 @@
       "benchmark": "tb41",
       "seed": 0,
       "status": "running",
-      "stage_text": "阶段 1/6 (agent_loop)",
-      "stage_detail": "阶段 1/6 (agent_loop) (5×3 + 1 = 16 epochs) · 累计通过率 52.5%（全部变体混合的平均，不是某个版本的 Train 分数；本方法不做全量训练评测）",
-      "progress_pct": 18,
+      "stage_text": "阶段 2/6 (observation)",
+      "stage_detail": "阶段 2/6 (observation) (5×3 + 1 = 16 epochs) · 累计通过率 52.0%（全部变体混合的平均，不是某个版本的 Train 分数；本方法不做全量训练评测）",
+      "progress_pct": 19,
       "h0_train": null,
       "best_train": null,
       "test_avg3": null,
-      "rollouts": 375,
+      "rollouts": 381,
       "selected_or_incumbent": "晋升: 2 个变体",
-      "score_note": "累计通过率 52.5%",
+      "score_note": "累计通过率 52.0%",
       "method_label": "ModularRSI",
       "seed_label": "seed_0"
     },
@@ -2410,7 +2410,7 @@
       "h0_train": 0.8307,
       "best_train": 0.8492,
       "test_avg3": null,
-      "rollouts": 4884,
+      "rollouts": 4890,
       "selected_or_incumbent": "Best: 4e41d696",
       "score_note": null,
       "method_label": "DarwinX",
