@@ -1,5 +1,5 @@
 {
-  "updated_at_bj": "2026-12-28 12:39:16",
+  "updated_at_bj": "2026-12-28 12:54:15",
   "lost_hosts": [
     "memento-harbor-new"
   ],
@@ -18,7 +18,7 @@
         "磁盘余 33G，偏紧"
       ],
       "cells": [],
-      "cpu_busy": 2,
+      "cpu_busy": 3,
       "load": 0,
       "cores": 16,
       "disk_free_g": 33,
@@ -58,11 +58,11 @@
         "磁盘余 39G，偏紧"
       ],
       "cells": [],
-      "cpu_busy": 0,
-      "load": 1,
+      "cpu_busy": 7,
+      "load": 0,
       "cores": 16,
       "disk_free_g": 39,
-      "mem_free_g": 55,
+      "mem_free_g": 54,
       "usable30": 0,
       "relay_ok": true
     },
@@ -153,7 +153,7 @@
     "tb41_running_cells": 3,
     "apex4_done_cells": 4,
     "apex4_running_cells": 1,
-    "total_search_rollouts": 144177
+    "total_search_rollouts": 144282
   },
   "h0": {
     "tb21": {
@@ -203,7 +203,7 @@
     "h0_tasks_done": 61,
     "h0_rollouts": 183,
     "h0_mean": 0.459,
-    "checked_at_bj": "2026-12-28 12:38:57"
+    "checked_at_bj": "2026-12-28 12:53:56"
   },
   "methods_order": [
     "ahe",
@@ -298,7 +298,7 @@
       "h0_train": 0.8269,
       "best_train": 0.8654,
       "test_avg3": null,
-      "rollouts": 2574,
+      "rollouts": 2576,
       "selected_or_incumbent": "Best: c000018",
       "score_note": null
     },
@@ -964,7 +964,7 @@
       "h0_train": 0.525,
       "best_train": 0.575,
       "test_avg3": null,
-      "rollouts": 645,
+      "rollouts": 649,
       "selected_or_incumbent": "Best: gen004_c0",
       "score_note": null
     },
@@ -1175,11 +1175,11 @@
       "status": "running",
       "stage_text": "节点 4/15",
       "stage_detail": "节点 4/15 (15 节点 + avg@5 终审)",
-      "progress_pct": 38,
+      "progress_pct": 39,
       "h0_train": 0.8307,
       "best_train": 0.8492,
       "test_avg3": null,
-      "rollouts": 5446,
+      "rollouts": 5545,
       "selected_or_incumbent": "Best: 4e41d696",
       "score_note": null
     },
@@ -1373,7 +1373,7 @@
       "h0_train": 0.8269,
       "best_train": 0.8654,
       "test_avg3": null,
-      "rollouts": 2574,
+      "rollouts": 2576,
       "selected_or_incumbent": "Best: c000018",
       "score_note": null,
       "method_label": "PluginRSI",
@@ -2153,7 +2153,7 @@
       "h0_train": 0.525,
       "best_train": 0.575,
       "test_avg3": null,
-      "rollouts": 645,
+      "rollouts": 649,
       "selected_or_incumbent": "Best: gen004_c0",
       "score_note": null,
       "method_label": "DGM",
@@ -2406,11 +2406,11 @@
       "status": "running",
       "stage_text": "节点 4/15",
       "stage_detail": "节点 4/15 (15 节点 + avg@5 终审)",
-      "progress_pct": 38,
+      "progress_pct": 39,
       "h0_train": 0.8307,
       "best_train": 0.8492,
       "test_avg3": null,
-      "rollouts": 5446,
+      "rollouts": 5545,
       "selected_or_incumbent": "Best: 4e41d696",
       "score_note": null,
       "method_label": "DarwinX",
