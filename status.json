@@ -1,5 +1,5 @@
 {
-  "updated_at_bj": "2026-12-29 19:24:37",
+  "updated_at_bj": "2026-12-29 19:39:28",
   "lost_hosts": [
     "memento-harbor-new"
   ],
@@ -19,10 +19,10 @@
       ],
       "cells": [],
       "cpu_busy": 2,
-      "load": 1,
+      "load": 0,
       "cores": 16,
       "disk_free_g": 34,
-      "mem_free_g": 53,
+      "mem_free_g": 52,
       "usable30": 0,
       "relay_ok": true
     },
@@ -62,7 +62,7 @@
       "load": 0,
       "cores": 16,
       "disk_free_g": 39,
-      "mem_free_g": 53,
+      "mem_free_g": 52,
       "usable30": 0,
       "relay_ok": true
     },
@@ -153,7 +153,7 @@
     "tb41_running_cells": 1,
     "apex4_done_cells": 5,
     "apex4_running_cells": 2,
-    "total_search_rollouts": 166036
+    "total_search_rollouts": 166098
   },
   "h0": {
     "tb21": {
@@ -203,7 +203,7 @@
     "h0_tasks_done": 61,
     "h0_rollouts": 183,
     "h0_mean": 0.459,
-    "checked_at_bj": "2026-12-29 19:24:04"
+    "checked_at_bj": "2026-12-29 19:39:03"
   },
   "methods_order": [
     "ahe",
@@ -429,7 +429,7 @@
       "h0_train": 0.8113,
       "best_train": 0.8462,
       "test_avg3": null,
-      "rollouts": 1425,
+      "rollouts": 1436,
       "selected_or_incumbent": "Best: gen000_c1",
       "score_note": null
     },
@@ -963,7 +963,7 @@
       "h0_train": 0.525,
       "best_train": 0.575,
       "test_avg3": null,
-      "rollouts": 1033,
+      "rollouts": 1036,
       "selected_or_incumbent": "Best: gen004_c0",
       "score_note": null
     },
@@ -1137,7 +1137,7 @@
       "h0_train": 0.8488,
       "best_train": 0.8737,
       "test_avg3": null,
-      "rollouts": 9855,
+      "rollouts": 9903,
       "selected_or_incumbent": "擂主: r9A",
       "score_note": null
     },
@@ -1525,7 +1525,7 @@
       "h0_train": 0.8113,
       "best_train": 0.8462,
       "test_avg3": null,
-      "rollouts": 1425,
+      "rollouts": 1436,
       "selected_or_incumbent": "Best: gen000_c1",
       "score_note": null,
       "method_label": "DGM",
@@ -2155,7 +2155,7 @@
       "h0_train": 0.525,
       "best_train": 0.575,
       "test_avg3": null,
-      "rollouts": 1033,
+      "rollouts": 1036,
       "selected_or_incumbent": "Best: gen004_c0",
       "score_note": null,
       "method_label": "DGM",
@@ -2365,7 +2365,7 @@
       "h0_train": 0.8488,
       "best_train": 0.8737,
       "test_avg3": null,
-      "rollouts": 9855,
+      "rollouts": 9903,
       "selected_or_incumbent": "擂主: r9A",
       "score_note": null,
       "method_label": "RRSI",
