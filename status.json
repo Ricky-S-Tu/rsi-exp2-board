@@ -1,5 +1,5 @@
 {
-  "updated_at_bj": "2026-12-29 22:09:33",
+  "updated_at_bj": "2026-12-29 22:24:31",
   "lost_hosts": [
     "memento-harbor-new"
   ],
@@ -18,7 +18,7 @@
         "磁盘余 34G，偏紧"
       ],
       "cells": [],
-      "cpu_busy": 6,
+      "cpu_busy": 1,
       "load": 0,
       "cores": 16,
       "disk_free_g": 34,
@@ -59,10 +59,10 @@
       ],
       "cells": [],
       "cpu_busy": 0,
-      "load": 0,
+      "load": 1,
       "cores": 16,
       "disk_free_g": 39,
-      "mem_free_g": 52,
+      "mem_free_g": 53,
       "usable30": 0,
       "relay_ok": true
     },
@@ -153,7 +153,7 @@
     "tb41_running_cells": 1,
     "apex4_done_cells": 5,
     "apex4_running_cells": 2,
-    "total_search_rollouts": 166820
+    "total_search_rollouts": 166913
   },
   "h0": {
     "tb21": {
@@ -203,7 +203,7 @@
     "h0_tasks_done": 61,
     "h0_rollouts": 183,
     "h0_mean": 0.459,
-    "checked_at_bj": "2026-12-29 22:09:04"
+    "checked_at_bj": "2026-12-29 22:24:05"
   },
   "methods_order": [
     "ahe",
@@ -341,7 +341,7 @@
       "h0_train": 0.8077,
       "best_train": 0.8585,
       "test_avg3": null,
-      "rollouts": 2893,
+      "rollouts": 2894,
       "selected_or_incumbent": "擂主: r9B",
       "score_note": null
     },
@@ -425,11 +425,11 @@
       "status": "running",
       "stage_text": "第 14/40 代",
       "stage_detail": "第 14/40 代 (40 代 × 2 子代 = 80)",
-      "progress_pct": 40,
+      "progress_pct": 41,
       "h0_train": 0.8113,
       "best_train": 0.8462,
       "test_avg3": null,
-      "rollouts": 1473,
+      "rollouts": 1481,
       "selected_or_incumbent": "Best: gen000_c1",
       "score_note": null
     },
@@ -963,7 +963,7 @@
       "h0_train": 0.525,
       "best_train": 0.575,
       "test_avg3": null,
-      "rollouts": 1080,
+      "rollouts": 1082,
       "selected_or_incumbent": "Best: gen004_c0",
       "score_note": null
     },
@@ -1133,11 +1133,11 @@
       "status": "running",
       "stage_text": "第 17/20 轮",
       "stage_detail": "第 17/20 轮 (原版 T=20 轮 × m=2)",
-      "progress_pct": 85,
+      "progress_pct": 86,
       "h0_train": 0.8488,
       "best_train": 0.8737,
       "test_avg3": null,
-      "rollouts": 10304,
+      "rollouts": 10373,
       "selected_or_incumbent": "擂主: r9A",
       "score_note": null
     },
@@ -1223,7 +1223,7 @@
       "h0_train": 0.8477,
       "best_train": 0.8622,
       "test_avg3": null,
-      "rollouts": 4194,
+      "rollouts": 4207,
       "selected_or_incumbent": "Best: gen000_c1",
       "score_note": null
     },
@@ -1425,7 +1425,7 @@
       "h0_train": 0.8077,
       "best_train": 0.8585,
       "test_avg3": null,
-      "rollouts": 2893,
+      "rollouts": 2894,
       "selected_or_incumbent": "擂主: r9B",
       "score_note": null,
       "method_label": "RRSI",
@@ -1521,11 +1521,11 @@
       "status": "running",
       "stage_text": "第 14/40 代",
       "stage_detail": "第 14/40 代 (40 代 × 2 子代 = 80)",
-      "progress_pct": 40,
+      "progress_pct": 41,
       "h0_train": 0.8113,
       "best_train": 0.8462,
       "test_avg3": null,
-      "rollouts": 1473,
+      "rollouts": 1481,
       "selected_or_incumbent": "Best: gen000_c1",
       "score_note": null,
       "method_label": "DGM",
@@ -2155,7 +2155,7 @@
       "h0_train": 0.525,
       "best_train": 0.575,
       "test_avg3": null,
-      "rollouts": 1080,
+      "rollouts": 1082,
       "selected_or_incumbent": "Best: gen004_c0",
       "score_note": null,
       "method_label": "DGM",
@@ -2361,11 +2361,11 @@
       "status": "running",
       "stage_text": "第 17/20 轮",
       "stage_detail": "第 17/20 轮 (原版 T=20 轮 × m=2)",
-      "progress_pct": 85,
+      "progress_pct": 86,
       "h0_train": 0.8488,
       "best_train": 0.8737,
       "test_avg3": null,
-      "rollouts": 10304,
+      "rollouts": 10373,
       "selected_or_incumbent": "擂主: r9A",
       "score_note": null,
       "method_label": "RRSI",
@@ -2463,7 +2463,7 @@
       "h0_train": 0.8477,
       "best_train": 0.8622,
       "test_avg3": null,
-      "rollouts": 4194,
+      "rollouts": 4207,
       "selected_or_incumbent": "Best: gen000_c1",
       "score_note": null,
       "method_label": "DGM",
