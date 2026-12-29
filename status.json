@@ -1,5 +1,5 @@
 {
-  "updated_at_bj": "2026-12-29 20:39:33",
+  "updated_at_bj": "2026-12-29 20:54:32",
   "lost_hosts": [
     "memento-harbor-new"
   ],
@@ -153,7 +153,7 @@
     "tb41_running_cells": 1,
     "apex4_done_cells": 5,
     "apex4_running_cells": 2,
-    "total_search_rollouts": 166465
+    "total_search_rollouts": 166477
   },
   "h0": {
     "tb21": {
@@ -203,7 +203,7 @@
     "h0_tasks_done": 61,
     "h0_rollouts": 183,
     "h0_mean": 0.459,
-    "checked_at_bj": "2026-12-29 20:39:05"
+    "checked_at_bj": "2026-12-29 20:54:04"
   },
   "methods_order": [
     "ahe",
@@ -341,7 +341,7 @@
       "h0_train": 0.8077,
       "best_train": 0.8585,
       "test_avg3": null,
-      "rollouts": 2785,
+      "rollouts": 2787,
       "selected_or_incumbent": "擂主: r9B",
       "score_note": null
     },
@@ -963,7 +963,7 @@
       "h0_train": 0.525,
       "best_train": 0.575,
       "test_avg3": null,
-      "rollouts": 1047,
+      "rollouts": 1050,
       "selected_or_incumbent": "Best: gen004_c0",
       "score_note": null
     },
@@ -1131,13 +1131,13 @@
       "benchmark": "apex4",
       "seed": 0,
       "status": "running",
-      "stage_text": "第 16/20 轮",
-      "stage_detail": "第 16/20 轮 (原版 T=20 轮 × m=2)",
+      "stage_text": "第 17/20 轮",
+      "stage_detail": "第 17/20 轮 (原版 T=20 轮 × m=2)",
       "progress_pct": 84,
       "h0_train": 0.8488,
       "best_train": 0.8737,
       "test_avg3": null,
-      "rollouts": 10160,
+      "rollouts": 10162,
       "selected_or_incumbent": "擂主: r9A",
       "score_note": null
     },
@@ -1223,7 +1223,7 @@
       "h0_train": 0.8477,
       "best_train": 0.8622,
       "test_avg3": null,
-      "rollouts": 4125,
+      "rollouts": 4130,
       "selected_or_incumbent": "Best: gen000_c1",
       "score_note": null
     },
@@ -1425,7 +1425,7 @@
       "h0_train": 0.8077,
       "best_train": 0.8585,
       "test_avg3": null,
-      "rollouts": 2785,
+      "rollouts": 2787,
       "selected_or_incumbent": "擂主: r9B",
       "score_note": null,
       "method_label": "RRSI",
@@ -2155,7 +2155,7 @@
       "h0_train": 0.525,
       "best_train": 0.575,
       "test_avg3": null,
-      "rollouts": 1047,
+      "rollouts": 1050,
       "selected_or_incumbent": "Best: gen004_c0",
       "score_note": null,
       "method_label": "DGM",
@@ -2359,13 +2359,13 @@
       "benchmark": "apex4",
       "seed": 0,
       "status": "running",
-      "stage_text": "第 16/20 轮",
-      "stage_detail": "第 16/20 轮 (原版 T=20 轮 × m=2)",
+      "stage_text": "第 17/20 轮",
+      "stage_detail": "第 17/20 轮 (原版 T=20 轮 × m=2)",
       "progress_pct": 84,
       "h0_train": 0.8488,
       "best_train": 0.8737,
       "test_avg3": null,
-      "rollouts": 10160,
+      "rollouts": 10162,
       "selected_or_incumbent": "擂主: r9A",
       "score_note": null,
       "method_label": "RRSI",
@@ -2463,7 +2463,7 @@
       "h0_train": 0.8477,
       "best_train": 0.8622,
       "test_avg3": null,
-      "rollouts": 4125,
+      "rollouts": 4130,
       "selected_or_incumbent": "Best: gen000_c1",
       "score_note": null,
       "method_label": "DGM",
