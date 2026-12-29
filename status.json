@@ -1,5 +1,5 @@
 {
-  "updated_at_bj": "2026-12-30 06:15:05",
+  "updated_at_bj": "2026-12-30 06:29:58",
   "lost_hosts": [
     "memento-harbor-new"
   ],
@@ -18,11 +18,11 @@
         "磁盘余 33G，偏紧"
       ],
       "cells": [],
-      "cpu_busy": 8,
+      "cpu_busy": 1,
       "load": 1,
       "cores": 16,
       "disk_free_g": 33,
-      "mem_free_g": 52,
+      "mem_free_g": 53,
       "usable30": 0,
       "relay_ok": true
     },
@@ -58,7 +58,7 @@
         "磁盘余 39G，偏紧"
       ],
       "cells": [],
-      "cpu_busy": 2,
+      "cpu_busy": 0,
       "load": 0,
       "cores": 16,
       "disk_free_g": 39,
@@ -153,14 +153,14 @@
     "tb41_running_cells": 0,
     "apex4_done_cells": 5,
     "apex4_running_cells": 1,
-    "total_search_rollouts": 168718
+    "total_search_rollouts": 168804
   },
   "h0": {
     "tb21": {
       "test_avg3": 0.919192,
       "test_std": 0.017495,
       "rollouts": 297,
-      "banner_extra": " ± 1.75%（3 seeds = 297 rollouts 已完结：s0=89.90% / s1=92.93% / s2=92.93%；s0、s1 所在主机连不上，用的是最后一次取到的成绩）"
+      "banner_extra": " ± 1.75%（3 seeds = 297 rollouts 已完结：s0=89.90% / s1=92.93% / s2=92.93%；s0 所在主机连不上，用的是最后一次取到的成绩）"
     },
     "apex113": {
       "test_avg3": 0.695402,
@@ -203,7 +203,7 @@
     "h0_tasks_done": 61,
     "h0_rollouts": 183,
     "h0_mean": 0.459,
-    "checked_at_bj": "2026-12-30 06:14:34"
+    "checked_at_bj": "2026-12-30 06:29:33"
   },
   "methods_order": [
     "ahe",
@@ -1133,11 +1133,11 @@
       "status": "running",
       "stage_text": "第 19/20 轮",
       "stage_detail": "第 19/20 轮 (原版 T=20 轮 × m=2)",
-      "progress_pct": 96,
+      "progress_pct": 97,
       "h0_train": 0.8488,
       "best_train": 0.8737,
       "test_avg3": null,
-      "rollouts": 11607,
+      "rollouts": 11693,
       "selected_or_incumbent": "擂主: r9A",
       "score_note": null
     },
@@ -1305,7 +1305,7 @@
       "method_label": "H₀ (MiniAgent 基线)",
       "seed_label": "3-seed 均值",
       "status": "done",
-      "stage_detail": "3 seeds × 99 = 297 rollouts 已全部跑满（33 道计分题 × 3） · s0=89.90%, s1=92.93%, s2=92.93% (Mean=91.92% ± 1.75%)；s0、s1 所在主机连不上，用的是最后一次取到的成绩",
+      "stage_detail": "3 seeds × 99 = 297 rollouts 已全部跑满（33 道计分题 × 3） · s0=89.90%, s1=92.93%, s2=92.93% (Mean=91.92% ± 1.75%)；s0 所在主机连不上，用的是最后一次取到的成绩",
       "h0_train": null,
       "best_train": null,
       "test_avg3": 0.919192,
@@ -2361,11 +2361,11 @@
       "status": "running",
       "stage_text": "第 19/20 轮",
       "stage_detail": "第 19/20 轮 (原版 T=20 轮 × m=2)",
-      "progress_pct": 96,
+      "progress_pct": 97,
       "h0_train": 0.8488,
       "best_train": 0.8737,
       "test_avg3": null,
-      "rollouts": 11607,
+      "rollouts": 11693,
       "selected_or_incumbent": "擂主: r9A",
       "score_note": null,
       "method_label": "RRSI",
