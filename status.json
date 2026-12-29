@@ -1,5 +1,5 @@
 {
-  "updated_at_bj": "2026-12-30 01:29:59",
+  "updated_at_bj": "2026-12-30 01:44:58",
   "lost_hosts": [
     "memento-harbor-new"
   ],
@@ -18,8 +18,8 @@
         "磁盘余 34G，偏紧"
       ],
       "cells": [],
-      "cpu_busy": 1,
-      "load": 1,
+      "cpu_busy": 2,
+      "load": 0,
       "cores": 16,
       "disk_free_g": 34,
       "mem_free_g": 53,
@@ -58,8 +58,8 @@
         "磁盘余 39G，偏紧"
       ],
       "cells": [],
-      "cpu_busy": 0,
-      "load": 0,
+      "cpu_busy": 2,
+      "load": 1,
       "cores": 16,
       "disk_free_g": 39,
       "mem_free_g": 52,
@@ -153,7 +153,7 @@
     "tb41_running_cells": 1,
     "apex4_done_cells": 5,
     "apex4_running_cells": 2,
-    "total_search_rollouts": 167621
+    "total_search_rollouts": 167647
   },
   "h0": {
     "tb21": {
@@ -203,7 +203,7 @@
     "h0_tasks_done": 61,
     "h0_rollouts": 183,
     "h0_mean": 0.459,
-    "checked_at_bj": "2026-12-30 01:29:33"
+    "checked_at_bj": "2026-12-30 01:44:33"
   },
   "methods_order": [
     "ahe",
@@ -425,11 +425,11 @@
       "status": "running",
       "stage_text": "第 15/40 代",
       "stage_detail": "第 15/40 代 (40 代 × 2 子代 = 80)",
-      "progress_pct": 42,
+      "progress_pct": 43,
       "h0_train": 0.8113,
       "best_train": 0.8462,
       "test_avg3": null,
-      "rollouts": 1534,
+      "rollouts": 1558,
       "selected_or_incumbent": "Best: gen000_c1",
       "score_note": null
     },
@@ -1223,7 +1223,7 @@
       "h0_train": 0.8477,
       "best_train": 0.8622,
       "test_avg3": null,
-      "rollouts": 4305,
+      "rollouts": 4307,
       "selected_or_incumbent": "Best: gen000_c1",
       "score_note": null
     },
@@ -1521,11 +1521,11 @@
       "status": "running",
       "stage_text": "第 15/40 代",
       "stage_detail": "第 15/40 代 (40 代 × 2 子代 = 80)",
-      "progress_pct": 42,
+      "progress_pct": 43,
       "h0_train": 0.8113,
       "best_train": 0.8462,
       "test_avg3": null,
-      "rollouts": 1534,
+      "rollouts": 1558,
       "selected_or_incumbent": "Best: gen000_c1",
       "score_note": null,
       "method_label": "DGM",
@@ -2463,7 +2463,7 @@
       "h0_train": 0.8477,
       "best_train": 0.8622,
       "test_avg3": null,
-      "rollouts": 4305,
+      "rollouts": 4307,
       "selected_or_incumbent": "Best: gen000_c1",
       "score_note": null,
       "method_label": "DGM",
