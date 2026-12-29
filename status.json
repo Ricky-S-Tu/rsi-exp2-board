@@ -1,5 +1,5 @@
 {
-  "updated_at_bj": "2026-12-29 18:54:38",
+  "updated_at_bj": "2026-12-29 19:09:38",
   "lost_hosts": [
     "memento-harbor-new"
   ],
@@ -18,7 +18,7 @@
         "磁盘余 34G，偏紧"
       ],
       "cells": [],
-      "cpu_busy": 1,
+      "cpu_busy": 3,
       "load": 1,
       "cores": 16,
       "disk_free_g": 34,
@@ -58,11 +58,11 @@
         "磁盘余 39G，偏紧"
       ],
       "cells": [],
-      "cpu_busy": 0,
+      "cpu_busy": 1,
       "load": 0,
       "cores": 16,
       "disk_free_g": 39,
-      "mem_free_g": 52,
+      "mem_free_g": 53,
       "usable30": 0,
       "relay_ok": true
     },
@@ -153,7 +153,7 @@
     "tb41_running_cells": 1,
     "apex4_done_cells": 5,
     "apex4_running_cells": 2,
-    "total_search_rollouts": 166013
+    "total_search_rollouts": 166023
   },
   "h0": {
     "tb21": {
@@ -203,7 +203,7 @@
     "h0_tasks_done": 61,
     "h0_rollouts": 183,
     "h0_mean": 0.459,
-    "checked_at_bj": "2026-12-29 18:54:05"
+    "checked_at_bj": "2026-12-29 19:09:06"
   },
   "methods_order": [
     "ahe",
@@ -341,7 +341,7 @@
       "h0_train": 0.8077,
       "best_train": 0.8585,
       "test_avg3": null,
-      "rollouts": 2781,
+      "rollouts": 2782,
       "selected_or_incumbent": "擂主: r9B",
       "score_note": null
     },
@@ -423,13 +423,13 @@
       "benchmark": "tb21",
       "seed": 0,
       "status": "running",
-      "stage_text": "第 13/40 代",
-      "stage_detail": "第 13/40 代 (40 代 × 2 子代 = 80)",
+      "stage_text": "第 14/40 代",
+      "stage_detail": "第 14/40 代 (40 代 × 2 子代 = 80)",
       "progress_pct": 39,
       "h0_train": 0.8113,
       "best_train": 0.8462,
       "test_avg3": null,
-      "rollouts": 1419,
+      "rollouts": 1420,
       "selected_or_incumbent": "Best: gen000_c1",
       "score_note": null
     },
@@ -1137,7 +1137,7 @@
       "h0_train": 0.8488,
       "best_train": 0.8737,
       "test_avg3": null,
-      "rollouts": 9845,
+      "rollouts": 9853,
       "selected_or_incumbent": "擂主: r9A",
       "score_note": null
     },
@@ -1425,7 +1425,7 @@
       "h0_train": 0.8077,
       "best_train": 0.8585,
       "test_avg3": null,
-      "rollouts": 2781,
+      "rollouts": 2782,
       "selected_or_incumbent": "擂主: r9B",
       "score_note": null,
       "method_label": "RRSI",
@@ -1519,13 +1519,13 @@
       "benchmark": "tb21",
       "seed": 0,
       "status": "running",
-      "stage_text": "第 13/40 代",
-      "stage_detail": "第 13/40 代 (40 代 × 2 子代 = 80)",
+      "stage_text": "第 14/40 代",
+      "stage_detail": "第 14/40 代 (40 代 × 2 子代 = 80)",
       "progress_pct": 39,
       "h0_train": 0.8113,
       "best_train": 0.8462,
       "test_avg3": null,
-      "rollouts": 1419,
+      "rollouts": 1420,
       "selected_or_incumbent": "Best: gen000_c1",
       "score_note": null,
       "method_label": "DGM",
@@ -2365,7 +2365,7 @@
       "h0_train": 0.8488,
       "best_train": 0.8737,
       "test_avg3": null,
-      "rollouts": 9845,
+      "rollouts": 9853,
       "selected_or_incumbent": "擂主: r9A",
       "score_note": null,
       "method_label": "RRSI",
