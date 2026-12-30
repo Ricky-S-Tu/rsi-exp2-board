@@ -1,5 +1,5 @@
 {
-  "updated_at_bj": "2026-12-30 10:30:01",
+  "updated_at_bj": "2026-12-30 10:45:01",
   "lost_hosts": [
     "memento-harbor-new"
   ],
@@ -22,7 +22,7 @@
       "load": 0,
       "cores": 16,
       "disk_free_g": 33,
-      "mem_free_g": 53,
+      "mem_free_g": 52,
       "usable30": 0,
       "relay_ok": true
     },
@@ -203,7 +203,7 @@
     "h0_tasks_done": 61,
     "h0_rollouts": 183,
     "h0_mean": 0.459,
-    "checked_at_bj": "2026-12-30 10:29:34"
+    "checked_at_bj": "2026-12-30 10:44:34"
   },
   "methods_order": [
     "ahe",
@@ -1131,8 +1131,8 @@
       "benchmark": "apex4",
       "seed": 0,
       "status": "running",
-      "stage_text": "终考中 (156/261)",
-      "stage_detail": "搜索已完成 · Test avg@3 评测中 (156/261)",
+      "stage_text": "终考中 (228/261)",
+      "stage_detail": "搜索已完成 · Test avg@3 评测中 (228/261)",
       "progress_pct": 99,
       "h0_train": 0.8488,
       "best_train": 0.8737,
@@ -2359,8 +2359,8 @@
       "benchmark": "apex4",
       "seed": 0,
       "status": "running",
-      "stage_text": "终考中 (156/261)",
-      "stage_detail": "搜索已完成 · Test avg@3 评测中 (156/261)",
+      "stage_text": "终考中 (228/261)",
+      "stage_detail": "搜索已完成 · Test avg@3 评测中 (228/261)",
       "progress_pct": 99,
       "h0_train": 0.8488,
       "best_train": 0.8737,
