@@ -1,5 +1,5 @@
 {
-  "updated_at_bj": "2026-12-30 10:45:01",
+  "updated_at_bj": "2026-12-30 11:00:05",
   "lost_hosts": [
     "memento-harbor-new"
   ],
@@ -22,7 +22,7 @@
       "load": 0,
       "cores": 16,
       "disk_free_g": 33,
-      "mem_free_g": 52,
+      "mem_free_g": 53,
       "usable30": 0,
       "relay_ok": true
     },
@@ -143,7 +143,7 @@
     "done_cells": 26,
     "f34_done_cells": 26,
     "f34_total_cells": 38,
-    "total_done_cells": 31,
+    "total_done_cells": 32,
     "total_cells": 76,
     "tb21_done_cells": 7,
     "tb21_running_cells": 1,
@@ -151,8 +151,8 @@
     "apex_running_cells": 0,
     "tb41_done_cells": 0,
     "tb41_running_cells": 0,
-    "apex4_done_cells": 5,
-    "apex4_running_cells": 1,
+    "apex4_done_cells": 6,
+    "apex4_running_cells": 0,
     "total_search_rollouts": 169643
   },
   "h0": {
@@ -203,7 +203,7 @@
     "h0_tasks_done": 61,
     "h0_rollouts": 183,
     "h0_mean": 0.459,
-    "checked_at_bj": "2026-12-30 10:44:34"
+    "checked_at_bj": "2026-12-30 10:59:36"
   },
   "methods_order": [
     "ahe",
@@ -1130,13 +1130,13 @@
       "method": "rrsi",
       "benchmark": "apex4",
       "seed": 0,
-      "status": "running",
-      "stage_text": "终考中 (228/261)",
-      "stage_detail": "搜索已完成 · Test avg@3 评测中 (228/261)",
-      "progress_pct": 99,
+      "status": "done",
+      "stage_text": "已完成终考",
+      "stage_detail": "搜索 + Test avg@3 已全部完成",
+      "progress_pct": 100,
       "h0_train": 0.8488,
       "best_train": 0.8737,
-      "test_avg3": null,
+      "test_avg3": 0.8018,
       "rollouts": 12318,
       "selected_or_incumbent": "擂主: r9A",
       "score_note": null
@@ -2358,13 +2358,13 @@
       "method": "rrsi",
       "benchmark": "apex4",
       "seed": 0,
-      "status": "running",
-      "stage_text": "终考中 (228/261)",
-      "stage_detail": "搜索已完成 · Test avg@3 评测中 (228/261)",
-      "progress_pct": 99,
+      "status": "done",
+      "stage_text": "已完成终考",
+      "stage_detail": "搜索 + Test avg@3 已全部完成",
+      "progress_pct": 100,
       "h0_train": 0.8488,
       "best_train": 0.8737,
-      "test_avg3": null,
+      "test_avg3": 0.8018,
       "rollouts": 12318,
       "selected_or_incumbent": "擂主: r9A",
       "score_note": null,
