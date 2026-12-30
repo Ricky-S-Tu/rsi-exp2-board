@@ -1,5 +1,5 @@
 {
-  "updated_at_bj": "2026-12-30 14:30:12",
+  "updated_at_bj": "2026-12-30 14:45:06",
   "lost_hosts": [
     "memento-harbor-new"
   ],
@@ -18,8 +18,8 @@
         "磁盘余 33G，偏紧"
       ],
       "cells": [],
-      "cpu_busy": 2,
-      "load": 0,
+      "cpu_busy": 1,
+      "load": 1,
       "cores": 16,
       "disk_free_g": 33,
       "mem_free_g": 53,
@@ -58,7 +58,7 @@
         "磁盘余 39G，偏紧"
       ],
       "cells": [],
-      "cpu_busy": 1,
+      "cpu_busy": 0,
       "load": 0,
       "cores": 16,
       "disk_free_g": 39,
@@ -153,7 +153,7 @@
     "tb41_running_cells": 0,
     "apex4_done_cells": 6,
     "apex4_running_cells": 0,
-    "total_search_rollouts": 169751
+    "total_search_rollouts": 169799
   },
   "h0": {
     "tb21": {
@@ -203,7 +203,7 @@
     "h0_tasks_done": 61,
     "h0_rollouts": 183,
     "h0_mean": 0.459,
-    "checked_at_bj": "2026-12-30 14:29:37"
+    "checked_at_bj": "2026-12-30 14:44:37"
   },
   "methods_order": [
     "ahe",
@@ -337,11 +337,11 @@
       "status": "running",
       "stage_text": "第 16/20 轮",
       "stage_detail": "第 16/20 轮 (原版 T=20 轮 × m=2)",
-      "progress_pct": 84,
+      "progress_pct": 85,
       "h0_train": 0.8077,
       "best_train": 0.8585,
       "test_avg3": null,
-      "rollouts": 3536,
+      "rollouts": 3584,
       "selected_or_incumbent": "擂主: r9B",
       "score_note": null
     },
@@ -1421,11 +1421,11 @@
       "status": "running",
       "stage_text": "第 16/20 轮",
       "stage_detail": "第 16/20 轮 (原版 T=20 轮 × m=2)",
-      "progress_pct": 84,
+      "progress_pct": 85,
       "h0_train": 0.8077,
       "best_train": 0.8585,
       "test_avg3": null,
-      "rollouts": 3536,
+      "rollouts": 3584,
       "selected_or_incumbent": "擂主: r9B",
       "score_note": null,
       "method_label": "RRSI",
