@@ -1,5 +1,5 @@
 {
-  "updated_at_bj": "2026-12-30 18:59:59",
+  "updated_at_bj": "2026-12-30 19:14:56",
   "lost_hosts": [
     "memento-harbor-new"
   ],
@@ -59,10 +59,10 @@
       ],
       "cells": [],
       "cpu_busy": 0,
-      "load": 0,
+      "load": 1,
       "cores": 16,
       "disk_free_g": 39,
-      "mem_free_g": 52,
+      "mem_free_g": 53,
       "usable30": 0,
       "relay_ok": true
     },
@@ -203,7 +203,7 @@
     "h0_tasks_done": 61,
     "h0_rollouts": 183,
     "h0_mean": 0.459,
-    "checked_at_bj": "2026-12-30 18:59:33"
+    "checked_at_bj": "2026-12-30 19:14:31"
   },
   "methods_order": [
     "ahe",
