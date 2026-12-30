@@ -1,5 +1,5 @@
 {
-  "updated_at_bj": "2026-12-31 04:11:16",
+  "updated_at_bj": "2026-12-31 04:26:16",
   "lost_hosts": [
     "memento-harbor-new"
   ],
@@ -18,7 +18,7 @@
         "磁盘余 33G，偏紧"
       ],
       "cells": [],
-      "cpu_busy": 1,
+      "cpu_busy": 3,
       "load": 0,
       "cores": 16,
       "disk_free_g": 33,
@@ -203,7 +203,7 @@
     "h0_tasks_done": 61,
     "h0_rollouts": 183,
     "h0_mean": 0.459,
-    "checked_at_bj": "2026-12-31 04:10:51"
+    "checked_at_bj": "2026-12-31 04:25:51"
   },
   "methods_order": [
     "ahe",
