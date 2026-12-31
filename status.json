@@ -1,5 +1,5 @@
 {
-  "updated_at_bj": "2026-12-31 16:26:25",
+  "updated_at_bj": "2026-12-31 16:41:25",
   "lost_hosts": [
     "memento-harbor-new"
   ],
@@ -18,11 +18,11 @@
         "磁盘余 33G，偏紧"
       ],
       "cells": [],
-      "cpu_busy": 1,
+      "cpu_busy": 2,
       "load": 0,
       "cores": 16,
       "disk_free_g": 33,
-      "mem_free_g": 53,
+      "mem_free_g": 52,
       "usable30": 0,
       "relay_ok": true
     },
@@ -62,7 +62,7 @@
       "load": 1,
       "cores": 16,
       "disk_free_g": 39,
-      "mem_free_g": 53,
+      "mem_free_g": 52,
       "usable30": 0,
       "relay_ok": true
     },
@@ -203,7 +203,7 @@
     "h0_tasks_done": 61,
     "h0_rollouts": 183,
     "h0_mean": 0.459,
-    "checked_at_bj": "2026-12-31 16:25:55"
+    "checked_at_bj": "2026-12-31 16:40:55"
   },
   "methods_order": [
     "ahe",
@@ -335,8 +335,8 @@
       "benchmark": "tb21",
       "seed": 0,
       "status": "running",
-      "stage_text": "终考中 (96/99)",
-      "stage_detail": "搜索已完成 · Test avg@3 评测中 (96/99)",
+      "stage_text": "终考中 (97/99)",
+      "stage_detail": "搜索已完成 · Test avg@3 评测中 (97/99)",
       "progress_pct": 99,
       "h0_train": 0.8077,
       "best_train": 0.8585,
@@ -1419,8 +1419,8 @@
       "benchmark": "tb21",
       "seed": 0,
       "status": "running",
-      "stage_text": "终考中 (96/99)",
-      "stage_detail": "搜索已完成 · Test avg@3 评测中 (96/99)",
+      "stage_text": "终考中 (97/99)",
+      "stage_detail": "搜索已完成 · Test avg@3 评测中 (97/99)",
       "progress_pct": 99,
       "h0_train": 0.8077,
       "best_train": 0.8585,
