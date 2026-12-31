@@ -1,5 +1,5 @@
 {
-  "updated_at_bj": "2027-01-01 01:56:42",
+  "updated_at_bj": "2027-01-01 02:11:43",
   "lost_hosts": [
     "memento-harbor-new"
   ],
@@ -18,8 +18,8 @@
         "工作区有 4 个已跟踪文件改动"
       ],
       "cells": [],
-      "cpu_busy": 0,
-      "load": 0,
+      "cpu_busy": 2,
+      "load": 1,
       "cores": 16,
       "disk_free_g": 26,
       "mem_free_g": 46,
@@ -59,7 +59,7 @@
       ],
       "cells": [],
       "cpu_busy": 0,
-      "load": 2,
+      "load": 0,
       "cores": 16,
       "disk_free_g": 39,
       "mem_free_g": 52,
@@ -203,7 +203,7 @@
     "h0_tasks_done": 61,
     "h0_rollouts": 183,
     "h0_mean": 0.459,
-    "checked_at_bj": "2027-01-01 01:56:02"
+    "checked_at_bj": "2027-01-01 02:11:02"
   },
   "methods_order": [
     "ahe",
