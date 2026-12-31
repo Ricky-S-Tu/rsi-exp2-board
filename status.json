@@ -1,5 +1,5 @@
 {
-  "updated_at_bj": "2026-12-31 09:11:26",
+  "updated_at_bj": "2026-12-31 09:26:22",
   "lost_hosts": [
     "memento-harbor-new"
   ],
@@ -18,8 +18,8 @@
         "磁盘余 33G，偏紧"
       ],
       "cells": [],
-      "cpu_busy": 2,
-      "load": 0,
+      "cpu_busy": 0,
+      "load": 1,
       "cores": 16,
       "disk_free_g": 33,
       "mem_free_g": 53,
@@ -62,7 +62,7 @@
       "load": 0,
       "cores": 16,
       "disk_free_g": 39,
-      "mem_free_g": 52,
+      "mem_free_g": 53,
       "usable30": 0,
       "relay_ok": true
     },
@@ -153,7 +153,7 @@
     "tb41_running_cells": 0,
     "apex4_done_cells": 6,
     "apex4_running_cells": 0,
-    "total_search_rollouts": 170602
+    "total_search_rollouts": 170610
   },
   "h0": {
     "tb21": {
@@ -203,7 +203,7 @@
     "h0_tasks_done": 61,
     "h0_rollouts": 183,
     "h0_mean": 0.459,
-    "checked_at_bj": "2026-12-31 09:10:54"
+    "checked_at_bj": "2026-12-31 09:25:54"
   },
   "methods_order": [
     "ahe",
@@ -341,7 +341,7 @@
       "h0_train": 0.8077,
       "best_train": 0.8585,
       "test_avg3": null,
-      "rollouts": 4387,
+      "rollouts": 4395,
       "selected_or_incumbent": "擂主: r9B",
       "score_note": null
     },
@@ -1425,7 +1425,7 @@
       "h0_train": 0.8077,
       "best_train": 0.8585,
       "test_avg3": null,
-      "rollouts": 4387,
+      "rollouts": 4395,
       "selected_or_incumbent": "擂主: r9B",
       "score_note": null,
       "method_label": "RRSI",
