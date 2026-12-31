@@ -1,5 +1,5 @@
 {
-  "updated_at_bj": "2026-12-31 22:11:20",
+  "updated_at_bj": "2026-12-31 22:26:28",
   "lost_hosts": [
     "memento-harbor-new"
   ],
@@ -9,19 +9,19 @@
       "where": "阿里云 · 16 核",
       "state": "problem",
       "state_text": "需处理",
-      "note": "TB4.1 H₀ 未检测到运行进程（33/39）；磁盘只剩 28G",
+      "note": "TB4.1 H₀ 未检测到运行进程（33/39）；磁盘只剩 26G",
       "problems": [
         "TB4.1 H₀ 未检测到运行进程（33/39）",
-        "磁盘只剩 28G"
+        "磁盘只剩 26G"
       ],
       "info": [
         "工作区有 4 个已跟踪文件改动"
       ],
       "cells": [],
-      "cpu_busy": 3,
+      "cpu_busy": 10,
       "load": 1,
       "cores": 16,
-      "disk_free_g": 28,
+      "disk_free_g": 26,
       "mem_free_g": 46,
       "usable30": 0,
       "relay_ok": true
@@ -203,7 +203,7 @@
     "h0_tasks_done": 61,
     "h0_rollouts": 183,
     "h0_mean": 0.459,
-    "checked_at_bj": "2026-12-31 22:10:54"
+    "checked_at_bj": "2026-12-31 22:25:57"
   },
   "methods_order": [
     "ahe",
