@@ -1,5 +1,5 @@
 {
-  "updated_at_bj": "2027-01-01 02:56:43",
+  "updated_at_bj": "2027-01-01 03:11:55",
   "lost_hosts": [
     "memento-harbor-new"
   ],
@@ -59,7 +59,7 @@
       ],
       "cells": [],
       "cpu_busy": 0,
-      "load": 1,
+      "load": 0,
       "cores": 16,
       "disk_free_g": 39,
       "mem_free_g": 53,
@@ -203,7 +203,7 @@
     "h0_tasks_done": 61,
     "h0_rollouts": 183,
     "h0_mean": 0.459,
-    "checked_at_bj": "2027-01-01 02:56:02"
+    "checked_at_bj": "2027-01-01 03:11:04"
   },
   "methods_order": [
     "ahe",
