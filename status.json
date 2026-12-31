@@ -1,5 +1,5 @@
 {
-  "updated_at_bj": "2026-12-31 19:41:29",
+  "updated_at_bj": "2026-12-31 19:56:55",
   "lost_hosts": [
     "memento-harbor-new"
   ],
@@ -19,10 +19,10 @@
       ],
       "cells": [],
       "cpu_busy": 1,
-      "load": 1,
+      "load": 0,
       "cores": 16,
       "disk_free_g": 33,
-      "mem_free_g": 53,
+      "mem_free_g": 54,
       "usable30": 0,
       "relay_ok": true
     },
@@ -59,10 +59,10 @@
       ],
       "cells": [],
       "cpu_busy": 0,
-      "load": 0,
+      "load": 1,
       "cores": 16,
       "disk_free_g": 39,
-      "mem_free_g": 53,
+      "mem_free_g": 52,
       "usable30": 0,
       "relay_ok": true
     },
@@ -203,7 +203,7 @@
     "h0_tasks_done": 61,
     "h0_rollouts": 183,
     "h0_mean": 0.459,
-    "checked_at_bj": "2026-12-31 19:41:02"
+    "checked_at_bj": "2026-12-31 19:56:14"
   },
   "methods_order": [
     "ahe",
@@ -882,15 +882,16 @@
       "benchmark": "tb41",
       "seed": 1,
       "status": "queued",
-      "stage_text": "搜索已完成 · 待统一终考",
-      "stage_detail": "100% 搜索已完成并归档 · 待统一终考（23 CPU + 3 GPU 题）",
-      "progress_pct": 99,
+      "stage_text": "待补 3 道 GPU 题",
+      "stage_detail": "已完成 23/26 题终考（均分 28.99%），还差 1 道 4090 和 2 道 H100 题待跑",
+      "progress_pct": 88,
       "h0_train": 0.45,
       "best_train": 0.5375,
-      "test_avg3": null,
+      "test_avg3": 0.2899,
       "rollouts": 3085,
       "selected_or_incumbent": "擂主: r12A",
-      "score_note": null
+      "score_note": null,
+      "test_sub": "23/26 题"
     },
     {
       "method": "rrsi",
@@ -2064,15 +2065,16 @@
       "benchmark": "tb41",
       "seed": 1,
       "status": "queued",
-      "stage_text": "搜索已完成 · 待统一终考",
-      "stage_detail": "100% 搜索已完成并归档 · 待统一终考（23 CPU + 3 GPU 题）",
-      "progress_pct": 99,
+      "stage_text": "待补 3 道 GPU 题",
+      "stage_detail": "已完成 23/26 题终考（均分 28.99%），还差 1 道 4090 和 2 道 H100 题待跑",
+      "progress_pct": 88,
       "h0_train": 0.45,
       "best_train": 0.5375,
-      "test_avg3": null,
+      "test_avg3": 0.2899,
       "rollouts": 3085,
       "selected_or_incumbent": "擂主: r12A",
       "score_note": null,
+      "test_sub": "23/26 题",
       "method_label": "RRSI",
       "seed_label": "seed_1"
     },
