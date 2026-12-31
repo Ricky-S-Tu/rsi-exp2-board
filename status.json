@@ -1,6 +1,7 @@
 {
-  "updated_at_bj": "2026-12-31 12:56:59",
+  "updated_at_bj": "2026-12-31 13:11:57",
   "lost_hosts": [
+    "memento-harbor",
     "memento-harbor-new"
   ],
   "servers": [
@@ -18,8 +19,8 @@
         "磁盘余 33G，偏紧"
       ],
       "cells": [],
-      "cpu_busy": 1,
-      "load": 1,
+      "cpu_busy": 3,
+      "load": 0,
       "cores": 16,
       "disk_free_g": 33,
       "mem_free_g": 53,
@@ -58,8 +59,8 @@
         "磁盘余 39G，偏紧"
       ],
       "cells": [],
-      "cpu_busy": 0,
-      "load": 0,
+      "cpu_busy": 27,
+      "load": 1,
       "cores": 16,
       "disk_free_g": 39,
       "mem_free_g": 52,
@@ -153,7 +154,7 @@
     "tb41_running_cells": 0,
     "apex4_done_cells": 6,
     "apex4_running_cells": 0,
-    "total_search_rollouts": 170716
+    "total_search_rollouts": 170717
   },
   "h0": {
     "tb21": {
@@ -203,7 +204,7 @@
     "h0_tasks_done": 61,
     "h0_rollouts": 183,
     "h0_mean": 0.459,
-    "checked_at_bj": "2026-12-31 12:56:00"
+    "checked_at_bj": "2026-12-31 13:11:28"
   },
   "methods_order": [
     "ahe",
@@ -245,15 +246,17 @@
       "benchmark": "tb21",
       "seed": 0,
       "status": "done",
-      "stage_text": "已完成终考",
-      "stage_detail": "搜索 + Test avg@3 已全部完成",
+      "stage_text": "已完成终考 · 主机失联",
+      "stage_detail": "搜索 + Test avg@3 已全部完成（⚠ 主机 memento-harbor 暂时连不上，以下是 12-31 12:56 最后一次取到的数据；成绩已定，不受影响）",
       "progress_pct": 100,
       "h0_train": 0.8491,
       "best_train": 0.9048,
       "test_avg3": 0.9394,
       "rollouts": 1037,
       "selected_or_incumbent": "Best: iteration_010",
-      "score_note": null
+      "score_note": null,
+      "host_lost": true,
+      "last_seen_bj": "2026-12-31 12:56:00"
     },
     {
       "method": "ahe",
@@ -341,7 +344,7 @@
       "h0_train": 0.8077,
       "best_train": 0.8585,
       "test_avg3": null,
-      "rollouts": 4501,
+      "rollouts": 4502,
       "selected_or_incumbent": "擂主: r9B",
       "score_note": null
     },
@@ -378,30 +381,34 @@
       "benchmark": "tb21",
       "seed": 0,
       "status": "done",
-      "stage_text": "已完成终考",
-      "stage_detail": "搜索 + Test avg@3 已全部完成",
+      "stage_text": "已完成终考 · 主机失联",
+      "stage_detail": "搜索 + Test avg@3 已全部完成（⚠ 主机 memento-harbor 暂时连不上，以下是 12-31 12:56 最后一次取到的数据；成绩已定，不受影响）",
       "progress_pct": 100,
       "h0_train": 0.8885,
       "best_train": 0.8885,
       "test_avg3": 0.9394,
       "rollouts": 5343,
       "selected_or_incumbent": "Best: 6785851f",
-      "score_note": null
+      "score_note": null,
+      "host_lost": true,
+      "last_seen_bj": "2026-12-31 12:56:00"
     },
     {
       "method": "darwinx",
       "benchmark": "tb21",
       "seed": 1,
       "status": "done",
-      "stage_text": "已完成终考",
-      "stage_detail": "搜索 + Test avg@3 已全部完成",
+      "stage_text": "已完成终考 · 主机失联",
+      "stage_detail": "搜索 + Test avg@3 已全部完成（⚠ 主机 memento-harbor 暂时连不上，以下是 12-31 12:56 最后一次取到的数据；成绩已定，不受影响）",
       "progress_pct": 100,
       "h0_train": 0.8615,
       "best_train": 0.8642,
       "test_avg3": 0.9091,
       "rollouts": 4783,
       "selected_or_incumbent": "Best: 6821e737",
-      "score_note": null
+      "score_note": null,
+      "host_lost": true,
+      "last_seen_bj": "2026-12-31 12:56:00"
     },
     {
       "method": "darwinx",
@@ -1086,30 +1093,34 @@
       "benchmark": "apex4",
       "seed": 0,
       "status": "done",
-      "stage_text": "已完成终考",
-      "stage_detail": "搜索 + Test avg@3 已全部完成",
+      "stage_text": "已完成终考 · 主机失联",
+      "stage_detail": "搜索 + Test avg@3 已全部完成（⚠ 主机 memento-harbor 暂时连不上，以下是 12-31 12:56 最后一次取到的数据；成绩已定，不受影响）",
       "progress_pct": 100,
       "h0_train": 0.7729,
       "best_train": 0.8864,
       "test_avg3": 0.796,
       "rollouts": 4327,
       "selected_or_incumbent": "Best: c000099",
-      "score_note": null
+      "score_note": null,
+      "host_lost": true,
+      "last_seen_bj": "2026-12-31 12:56:00"
     },
     {
       "method": "pluginrsi",
       "benchmark": "apex4",
       "seed": 1,
       "status": "done",
-      "stage_text": "已完成终考",
-      "stage_detail": "搜索 + Test avg@3 已全部完成",
+      "stage_text": "已完成终考 · 主机失联",
+      "stage_detail": "搜索 + Test avg@3 已全部完成（⚠ 主机 memento-harbor 暂时连不上，以下是 12-31 12:56 最后一次取到的数据；成绩已定，不受影响）",
       "progress_pct": 100,
       "h0_train": 0.7827,
       "best_train": 0.859,
       "test_avg3": 0.7533,
       "rollouts": 4192,
       "selected_or_incumbent": "Best: c000063",
-      "score_note": null
+      "score_note": null,
+      "host_lost": true,
+      "last_seen_bj": "2026-12-31 12:56:00"
     },
     {
       "method": "pluginrsi",
@@ -1317,8 +1328,8 @@
       "benchmark": "tb21",
       "seed": 0,
       "status": "done",
-      "stage_text": "已完成终考",
-      "stage_detail": "搜索 + Test avg@3 已全部完成",
+      "stage_text": "已完成终考 · 主机失联",
+      "stage_detail": "搜索 + Test avg@3 已全部完成（⚠ 主机 memento-harbor 暂时连不上，以下是 12-31 12:56 最后一次取到的数据；成绩已定，不受影响）",
       "progress_pct": 100,
       "h0_train": 0.8491,
       "best_train": 0.9048,
@@ -1326,6 +1337,8 @@
       "rollouts": 1037,
       "selected_or_incumbent": "Best: iteration_010",
       "score_note": null,
+      "host_lost": true,
+      "last_seen_bj": "2026-12-31 12:56:00",
       "method_label": "AHE",
       "seed_label": "seed_0"
     },
@@ -1425,7 +1438,7 @@
       "h0_train": 0.8077,
       "best_train": 0.8585,
       "test_avg3": null,
-      "rollouts": 4501,
+      "rollouts": 4502,
       "selected_or_incumbent": "擂主: r9B",
       "score_note": null,
       "method_label": "RRSI",
@@ -1468,8 +1481,8 @@
       "benchmark": "tb21",
       "seed": 0,
       "status": "done",
-      "stage_text": "已完成终考",
-      "stage_detail": "搜索 + Test avg@3 已全部完成",
+      "stage_text": "已完成终考 · 主机失联",
+      "stage_detail": "搜索 + Test avg@3 已全部完成（⚠ 主机 memento-harbor 暂时连不上，以下是 12-31 12:56 最后一次取到的数据；成绩已定，不受影响）",
       "progress_pct": 100,
       "h0_train": 0.8885,
       "best_train": 0.8885,
@@ -1477,6 +1490,8 @@
       "rollouts": 5343,
       "selected_or_incumbent": "Best: 6785851f",
       "score_note": null,
+      "host_lost": true,
+      "last_seen_bj": "2026-12-31 12:56:00",
       "method_label": "DarwinX",
       "seed_label": "seed_0"
     },
@@ -1485,8 +1500,8 @@
       "benchmark": "tb21",
       "seed": 1,
       "status": "done",
-      "stage_text": "已完成终考",
-      "stage_detail": "搜索 + Test avg@3 已全部完成",
+      "stage_text": "已完成终考 · 主机失联",
+      "stage_detail": "搜索 + Test avg@3 已全部完成（⚠ 主机 memento-harbor 暂时连不上，以下是 12-31 12:56 最后一次取到的数据；成绩已定，不受影响）",
       "progress_pct": 100,
       "h0_train": 0.8615,
       "best_train": 0.8642,
@@ -1494,6 +1509,8 @@
       "rollouts": 4783,
       "selected_or_incumbent": "Best: 6821e737",
       "score_note": null,
+      "host_lost": true,
+      "last_seen_bj": "2026-12-31 12:56:00",
       "method_label": "DarwinX",
       "seed_label": "seed_1"
     },
@@ -2308,8 +2325,8 @@
       "benchmark": "apex4",
       "seed": 0,
       "status": "done",
-      "stage_text": "已完成终考",
-      "stage_detail": "搜索 + Test avg@3 已全部完成",
+      "stage_text": "已完成终考 · 主机失联",
+      "stage_detail": "搜索 + Test avg@3 已全部完成（⚠ 主机 memento-harbor 暂时连不上，以下是 12-31 12:56 最后一次取到的数据；成绩已定，不受影响）",
       "progress_pct": 100,
       "h0_train": 0.7729,
       "best_train": 0.8864,
@@ -2317,6 +2334,8 @@
       "rollouts": 4327,
       "selected_or_incumbent": "Best: c000099",
       "score_note": null,
+      "host_lost": true,
+      "last_seen_bj": "2026-12-31 12:56:00",
       "method_label": "PluginRSI",
       "seed_label": "seed_0"
     },
@@ -2325,8 +2344,8 @@
       "benchmark": "apex4",
       "seed": 1,
       "status": "done",
-      "stage_text": "已完成终考",
-      "stage_detail": "搜索 + Test avg@3 已全部完成",
+      "stage_text": "已完成终考 · 主机失联",
+      "stage_detail": "搜索 + Test avg@3 已全部完成（⚠ 主机 memento-harbor 暂时连不上，以下是 12-31 12:56 最后一次取到的数据；成绩已定，不受影响）",
       "progress_pct": 100,
       "h0_train": 0.7827,
       "best_train": 0.859,
@@ -2334,6 +2353,8 @@
       "rollouts": 4192,
       "selected_or_incumbent": "Best: c000063",
       "score_note": null,
+      "host_lost": true,
+      "last_seen_bj": "2026-12-31 12:56:00",
       "method_label": "PluginRSI",
       "seed_label": "seed_1"
     },
