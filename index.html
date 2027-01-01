@@ -47,14 +47,14 @@
   .cell { background: var(--surface); border: 1px solid var(--border); border-radius: 9px; padding: 10px 12px; min-width: 240px; vertical-align: top; }
   .cell.CERTIFIED { border-color: rgba(63,185,80,0.55); background: rgba(63,185,80,0.06); }
   .cell.STOPPED, .cell.UNREACHABLE { border-color: rgba(248,81,73,0.6); background: rgba(248,81,73,0.07); }
-  .cell.STALLED { border-color: rgba(210,153,34,0.6); background: rgba(210,153,34,0.06); }
+  .cell.STALLED, .cell.PAUSED { border-color: rgba(210,153,34,0.6); background: rgba(210,153,34,0.06); }
   .cell-top { display: flex; justify-content: space-between; align-items: center; gap: 6px; margin-bottom: 6px; }
   .st { font-size: 11px; font-weight: 700; padding: 2px 7px; border-radius: 4px; }
   .st.RUNNING { background: rgba(88,166,255,0.2); color: var(--accent); }
   .st.TESTING { background: rgba(188,140,255,0.2); color: var(--purple); }
   .st.CERTIFIED { background: rgba(63,185,80,0.22); color: var(--green); }
   .st.STOPPED, .st.UNREACHABLE { background: rgba(248,81,73,0.22); color: var(--red); }
-  .st.STALLED { background: rgba(210,153,34,0.22); color: var(--amber); }
+  .st.STALLED, .st.PAUSED { background: rgba(210,153,34,0.22); color: var(--amber); }
   .tier { font-size: 10px; color: var(--muted); font-family: ui-monospace, monospace; }
   .bar-bg { height: 6px; background: #222c3d; border-radius: 999px; overflow: hidden; margin: 6px 0; }
   .bar-fill { height: 100%; background: linear-gradient(90deg, var(--accent), var(--cyan)); border-radius: 999px; transition: width .4s ease; }
