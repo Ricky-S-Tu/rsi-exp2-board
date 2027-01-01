@@ -32,6 +32,11 @@
   .slot-card { background: var(--surface2); border: 1px solid var(--border); border-radius: 8px; padding: 11px 13px; font-size: 13px; }
   .slot-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px; font-weight: 600; }
   .slot-stats { color: var(--muted); font-size: 12px; display: flex; flex-wrap: wrap; gap: 10px; }
+  .qbar-wrap { margin-top: 7px; display: flex; flex-direction: column; gap: 5px; }
+  .qbar-row { font-size: 11px; color: var(--muted); font-variant-numeric: tabular-nums; }
+  .qbar-top { display: flex; justify-content: space-between; margin-bottom: 2px; }
+  .qbar-track { height: 6px; background: #222c3d; border-radius: 999px; overflow: hidden; }
+  .qbar-fill { height: 100%; border-radius: 999px; transition: width .4s ease; }
   .bench-title { display: flex; justify-content: space-between; align-items: baseline; margin: 22px 0 10px; }
   .bench-title h2 { font-size: 18px; font-weight: 700; }
   .table-wrap { overflow-x: auto; }
@@ -139,15 +144,49 @@ function render(d) {
   const modeEl = document.getElementById("hub-mode");
   modeEl.textContent = hub.reachable ? `${hub.mode} · ${hub.rpm_oauth||0} OAuth/m + ${hub.rpm_fallback||0} GW/m` : "HUB UNREACHABLE";
   modeEl.className = "badge " + (hub.reachable ? "green" : "red");
+  const barColor = rem => rem == null ? "var(--accent)" : (rem <= 15 ? "var(--red)" : (rem <= 35 ? "var(--amber)" : "var(--green)"));
+  const fmtReset = ts => {
+    if (!ts) return "";
+    const sec = Math.max(0, Math.round(ts - Date.now()/1000));
+    if (sec < 3600) return ` · rst ${Math.ceil(sec/60)}m`;
+    if (sec < 86400) return ` · rst ${(sec/3600).toFixed(1)}h`;
+    return ` · rst ${(sec/86400).toFixed(1)}d`;
+  };
   let hubHtml = "";
   for (const sl of (hub.slots || [])) {
     const stBadge = sl.active ? `<span class="badge green">ACTIVE</span>` : `<span class="badge amber">CD ${sl.cooldown_rem_sec}s</span>`;
+    const u5 = sl.used_pct != null ? Number(sl.used_pct) : null;
+    const r5 = sl.rem_pct != null ? Number(sl.rem_pct) : (u5 != null ? Math.max(0, 100 - u5) : null);
+    const u7 = sl.weekly_used_pct != null ? Number(sl.weekly_used_pct) : null;
+    const r7 = sl.weekly_rem_pct != null ? Number(sl.weekly_rem_pct) : (u7 != null ? Math.max(0, 100 - u7) : null);
     hubHtml += `<div class="slot-card"><div class="slot-head"><span>${sl.label}</span>${stBadge}</div>
-      <div class="slot-stats"><span>OK: <b>${fmtNum(sl.ok)}</b></span><span>Inflight: <b>${sl.inflight}</b></span><span>Used: <b>${sl.used_pct ?? "—"}%</b></span><span>Wk: <b>${sl.weekly_used_pct ?? "—"}%</b></span></div>
-      ${sl.last_err ? `<div style="font-size:11px;color:var(--amber);margin-top:4px">${sl.last_err}</div>` : ""}</div>`;
+      <div class="slot-stats"><span>OK: <b>${fmtNum(sl.ok)}</b></span><span>Fail: <b>${fmtNum(sl.fail||0)}</b></span><span>Inflight: <b>${sl.inflight}</b></span></div>
+      <div class="qbar-wrap">
+        <div class="qbar-row">
+          <div class="qbar-top"><span>Primary Quota${fmtReset(sl.primary_reset_at)}</span><span><b style="color:${barColor(r5)}">${r5 != null ? r5.toFixed(0) + "% rem" : "probing..."}</b>${u5 != null ? ` (${u5.toFixed(0)}% used)` : ""}</span></div>
+          <div class="qbar-track"><div class="qbar-fill" style="width:${r5 ?? 0}%;background:${barColor(r5)}"></div></div>
+        </div>
+        ${(u7 != null && u7 > 0) ? `<div class="qbar-row">
+          <div class="qbar-top"><span>Secondary Window${fmtReset(sl.weekly_reset_at)}</span><span><b style="color:${barColor(r7)}">${r7.toFixed(0)}% rem</b> (${u7.toFixed(0)}% used)</span></div>
+          <div class="qbar-track"><div class="qbar-fill" style="width:${r7}%;background:${barColor(r7)}"></div></div>
+        </div>` : ""}
+      </div>
+      ${sl.last_err ? `<div style="font-size:11px;color:var(--amber);margin-top:5px;word-break:break-word">${sl.last_err}</div>` : ""}</div>`;
   }
+  const gwRemPct = bill.available && bill.hard_limit_usd > 0 ? Math.max(0, Math.min(100, (bill.remaining_usd / bill.hard_limit_usd) * 100)) : null;
+  const gwUsedPct = gwRemPct != null ? (100 - gwRemPct) : null;
   hubHtml += `<div class="slot-card"><div class="slot-head"><span>Paid Gateway Fallback</span><span class="badge purple">OVERFLOW READY</span></div>
-    <div class="slot-stats"><span>OK: <b>${fmtNum(hub.fallback_ok)}</b></span><span>Overflow: <b>${fmtNum(hub.overflow_count)}</b></span><span>Inflight: <b>${hub.fallback_inflight||0}</b></span><span>Err: <b>${hub.fallback_err||0}</b></span></div></div>`;
+    <div class="slot-stats"><span>OK: <b>${fmtNum(hub.fallback_ok)}</b></span><span>Overflow: <b>${fmtNum(hub.overflow_count)}</b></span><span>Inflight: <b>${hub.fallback_inflight||0}</b></span><span>Err: <b>${hub.fallback_err||0}</b></span></div>
+    <div class="qbar-wrap">
+      <div class="qbar-row">
+        <div class="qbar-top"><span>USD Balance</span><span><b style="color:${barColor(gwRemPct)}">${bill.available ? "$" + fmtNum(bill.remaining_usd) + " rem" : "pending"}</b>${bill.available ? ` (${gwRemPct.toFixed(1)}%)` : ""}</span></div>
+        <div class="qbar-track"><div class="qbar-fill" style="width:${gwRemPct ?? 0}%;background:${barColor(gwRemPct)}"></div></div>
+      </div>
+      <div class="qbar-row">
+        <div class="qbar-top"><span>Spent / Hard Limit</span><span>${bill.available ? `$${fmtNum(bill.used_usd)} / $${fmtNum(bill.hard_limit_usd)} (${gwUsedPct.toFixed(1)}% used)` : "—"}</span></div>
+      </div>
+    </div>
+  </div>`;
   document.getElementById("hub-grid").innerHTML = hubHtml;
 
   const alerts = d.alerts || [];
